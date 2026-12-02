@@ -53,11 +53,22 @@ results deck so the pipeline is defensible.
 | 1 | target prep, interface recompute | laptop | no | **done** |
 | 2 | backbone generation, RFD4-Proteina ×10 | **GPU cluster** | **yes** | not started |
 | 3 | sequence design for those backbones | laptop | no | not started |
-| 4 | AlphaFold 3, candidate + PD-L1, ×10 | AF Server (web) | no | not started |
+| 4 | AlphaFold 3, candidate + PD-L1, ×10 | AF Server (web) | no | generator ready, waits on sequences |
 | 5 | scoring: ipTM / interface PAE / binder pLDDT + interface overlap | laptop | no | not started |
 | 6 | figures, side-by-side 3D views | laptop | no | not started |
 
 Step 2 is the only GPU-bound step. Everything else runs on a laptop or in the browser.
+
+## AlphaFold Server is manual, but only twice
+
+There is no public AF3 API. The server does accept **one JSON holding many jobs**, so the ten
+candidates go up in a single submission. `scripts/make_af3_jobs.py` writes that file
+(`predictions/af3_jobs.json`, gitignored since it is regenerable); it validates candidate IDs,
+rejects non-standard residues, and pairs every binder with the 115 aa PD-L1 chain.
+
+The two manual steps: upload the JSON at alphafoldserver.com, and unpack the downloaded results
+into `predictions/`. The server returns 5 ranked models per job -- follow project 4 and report
+the top-ranked model, with the best of the 5 in parentheses where it differs.
 
 ## Conventions
 

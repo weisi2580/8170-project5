@@ -4,3 +4,4 @@ __pycache__/
 data/raw/*.cif
 data/raw/*.pdb
 envs/*.log
+predictions/af3_jobs.json
