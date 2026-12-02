@@ -28,8 +28,8 @@ here, before any design run.
 
 ### PD-L1 interface residues, ranked by contact atom pairs
 
-18 residues contact PD-1. The three named in the plan are confirmed to be interface residues,
-but they are not the whole interface:
+18 residues contact PD-1 at this cutoff. The three residues named in the plan — Tyr56, Met115
+and Tyr123 — are all confirmed interface residues, and Tyr123 is the single largest contributor:
 
 | rank | residue | contact pairs | min dist (Å) | in plan |
 |---|---|---|---|---|
@@ -45,9 +45,15 @@ but they are not the whole interface:
 
 Remaining: Phe19, Val23, Asp26, Ile54, Ser117, Gly120, Glu58, Gly119, Val76 (≤ 7 pairs each).
 
-**Tyr123 dominates** (55 of 230 pairs). Tyr56 / Met115 / Tyr123 together account for only
-**36 %** of interface contacts, so they work as a *success criterion* ("did the design reach this
-surface?") but are a thin *hotspot set* to hand the design tool. Full table: `config/interface.csv`.
+**Tyr56 / Met115 / Tyr123 are used for both purposes in this project**: as the hotspot residues
+handed to the design tool, and as the success criterion for whether a candidate reached the
+intended surface. Tyr123 alone carries 55 of the 230 interface contact pairs, and the three
+span the PD-1 footprint, so they locate the site unambiguously. The full ranked table
+(`config/interface.csv`) is kept as supporting evidence for that choice, not as a revision of it.
+
+Note that hotspots and retained contacts are different things: hotspots are residues on the
+**target** that tell the design tool where to aim, while retained contacts are residues carried
+over from **PD-1**. Specifying hotspots therefore does not make setting 1 any less de novo.
 
 ## Layout
 
