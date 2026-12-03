@@ -4,7 +4,10 @@ __pycache__/
 data/raw/*.cif
 data/raw/*.pdb
 envs/*.log
-predictions/af3_jobs.json
+
+# predictions/af3_jobs.json is TRACKED on purpose. It was ignored as "regenerable", but
+# regenerating it needs the whole cluster toolchain, and a teammate runs the AlphaFold
+# Server upload from their own machine -- so the repo has to carry it.
 
 # SLURM job logs (regenerable, noisy pip output)
 logs/
