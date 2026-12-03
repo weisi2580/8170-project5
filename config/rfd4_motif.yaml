@@ -1,0 +1,69 @@
+# Setting 2 - motif scaffolding: retain the PD-1 contacts, build a new protein around them.
+# RFD4-Proteina condition spec. Verified against the repo docs at
+# /project/wliu9/rfd4/repo/docs/{how-to/input_prep/yaml-json.md,reference/yaml-json.md}.
+#
+# Run: rfd4-generate inputs=config/rfd4_motif.yaml num_replicates=5 \
+#        batch_size=1 out_dir=designs/motif hf_ckpt_path=nvidia/RFD4-Proteina '~metrics'
+#
+# NUMBERING: res_id here is mmCIF label_seq_id, NOT the auth numbering used everywhere else in
+# this repo -- the docs state this explicitly. Recomputed from data/raw/4zqk.cif, offset
+# verified uniform over every residue: chain A label = auth - 17, chain B label = auth - 32.
+#
+#   target  PD-L1 auth 18-132 -> label A1-115
+#   hotspot Tyr56 -> 39 | Met115 -> 98 | Tyr123 -> 106
+#
+#   motif segments (PD-1, chain B), per the plan's rule = every contact within 4.5 A:
+#     M1  auth  64-68  -> label B32-36   VLNWY
+#     M2  auth  73-78  -> label B41-46   SNQTDK
+#     M3  auth  84     -> label B52      E        (single residue, legal: cf. the `A52` token)
+#     M4  auth 122-136 -> label B90-104  LCGAISLAPKAQIKE
+#   27 retained residues = 21 contacts + 6 non-contact passengers.
+#
+# M3 is one residue because auth 84 is the last ordered residue before the 85-92 chain break in
+# 4ZQK chain B. The plan's rule retains every contact inside the cutoff, so it stays.
+#
+# CHAIN IDS: a run of tokens between chainbreaks takes the chain id of the preserved segment it
+# contains, so the whole binder run below becomes chain B and the target stays chain A.
+
+motif:
+  input: /project/wliu9/8170-project5/data/raw/4zqk.cif
+
+  # binder: flank + M1 + linker + M2 + linker + M3 + linker + M4 + flank, then the fixed target.
+  # 27 motif residues + 16-72 scaffold -> 43-99 aa binder.
+  contig: "0-10, B32-36, 3-10, B41-46, 3-12, B52, 10-30, B90-104, 0-10, /0, A1-115"
+
+  conditions:
+    # ONE coordinate group holding the target backbone AND the retained motif. This is the
+    # core of the setting: it locks the motif's geometry *relative to PD-L1* -- the contacts
+    # stay where PD-1 put them -- while the whole assembly's absolute pose stays free.
+    # The docs: "Use one positive group ID for target atoms whose relative geometry should be
+    # retained, including across chains of a rigid target complex." No C_CRD on these atoms.
+    C_CRDGRP:
+      1:
+        # target: backbone only, so target sidechains stay free (reduces target-like binders)
+        - select: "sel('A/*/*/[N,CA,C,O]')"
+        # the 21 retained contacts: ALL heavy atoms. Their sidechains are what actually touch
+        # PD-L1, so sidechain geometry is the function here, not a sequence leak.
+        - select: "sel('B/*/[32, 34, 36, 41, 42, 43, 44, 45, 46, 52, 90, 92, 94, 95, 96, 98, 99, 100, 101, 102, 104]')"
+        # the 6 passengers: backbone only, to keep each segment continuous while leaving their
+        # sidechains free to be redesigned.
+        - select: "sel('B/*/[33, 35, 91, 93, 97, 103]/[N,CA,C,O]')"
+
+    # Sequence known for the whole target, and for the 21 contacts whose native identity is
+    # the entire point of motif scaffolding. The 6 passengers are left out so they get
+    # redesigned -- they touch nothing.
+    C_SEQ:
+      true:
+        - select: "sel('A')"
+        - select: "sel('B/*/[32, 34, 36, 41, 42, 43, 44, 45, 46, 52, 90, 92, 94, 95, 96, 98, 99, 100, 101, 102, 104]')"
+
+    # Same three hotspots as setting 1 -- an identical aim point is the basis of the comparison.
+    C_HOT:
+      true:
+        - select: "sel('A/*/[39, 98, 106]')"
+
+    # Forbid cysteine at the redesigned passenger positions. Native auth Cys123 (label 91) is a
+    # passenger, so without this an unpaired cysteine could persist into all five ms candidates.
+    C_SEQ_PROB_CYS:
+      0.0:
+        - select: "sel('B/*/[33, 35, 91, 93, 97, 103]')"

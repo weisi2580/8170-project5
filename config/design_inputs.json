@@ -1,0 +1,72 @@
+{
+  "_comment": "Design inputs for pipeline step 2 (RFD4-Proteina backbone generation). Rationale and provenance: config/design_inputs.md. Do not renumber; auth numbering of 4ZQK throughout.",
+  "rule": "The motif is DEFINED by the plan (docs/plan.md slides 6 and 10): every PD-1 residue contacting PD-L1 at the fixed 4.5 A heavy-atom cutoff is retained. No contact residue is selected or dropped by judgment.",
+  "target": {
+    "pdb": "data/target/pdl1_chainA.pdb",
+    "chain": "A",
+    "protein": "PD-L1",
+    "auth_range": [18, 132],
+    "length": 115
+  },
+  "hotspots": {
+    "_comment": "On the TARGET (PD-L1). Same for both settings. Also the success criterion (CLAUDE.md decision 3).",
+    "residues": [
+      {"chain": "A", "resnum": 56, "resname": "TYR"},
+      {"chain": "A", "resnum": 115, "resname": "MET"},
+      {"chain": "A", "resnum": 123, "resname": "TYR"}
+    ],
+    "rfdiffusion_spec": "[A56,A115,A123]"
+  },
+  "settings": {
+    "de_novo": {
+      "id_prefix": "dn",
+      "n_candidates": 5,
+      "retained_contacts": "none",
+      "binder_length_range": [60, 95],
+      "contig": "A18-132/0 60-95",
+      "hotspots": "[A56,A115,A123]"
+    },
+    "motif_scaffolding": {
+      "id_prefix": "ms",
+      "n_candidates": 5,
+      "motif_source": {
+        "pdb": "data/target/pd1_chainB.pdb",
+        "chain": "B",
+        "protein": "PD-1"
+      },
+      "retained_residue_count": 27,
+      "retained_contact_residue_count": 21,
+      "retained_contact_residues_complete": true,
+      "segments": [
+        {"name": "M1", "chain": "B", "range": [64, 68], "length": 5,
+         "sequence": "VLNWY",
+         "contact_residues": [64, 66, 68],
+         "non_contact_passengers": [65, 67]},
+        {"name": "M2", "chain": "B", "range": [73, 78], "length": 6,
+         "sequence": "SNQTDK",
+         "contact_residues": [73, 74, 75, 76, 77, 78],
+         "non_contact_passengers": []},
+        {"name": "M3", "chain": "B", "range": [84, 84], "length": 1,
+         "sequence": "E",
+         "contact_residues": [84],
+         "non_contact_passengers": [],
+         "note": "Single-residue segment. Glu84 is the last ordered residue before the 85-92 chain break in 4ZQK chain B, so it cannot be cut as part of a longer run. Retained because the plan's rule retains every contact residue."},
+        {"name": "M4", "chain": "B", "range": [122, 136], "length": 15,
+         "sequence": "LCGAISLAPKAQIKE",
+         "contact_residues": [122, 124, 126, 127, 128, 130, 131, 132, 133, 134, 136],
+         "non_contact_passengers": [123, 125, 129, 135]}
+      ],
+      "excluded_contact_residues": [],
+      "step3_sequence_note": "The 6 non-contact passengers (B65, B67, B123, B125, B129, B135) are inside retained segments only to keep each segment contiguous; they make no PD-L1 contact. Let ProteinMPNN redesign those 6 positions in step 3 and hold the 21 contact residues at their native identity. This also removes the unpaired Cys123, which would otherwise be a free cysteine in every ms candidate.",
+      "contig": "A18-132/0 0-10/B64-68/3-10/B73-78/3-12/B84-84/10-30/B122-136/0-10",
+      "binder_length_range": [60, 95],
+      "hotspots": "[A56,A115,A123]"
+    }
+  },
+  "provenance": {
+    "interface_table": "config/interface.csv",
+    "interface_cutoff_angstrom": 4.5,
+    "contact_definition": "heavy-atom, fixed before any design run",
+    "plan_reference": "docs/plan.md lines 89, 163"
+  }
+}

@@ -1,0 +1,37 @@
+# Setting 1 - de novo binder against PD-L1. RFD4-Proteina condition spec.
+# Structurally identical to the repo's own PPI recipe (docs/how-to/binder-in-10-lines.md,
+# docs/how-to/input_prep/examples/condition_spec_ppi.yaml), which also targets PD-L1.
+#
+# Run: rfd4-generate inputs=config/rfd4_de_novo.yaml num_replicates=5 \
+#        batch_size=1 out_dir=designs/de_novo hf_ckpt_path=nvidia/RFD4-Proteina '~metrics'
+#
+# NUMBERING: res_id below is mmCIF label_seq_id, NOT the auth numbering used everywhere
+# else in this repo. Chain A: label = auth - 17. Chain B: label = auth - 32.
+#   target  PD-L1 auth 18-132  -> label A1-115
+#   hotspot Tyr56  -> 39 | Met115 -> 98 | Tyr123 -> 106
+# Mapping recomputed from data/raw/4zqk.cif; offset verified uniform over all residues.
+#
+# Input is the full 4ZQK asymmetric unit. The contig preserves chain A only, and RFD4 drops
+# every input atom not covered by a preserved segment, so PD-1 is discarded -> nothing is
+# retained from PD-1, which is what "de novo" means here (CLAUDE.md decision 4: hotspots sit
+# on the target and do not make the run less de novo).
+
+binder:
+  input: /project/wliu9/8170-project5/data/raw/4zqk.cif
+
+  # 60-95 = sampled binder length; /0 = chain break; A1-115 = fixed PD-L1 target
+  contig: "60-95, /0, A1-115"
+
+  conditions:
+    # target backbone internal geometry, free pose (documented repo default for binders)
+    C_CRDGRP:
+      1:
+        - select: "sel('A/*/*/[N,CA,C,O]')"
+    # target sequence is known
+    C_SEQ:
+      true:
+        - select: "sel('A')"
+    # aim at the PD-1 footprint: Tyr56 / Met115 / Tyr123 (label 39 / 98 / 106)
+    C_HOT:
+      true:
+        - select: "sel('A/*/[39, 98, 106]')"

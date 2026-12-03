@@ -39,25 +39,62 @@ Full approved plan: `docs/plan.md` (text of every slide + speaker notes), deck i
 7. **Scope language**: these are predicted structures and model confidence, never affinity.
    Five per setting makes this a *descriptive* comparison, not a powered one. Keep that hedge.
 
-## Gap in the plan that must be handled
+## Gap in the plan — PROBABLY NOT A GAP (revised 2026-12-03, needs confirming from output)
 
-The plan goes design → AlphaFold 3 in one hop. It cannot: RFD4-Proteina outputs **backbone
-coordinates with no sequence**, and AlphaFold 3 needs a sequence. A **sequence-design step
-(ProteinMPNN / LigandMPNN) belongs between them**. It runs fine on CPU. Mention it in the
-results deck so the pipeline is defensible.
+This section used to assert: RFD4-Proteina outputs backbone coordinates with no sequence, so a
+ProteinMPNN step must sit between design and AlphaFold 3. **That premise looks wrong.** The
+official docs and the `nvidia/RFD4-Proteina` model card say the tool writes annotated CIFs
+"with generated residue identities and coordinates" — i.e. **sequence included**, output is not
+backbone-only. RFD4 is a conditional generative model over sequence *and* structure, unlike
+RFdiffusion.
+
+Consequence: step 3 may be unnecessary, and AF3 can take RFD4's sequences directly. **Confirm
+by looking at an actual `*_generated.cif` from step 2 before deciding.** Keep ProteinMPNN as a
+fallback only if the emitted sequences turn out to be poly-glycine/absent. Either way the deck
+should state which it was — do not claim an MPNN step that was not run.
 
 ## Pipeline status
 
 | # | step | machine | GPU | status |
 |---|---|---|---|---|
 | 1 | target prep, interface recompute | laptop | no | **done** |
-| 2 | backbone generation, RFD4-Proteina ×10 | **GPU cluster** | **yes** | not started |
-| 3 | sequence design for those backbones | laptop | no | not started |
+| — | design inputs (specs for step 2) | login | no | **done** — `config/rfd4_*.yaml` |
+| 2 | backbone+sequence generation, RFD4-Proteina ×10 | **GPU cluster** | **yes** | tool installing; `scripts/run_design.sh` ready |
+| 3 | sequence design | — | — | **probably not needed** — RFD4 emits sequences; bridge is `scripts/extract_sequences.py` |
 | 4 | AlphaFold 3, candidate + PD-L1, ×10 | AF Server (web) | no | generator ready, waits on sequences |
-| 5 | scoring: ipTM / interface PAE / binder pLDDT + interface overlap | laptop | no | not started |
-| 6 | figures, side-by-side 3D views | laptop | no | not started |
+| 5 | scoring: ipTM / interface PAE / binder pLDDT + interface overlap | cluster | no | `scripts/score.py` written, untested against real AF3 output |
+| 6 | figures, side-by-side 3D views | cluster | no | not started |
 
-Step 2 is the only GPU-bound step. Everything else runs on a laptop or in the browser.
+Step 2 is the only GPU-bound step.
+
+## Cluster facts (itiger, learned 2026-12-03)
+
+* Partition `bigTiger`. itiger01 = 8×H100 80GB; itiger02–06 = 8×RTX 6000; itiger07–11 =
+  8×RTX 5000. Several nodes sit in `drng`/`comp` at any time — do not pin a node.
+* **Driver tops out at CUDA 12.6** (560.28.03). CUDA is only *minor*-version compatible, so a
+  **cu13 torch build will not run here**. PyPI's default `torch` 2.14.1 *is* a cu13 build and
+  `--extra-index-url` does not outrank it, so a naive `pip install rfd4-proteina[...]`
+  silently produces a broken env (seen in job 315917). Fix, in `scripts/install_rfd4.sh`:
+  install `torch` from `--index-url https://download.pytorch.org/whl/cu126` first
+  (`torch 2.14.1+cu126` exists; the `+cu126` local version outranks bare `2.14.1`), then
+  install `rfd4-proteina[all-cuda12]` with cu126 as the primary index. The script asserts
+  `torch.version.cuda` starts with `12` and aborts otherwise.
+* Tool lives at `/project/wliu9/rfd4` — venv + HF cache, deliberately outside the git repo.
+  Read-only clone of the upstream repo (docs, examples) at `/project/wliu9/rfd4/repo`.
+* **`../project4/scripts/` does not exist on the cluster.** CLAUDE.md's "prefer adapting those"
+  note refers to the laptop. `scripts/score.py` was therefore written from scratch here.
+* Weights are not pre-downloaded; runs pass `hf_ckpt_path=nvidia/RFD4-Proteina`.
+
+## Numbering: three different systems, do not mix them
+
+| context | PD-L1 target | hotspots Tyr56/Met115/Tyr123 |
+|---|---|---|
+| this repo, `config/interface.csv`, the deck | auth 18–132 | 56 / 115 / 123 |
+| RFD4 specs (`res_id` = mmCIF `label_seq_id`) | `A1-115` | 39 / 98 / 106 |
+| AF3 Server output (bare 115 aa sequence submitted) | 1–115 | 39 / 98 / 106 |
+
+Both non-auth systems are auth − 17 for chain A (chain B is auth − 32). Using 56/115/123 in
+either place scores or targets the wrong residues **without raising an error**.
 
 ## AlphaFold Server is manual, but only twice
 
@@ -88,9 +125,45 @@ Local only, in the parent directory `/Users/wlnqr/Workspace/CS-8170-FS26/`:
 `RFD4-Proteina.pdf` (52 MB, the course deck on the design tool),
 `5_protein_biomolecule_interaction_2026_v7.pdf`, `summary AF3.docx`.
 
+## Design inputs — fixed 2026-12-03
+
+`config/design_inputs.md` (+ `.json`). Hotspots `[A56,A115,A123]` for both settings; binder
+length 60–95 aa in both.
+
+The motif is **computed from the plan's rule, not chosen**: slides 6 and 10 say the contacts
+define the motif at a cutoff fixed before the runs, so the motif is *every* PD-1 residue
+contacting PD-L1 at 4.5 Å — **all 21, none dropped**. That lands on **27 retained residues in
+4 segments**: B64–68, B73–78, **B84 (single residue)**, B122–136, the extra 6 being non-contact
+passengers sitting between contacts in the same run.
+
+B84 is a 1-residue segment because 4ZQK chain B **breaks at 85–92**; the rule keeps it anyway.
+The 6 passengers are left free for redesign, which also removes the unpaired **Cys123**.
+
+### Real RFD4 syntax — the first draft's contigs were wrong
+
+RFD4-Proteina does **not** use RFdiffusion's Hydra interface. No `contigmap.contigs`, no
+`ppi.hotspot_res`. Inputs are a YAML condition spec; the CLI is `rfd4-generate inputs=... `
+`num_replicates=N out_dir=...` (Hydra `key=value`, not `--flags`). Hotspots are a `C_HOT`
+condition; the binder recipe is `C_CRDGRP` (target backbone, free pose) + `C_SEQ` (target
+sequence known) + `C_HOT`. Contigs are **comma-separated**, e.g. `"60-95, /0, A1-115"`.
+
+**Numbering trap:** RFD4 `res_id` is mmCIF `label_seq_id`, not auth. Recomputed from
+`data/raw/4zqk.cif`, offsets uniform over every residue: **chain A label = auth − 17**,
+**chain B label = auth − 32**. So PD-L1 is `A1-115`, hotspots are `39 / 98 / 106`, and the
+motif segments are `B32-36`, `B41-46`, `B52`, `B90-104`.
+
+Ready-to-run specs: **`config/rfd4_de_novo.yaml`**, **`config/rfd4_motif.yaml`**.
+`config/design_inputs.{md,json}` remain the auth-numbered reference and the deck's source of
+numbers; the YAMLs are what the tool actually eats.
+
+Unverified detail: whether a single-residue preserved segment (`B52`) is accepted. If it is
+rejected, record it and rerun without M3 — do not drop the contact silently.
+
+Earlier draft dropped Glu84/Leu122/Gly124 as "weak" contacts. That was judgment on top of the
+plan's rule and is reverted — if a contact is inside the cutoff it is in the motif.
+
 ## Next action
 
-Write the design inputs for step 2 — hotspot specification and, for motif scaffolding, which
-PD-1 contact residues to retain plus the contig string — so that step 2 reduces to running one
-command once a GPU is available. The retained-residue count is also a number the results deck
-needs; right now the plan only says "selected PD-1 contacts".
+Run step 2 on the GPU cluster: 5 backbones per setting from `config/design_inputs.json`, via
+SLURM. Needs the RFD4-Proteina checkpoint + its CLI on the cluster — **verify the contig
+syntax against that CLI** before the run; the strings above are written in RFdiffusion style.
