@@ -5,3 +5,6 @@ data/raw/*.cif
 data/raw/*.pdb
 envs/*.log
 predictions/af3_jobs.json
+
+# SLURM job logs (regenerable, noisy pip output)
+logs/
