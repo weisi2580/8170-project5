@@ -30,6 +30,10 @@ echo "=== node: $(hostname)  $(date) ==="
 nvidia-smi --query-gpu=name,memory.total --format=csv,noheader
 python -c "import torch; print('torch', torch.__version__, 'cuda', torch.cuda.is_available())"
 
+echo
+echo "--- pre-flight: validate the specs before spending the GPU ---"
+python scripts/preflight.py || { echo "FATAL: pre-flight failed, not running designs"; exit 2; }
+
 COMMON="num_replicates=5 batch_size=1 hf_ckpt_path=nvidia/RFD4-Proteina"
 # recycle_strategy: the docs' recommended preset for PPI
 COMMON="$COMMON recycle_strategy=medium/front_loaded"
