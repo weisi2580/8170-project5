@@ -38,7 +38,11 @@ COMMON="num_replicates=5 batch_size=1 hf_ckpt_path=nvidia/RFD4-Proteina"
 # recycle_strategy: the docs' recommended preset for PPI
 COMMON="$COMMON recycle_strategy=medium/front_loaded"
 
-for SETTING in de_novo motif; do
+# Which settings to run; pass e.g. `sbatch scripts/run_design.sh motif` to redo just one.
+SETTINGS="${*:-de_novo motif}"
+echo "settings to run: $SETTINGS"
+
+for SETTING in $SETTINGS; do
   echo
   echo "############ $SETTING ############  $(date)"
   OUT="$PROJ/designs/$SETTING"
@@ -51,8 +55,9 @@ for SETTING in de_novo motif; do
     '~metrics'
   echo "$SETTING rc=$?"
   echo "--- produced ---"
+  # RFD4 nests one directory per design: inference_samples/<name>_<n>/<name>_<n>_generated.cif
   ls -1 "$OUT/inference_samples/" 2>/dev/null | head -20
-  echo "count: $(ls -1 "$OUT"/inference_samples/*_generated.cif 2>/dev/null | wc -l)"
+  echo "count: $(ls -1 "$OUT"/inference_samples/*/*_generated.cif 2>/dev/null | wc -l)"
 done
 
 echo

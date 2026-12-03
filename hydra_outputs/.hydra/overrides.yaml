@@ -1,0 +1,7 @@
+- inputs=/project/wliu9/8170-project5/config/rfd4_motif.yaml
+- out_dir=/project/wliu9/8170-project5/designs/motif
+- num_replicates=5
+- batch_size=1
+- hf_ckpt_path=nvidia/RFD4-Proteina
+- recycle_strategy=medium/front_loaded
+- ~metrics

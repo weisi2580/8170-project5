@@ -42,11 +42,19 @@ motif:
       1:
         # target: backbone only, so target sidechains stay free (reduces target-like binders)
         - select: "sel('A/*/*/[N,CA,C,O]')"
-        # the 21 retained contacts: ALL heavy atoms. Their sidechains are what actually touch
-        # PD-L1, so sidechain geometry is the function here, not a sequence leak.
-        - select: "sel('B/*/[32, 34, 36, 41, 42, 43, 44, 45, 46, 52, 90, 92, 94, 95, 96, 98, 99, 100, 101, 102, 104]')"
+        # 20 of the 21 retained contacts: ALL heavy atoms. Their sidechains are what actually
+        # touch PD-L1, so sidechain geometry is the function here, not a sequence leak.
+        - select: "sel('B/*/[32, 34, 36, 41, 42, 43, 44, 45, 46, 52, 90, 92, 94, 95, 96, 98, 100, 101, 102, 104]')"
+        # Lys131 (label 99) is the 21st contact, listed separately: its side chain is
+        # UNRESOLVED past CG in 4ZQK (6 of 9 heavy atoms present, no CD/CE/NZ). RFD4 adds the
+        # missing heavy atoms with NaN coordinates, and materialize_internal_coords requires
+        # EVERY atom in a coordinate group to have finite coordinates -- including them failed
+        # the whole run with "Coordinate group 1 needs finite live coordinates". So condition
+        # only the atoms that actually exist. The contact itself is still retained.
+        - select: "sel('B/*/99/[N,CA,C,O,CB,CG]')"
         # the 6 passengers: backbone only, to keep each segment continuous while leaving their
-        # sidechains free to be redesigned.
+        # sidechains free to be redesigned. (Lys135, label 103, is also unresolved past CD --
+        # backbone-only already covers it.)
         - select: "sel('B/*/[33, 35, 91, 93, 97, 103]/[N,CA,C,O]')"
 
     # Sequence known for the whole target, and for the 21 contacts whose native identity is

@@ -39,19 +39,25 @@ Full approved plan: `docs/plan.md` (text of every slide + speaker notes), deck i
 7. **Scope language**: these are predicted structures and model confidence, never affinity.
    Five per setting makes this a *descriptive* comparison, not a powered one. Keep that hedge.
 
-## Gap in the plan — PROBABLY NOT A GAP (revised 2026-12-03, needs confirming from output)
+## The plan's "gap" does not exist — SETTLED EMPIRICALLY 2026-12-03
 
 This section used to assert: RFD4-Proteina outputs backbone coordinates with no sequence, so a
-ProteinMPNN step must sit between design and AlphaFold 3. **That premise looks wrong.** The
-official docs and the `nvidia/RFD4-Proteina` model card say the tool writes annotated CIFs
-"with generated residue identities and coordinates" — i.e. **sequence included**, output is not
-backbone-only. RFD4 is a conditional generative model over sequence *and* structure, unlike
-RFdiffusion.
+ProteinMPNN step must sit between design and AlphaFold 3. **That premise was wrong**, and the
+first real run proves it. RFD4 is a conditional generative model over sequence *and* structure,
+unlike RFdiffusion; `*_generated.cif` carries real residue identities.
 
-Consequence: step 3 may be unnecessary, and AF3 can take RFD4's sequences directly. **Confirm
-by looking at an actual `*_generated.cif` from step 2 before deciding.** Keep ProteinMPNN as a
-fallback only if the emitted sequences turn out to be poly-glycine/absent. Either way the deck
-should state which it was — do not claim an MPNN step that was not run.
+The five de novo designs came out 65–80 aa with ordinary, diverse sequences, e.g. dn01
+`SMTEHHTREERLAFFTSYVDDLASKYHLNETQKAELLHLAHKMVDADVPDSAIKSTLTKEAEHLSSE`. Nothing
+poly-glycine, nothing missing.
+
+**So there is no sequence-design step in this pipeline.** `scripts/extract_sequences.py` goes
+straight from step 2's CIFs to the FASTA files `make_af3_jobs.py` wants. The deck should say
+this plainly: the plan anticipated needing ProteinMPNN, the tool made it unnecessary — do not
+describe an MPNN step that was never run.
+
+Design observations worth a line in the deck: dn04 contains an internal sequence repeat
+(`SVTSEILTLIEQGRMDEAQSLV` / `SAVLTLIEQGRFDEAKSLV`), i.e. the model proposed a repeat protein;
+dn05 carries a lone cysteine. Both are observations about what the model proposed, not defects.
 
 ## Pipeline status
 

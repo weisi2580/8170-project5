@@ -135,7 +135,9 @@ def main():
 
     rows, n_ok, n_fail = [], 0, 0
     for setting, prefix in SETTINGS:
-        pattern = f"designs/{setting}/inference_samples/*_generated.cif"
+        # RFD4 nests one directory per design:
+        # inference_samples/<name>_<n>/<name>_<n>_generated.cif
+        pattern = f"designs/{setting}/inference_samples/*/*_generated.cif"
         paths = sorted(glob.glob(pattern))
         print(f"=== {setting}: {len(paths)} design(s) from {pattern}")
         if not paths:
