@@ -65,11 +65,27 @@ dn05 carries a lone cysteine. Both are observations about what the model propose
 |---|---|---|---|---|
 | 1 | target prep, interface recompute | laptop | no | **done** |
 | — | design inputs (specs for step 2) | login | no | **done** — `config/rfd4_*.yaml` |
-| 2 | backbone+sequence generation, RFD4-Proteina ×10 | **GPU cluster** | **yes** | tool installing; `scripts/run_design.sh` ready |
-| 3 | sequence design | — | — | **probably not needed** — RFD4 emits sequences; bridge is `scripts/extract_sequences.py` |
-| 4 | AlphaFold 3, candidate + PD-L1, ×10 | AF Server (web) | no | generator ready, waits on sequences |
+| 2 | backbone+sequence generation, RFD4-Proteina ×10 | **GPU cluster** | **yes** | **done** — 10/10, jobs 315945 (dn) + 315948 (ms) |
+| 3 | sequence design | — | — | **does not exist** — RFD4 emits sequences |
+| 4 | AlphaFold 3, candidate + PD-L1, ×10 | AF Server (web) | no | **waiting on the manual upload** — `predictions/af3_jobs.json` is built |
 | 5 | scoring: ipTM / interface PAE / binder pLDDT + interface overlap | cluster | no | `scripts/score.py` written, untested against real AF3 output |
-| 6 | figures, side-by-side 3D views | cluster | no | not started |
+| 6 | figures, side-by-side 3D views | cluster | no | `scripts/plots.py` written, untested |
+
+### Step 2 results (2026-12-03)
+
+10/10 candidates, all usable, no failures to report. Binder lengths 65–80 aa (dn) and
+66–78 aa (ms). Sequences and the ID↔source-file map: `designs/candidate_map.tsv`.
+
+`results/motif_verification.txt` (from `scripts/verify_motif.py`) confirms the motif
+conditioning worked: all five ms candidates carry the retained PD-1 contacts in order at
+native identity. **Honest limit: 20 of 21 contacts are verified by sequence; Glu84 (M3) is a
+single glutamate, so a sequence match proves nothing about it.** Verify M3 structurally before
+claiming it in the deck.
+
+Observation for the deck: the five ms candidates all look Ig/β-sheet-like, consistent with the
+motif coming from PD-1's Ig domain, while the dn candidates span helical bundles, a
+β-sandwich and a repeat protein (dn04). That contrast — retained contacts narrowing the
+proposed fold space — is itself a reportable result.
 
 Step 2 is the only GPU-bound step.
 

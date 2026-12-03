@@ -1,0 +1,30 @@
+Retained-motif verification. Expecting 21 contact residues across 4 segments (design_inputs.json says 21).
+
+  M1  PD-1 auth 64-68  native VLNWY  pattern V.N.Y  (3 contacts, 2 wildcard)
+  M2  PD-1 auth 73-78  native SNQTDK  pattern SNQTDK  (6 contacts, 0 wildcard)
+  M3  PD-1 auth 84-84  native E  pattern E  (1 contacts, 0 wildcard)
+  M4  PD-1 auth 122-136  native LCGAISLAPKAQIKE  pattern L.G.ISL.PKAQI.E  (11 contacts, 4 wildcard)
+
+ms01  73 aa  21/21 contacts  PASS
+    segments in order: M1@11:VLNVY, M2@24:SNQTDK, M3@32:E, M4@51:LLGKISLAPKAQITE
+ms02  66 aa  21/21 contacts  PASS
+    segments in order: M1@4:VVNLY, M2@13:SNQTDK, M3@21:E, M4@44:LVGKISLGPKAQIFE
+    note: contains 1 cysteine(s) in the scaffold (forbidden only at the redesigned passenger positions)
+ms03  77 aa  21/21 contacts  PASS
+    segments in order: M1@6:VANLY, M2@15:SNQTDK, M3@23:E, M4@59:LVGLISLGPKAQIHE
+ms04  68 aa  21/21 contacts  PASS
+    segments in order: M1@10:VVNLY, M2@23:SNQTDK, M3@35:E, M4@53:LVGKISLSPKAQITE
+ms05  78 aa  21/21 contacts  PASS
+    segments in order: M1@4:VVNWY, M2@12:SNQTDK, M3@27:E, M4@56:LVGTISLGPKAQIVE
+
+ALL 5 motif candidates retain every one of the 21 PD-1 contact residues, in order, at native identity.
+The C_SEQ conditioning worked: these are genuinely motif-scaffolded, not de novo.
+
+CAVEAT on the strength of this evidence, by segment:
+  M2 (SNQTDK, 6 exact) and M4 (11 exact residues inside a 15-mer) are strong:
+    matching them by chance is implausible.
+  M1 (V.N.Y) is moderate.
+  M3 is a SINGLE glutamate, so the pattern 'E' matches any Glu in the sequence.
+    Its match is NOT evidence that Glu84 was retained -- sequence alone cannot
+    show that. Verify M3 structurally if the deck needs to claim it.
+So: 20 of the 21 contacts are verified by sequence; Glu84 is not.
