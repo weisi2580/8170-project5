@@ -102,7 +102,11 @@ def write_pdb(chain, path):
         for i, (ch, num, comp, an, x, y, z) in enumerate(
                 [a for a in atoms if a[0] == chain], start=1):
             el = an[0] if an[0] in "CNOS" else "C"
-            fh.write(f"ATOM  {i:5d} {an:<4s}{comp:>3s} {ch}{num:4d}    "
+            # PDB fixed columns: 13-16 atom name, 17 altLoc, 18-20 resName, 21 blank,
+            # 22 chainID, 23-26 resSeq. The blank after the 4-char atom name is altLoc and
+            # must be there -- without it resName lands in 17-19 and every field through
+            # resSeq is one column early, so a strict column parser reads a blank chain.
+            fh.write(f"ATOM  {i:5d} {an:<4s} {comp:>3s} {ch}{num:4d}    "
                      f"{x:8.3f}{y:8.3f}{z:8.3f}  1.00  0.00          {el:>2s}\n")
             n = i
         fh.write("TER\nEND\n")

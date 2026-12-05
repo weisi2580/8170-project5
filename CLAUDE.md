@@ -78,9 +78,35 @@ dn05 carries a lone cysteine. Both are observations about what the model propose
 
 `results/motif_verification.txt` (from `scripts/verify_motif.py`) confirms the motif
 conditioning worked: all five ms candidates carry the retained PD-1 contacts in order at
-native identity. **Honest limit: 20 of 21 contacts are verified by sequence; Glu84 (M3) is a
-single glutamate, so a sequence match proves nothing about it.** Verify M3 structurally before
-claiming it in the deck.
+native identity — but only 20 of 21 contacts can be verified that way, because Glu84 (M3) is a
+single glutamate and the pattern `E` matches any Glu. **Glu84 is now verified structurally
+(2026-12-05), so all 21 contacts are confirmed** — `results/motif_m3_structural.txt`, from
+`scripts/verify_motif_structure.py`.
+
+How, and what it does *not* show:
+
+* RFD4 writes per-atom provenance into the generated mmCIF
+  (`_atom_site.annotation_src-coordinate-conditioned-region_1_atom`,
+  `condition_CoordinateGroup_1_atom`, `condition_sequence_1_residue`), so the binder
+  residue ↔ motif position mapping is **read from the file, not inferred**. All five ms
+  candidates: 27 coordinate-conditioned residues grouped `[5, 6, 1, 15]` exactly as the four
+  segments, 21 contacts at native identity, 6 passengers redesigned (Cys123 → Leu/Val in
+  every candidate, so the unpaired cysteine really is gone).
+* Superimposing the **M1+M2+M4** backbone only (M3 held out, so it is a prediction) gives
+  0.19–0.26 Å RMSD, and the M3 glutamate lands 0.38–1.29 Å (CA) from native Glu84. A
+  superposition-free cross-check on M3-to-motif CA distances agrees (≤1.4 Å).
+* **Do not overclaim pose.** In 5/5 candidates M3's nearest PD-L1 residue is auth 18/19, not
+  the auth 120 Gly it touches in 4ZQK. RFD4 conditioned the motif's internal geometry, not its
+  pose against the target, so its docking pose is its own proposal. What is verified is
+  *retention at native geometry*, **not** reproduction of the native PD-1 binding pose —
+  whether a candidate reaches the Tyr56/Met115/Tyr123 surface is AF3's call in step 5.
+* Note the sequence-based script's reported M3 *offset* is unreliable (it finds the first Glu
+  after M2 — binder 32 for ms01, where provenance says 39). Its PASS/FAIL is still valid;
+  ignore its M3 position.
+* Fixed along the way: `scripts/prepare_target.py` wrote PDB `resName` at columns 17–19
+  instead of 18–20, shifting chainID/resSeq one column left, so a strict column parser read a
+  blank chain. `data/target/*.pdb` regenerated; coordinates unchanged and `config/interface.csv`
+  recomputed byte-identical, so no fixed decision moves.
 
 Observation for the deck: the five ms candidates all look Ig/β-sheet-like, consistent with the
 motif coming from PD-1's Ig domain, while the dn candidates span helical bundles, a

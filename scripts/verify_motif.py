@@ -120,8 +120,13 @@ def main():
         say("  M1 (V.N.Y) is moderate.")
         say("  M3 is a SINGLE glutamate, so the pattern 'E' matches any Glu in the sequence.")
         say("    Its match is NOT evidence that Glu84 was retained -- sequence alone cannot")
-        say("    show that. Verify M3 structurally if the deck needs to claim it.")
+        say("    show that. The position printed above for M3 is the FIRST glutamate after")
+        say("    M2, which is usually the wrong residue: the generated mmCIF's provenance")
+        say("    puts ms01's M3 at binder 39, not 32. Ignore the M3 offset reported here.")
         say("So: 20 of the 21 contacts are verified by sequence; Glu84 is not.")
+        say()
+        say("Glu84 IS verified structurally in results/motif_m3_structural.txt, which reads")
+        say("the mmCIF provenance columns and holds M3 out of a motif-backbone superposition.")
     else:
         say("At least one candidate lost part of the motif -- investigate before "
             "treating setting 2 as motif scaffolding.")

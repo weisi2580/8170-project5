@@ -1,0 +1,93 @@
+Structural verification of the retained motif, with Glu84 (M3) held out of the fit.
+Companion to results/motif_verification.txt, which verifies 20 of 21 contacts by
+sequence but cannot say anything about M3: its pattern is a single 'E'.
+
+motif: 27 residues, segments M1 auth 64-68 (5), M2 auth 73-78 (6), M3 auth 84-84 (1), M4 auth 122-136 (15)
+M3 = PD-1 auth 84 Glu, the only single-residue segment.
+heavy-atom contact cutoff 4.5 A; fit on N/CA/C/O
+
+native reference (4ZQK): Glu84 closest heavy atom to PD-L1 chain A is 3.73 A, at auth 120 GLY -- this is why M3 is in the motif.
+
+ms01  73 aa binder, 27 coordinate-conditioned residues
+    provenance: [5, 6, 1, 15] grouping matches segments; all 21 contact residues at native identity, 6 passengers redesigned
+      passengers: 65L->LEU@12, 67W->VAL@14, 123C->LEU@52, 125A->LYS@54, 129A->ALA@58, 135K->THR@64
+      native Cys123 was redesigned to LEU at binder 52
+    M3 = PD-1 auth 84E -> provenance label B15 -> binder residue 39 (GLU), sequence condition GLU
+    hold-out fit: M1+M2+M4 backbone, 104 atoms, RMSD 0.22 A (M3 excluded from the fit)
+    M3 deviation under that fit: CA 1.29 A, all-atom RMSD 1.49 A over 9 shared heavy atoms
+      per atom: N 1.25, CA 1.29, C 1.37, CB 1.38, CG 1.49, OE1 1.51, O 1.60, CD 1.60, OE2 1.83
+    whole-motif fit (all 27, for context): RMSD 0.34 A over 108 atoms
+    internal check (no superposition): M3 CA to the other 26 motif CAs, largest change 1.39 A (at M4 130)
+    contact in the generated complex: M3 closest heavy atom to chain A is 4.04 A, at PD-L1 auth 18 ALA (label 1) -> contact at the 4.5 A cutoff
+      native partner was PD-L1 auth 120 GLY at 3.73 A; here that residue is 6.44 A away  -- DIFFERENT partner, so RFD4's proposed pose is not the native pose; AF3 decides the pose, this is only the proposal
+
+ms02  66 aa binder, 27 coordinate-conditioned residues
+    provenance: [5, 6, 1, 15] grouping matches segments; all 21 contact residues at native identity, 6 passengers redesigned
+      passengers: 65L->VAL@5, 67W->LEU@7, 123C->VAL@45, 125A->LYS@47, 129A->GLY@51, 135K->PHE@57
+      native Cys123 was redesigned to VAL at binder 45
+    M3 = PD-1 auth 84E -> provenance label B15 -> binder residue 31 (GLU), sequence condition GLU
+    hold-out fit: M1+M2+M4 backbone, 104 atoms, RMSD 0.21 A (M3 excluded from the fit)
+    M3 deviation under that fit: CA 1.08 A, all-atom RMSD 1.28 A over 9 shared heavy atoms
+      per atom: N 0.35, CA 1.08, CG 1.16, O 1.23, C 1.28, OE2 1.35, CD 1.36, CB 1.52, OE1 1.75
+    whole-motif fit (all 27, for context): RMSD 0.28 A over 108 atoms
+    internal check (no superposition): M3 CA to the other 26 motif CAs, largest change 1.15 A (at M4 130)
+    contact in the generated complex: M3 closest heavy atom to chain A is 4.03 A, at PD-L1 auth 18 ALA (label 1) -> contact at the 4.5 A cutoff
+      native partner was PD-L1 auth 120 GLY at 3.73 A; here that residue is 6.26 A away  -- DIFFERENT partner, so RFD4's proposed pose is not the native pose; AF3 decides the pose, this is only the proposal
+
+ms03  77 aa binder, 27 coordinate-conditioned residues
+    provenance: [5, 6, 1, 15] grouping matches segments; all 21 contact residues at native identity, 6 passengers redesigned
+      passengers: 65L->ALA@7, 67W->LEU@9, 123C->VAL@60, 125A->LEU@62, 129A->GLY@66, 135K->HIS@72
+      native Cys123 was redesigned to VAL at binder 60
+    M3 = PD-1 auth 84E -> provenance label B15 -> binder residue 32 (GLU), sequence condition GLU
+    hold-out fit: M1+M2+M4 backbone, 104 atoms, RMSD 0.19 A (M3 excluded from the fit)
+    M3 deviation under that fit: CA 0.38 A, all-atom RMSD 0.85 A over 9 shared heavy atoms
+      per atom: CA 0.38, CD 0.41, O 0.56, OE2 0.72, C 0.77, CG 0.87, OE1 1.07, N 1.13, CB 1.27
+    whole-motif fit (all 27, for context): RMSD 0.24 A over 108 atoms
+    internal check (no superposition): M3 CA to the other 26 motif CAs, largest change 0.47 A (at M1 64)
+    contact in the generated complex: M3 closest heavy atom to chain A is 3.42 A, at PD-L1 auth 19 PHE (label 2) -> contact at the 4.5 A cutoff
+      native partner was PD-L1 auth 120 GLY at 3.73 A; here that residue is 5.66 A away  -- DIFFERENT partner, so RFD4's proposed pose is not the native pose; AF3 decides the pose, this is only the proposal
+
+ms04  68 aa binder, 27 coordinate-conditioned residues
+    provenance: [5, 6, 1, 15] grouping matches segments; all 21 contact residues at native identity, 6 passengers redesigned
+      passengers: 65L->VAL@11, 67W->LEU@13, 123C->VAL@54, 125A->LYS@56, 129A->SER@60, 135K->THR@66
+      native Cys123 was redesigned to VAL at binder 54
+    M3 = PD-1 auth 84E -> provenance label B15 -> binder residue 38 (GLU), sequence condition GLU
+    hold-out fit: M1+M2+M4 backbone, 104 atoms, RMSD 0.20 A (M3 excluded from the fit)
+    M3 deviation under that fit: CA 1.24 A, all-atom RMSD 1.24 A over 9 shared heavy atoms
+      per atom: OE2 1.13, O 1.13, CG 1.15, N 1.21, CD 1.22, CA 1.24, OE1 1.35, CB 1.36, C 1.37
+    whole-motif fit (all 27, for context): RMSD 0.31 A over 108 atoms
+    internal check (no superposition): M3 CA to the other 26 motif CAs, largest change 1.37 A (at M4 127)
+    contact in the generated complex: M3 closest heavy atom to chain A is 4.39 A, at PD-L1 auth 19 PHE (label 2) -> contact at the 4.5 A cutoff
+      native partner was PD-L1 auth 120 GLY at 3.73 A; here that residue is 5.74 A away  -- DIFFERENT partner, so RFD4's proposed pose is not the native pose; AF3 decides the pose, this is only the proposal
+
+ms05  78 aa binder, 27 coordinate-conditioned residues
+    provenance: [5, 6, 1, 15] grouping matches segments; all 21 contact residues at native identity, 6 passengers redesigned
+      passengers: 65L->VAL@5, 67W->TRP@7, 123C->VAL@57, 125A->THR@59, 129A->GLY@63, 135K->VAL@69
+      native Cys123 was redesigned to VAL at binder 57
+    M3 = PD-1 auth 84E -> provenance label B15 -> binder residue 27 (GLU), sequence condition GLU
+    hold-out fit: M1+M2+M4 backbone, 104 atoms, RMSD 0.26 A (M3 excluded from the fit)
+    M3 deviation under that fit: CA 1.09 A, all-atom RMSD 1.07 A over 9 shared heavy atoms
+      per atom: CG 0.41, CD 0.73, CB 0.81, OE1 0.96, OE2 1.04, CA 1.09, C 1.19, N 1.26, O 1.65
+    whole-motif fit (all 27, for context): RMSD 0.35 A over 108 atoms
+    internal check (no superposition): M3 CA to the other 26 motif CAs, largest change 1.04 A (at M4 130)
+    contact in the generated complex: M3 closest heavy atom to chain A is 3.24 A, at PD-L1 auth 19 PHE (label 2) -> contact at the 4.5 A cutoff
+      native partner was PD-L1 auth 120 GLY at 3.73 A; here that residue is 5.58 A away  -- DIFFERENT partner, so RFD4's proposed pose is not the native pose; AF3 decides the pose, this is only the proposal
+
+summary
+  id      M3 at  fit RMSD  M3 CA dev  M3 RMSD  internal  contact   partner
+  ms01       39      0.22       1.29     1.49      1.39     4.04   18!=nat
+  ms02       31      0.21       1.08     1.28      1.15     4.03   18!=nat
+  ms03       32      0.19       0.38     0.85      0.47     3.42   19!=nat
+  ms04       38      0.20       1.24     1.24      1.37     4.39   19!=nat
+  ms05       27      0.26       1.09     1.07      1.04     3.24   19!=nat
+
+All 5 ms candidates: the generated mmCIF's own provenance maps a glutamate to PD-1 auth 84, and that glutamate sits within 1.29 A (CA, worst case) of native Glu84 after a fit that excluded it.
+M3 is therefore verified structurally, not by the single-letter sequence match.
+It is also within 4.5 A of PD-L1 in every candidate, so the retained residue sits at an interface in RFD4's proposed complex.
+
+IMPORTANT, do not overclaim: in 5 of 5 candidates M3's closest PD-L1 residue is NOT the one Glu84 touches in 4ZQK (auth 120 GLY). RFD4 conditioned the motif's internal geometry, not its pose against
+the target, so the proposed docking pose is its own prediction. What is verified here is that the motif residues were retained at native geometry
+-- NOT that the candidates reproduce the native PD-1 binding pose. Whether a candidate reaches the Tyr56/Met115/Tyr123 surface is decided by AlphaFold 3
+in step 5 (scripts/score.py), not by this file.
+
+With this, all 21 retained PD-1 contacts are verified: 20 by sequence (motif_verification.txt) and Glu84 structurally here.

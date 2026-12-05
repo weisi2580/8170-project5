@@ -26,5 +26,10 @@ CAVEAT on the strength of this evidence, by segment:
   M1 (V.N.Y) is moderate.
   M3 is a SINGLE glutamate, so the pattern 'E' matches any Glu in the sequence.
     Its match is NOT evidence that Glu84 was retained -- sequence alone cannot
-    show that. Verify M3 structurally if the deck needs to claim it.
+    show that. The position printed above for M3 is the FIRST glutamate after
+    M2, which is usually the wrong residue: the generated mmCIF's provenance
+    puts ms01's M3 at binder 39, not 32. Ignore the M3 offset reported here.
 So: 20 of the 21 contacts are verified by sequence; Glu84 is not.
+
+Glu84 IS verified structurally in results/motif_m3_structural.txt, which reads
+the mmCIF provenance columns and holds M3 out of a motif-backbone superposition.
