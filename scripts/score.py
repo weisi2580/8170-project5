@@ -37,8 +37,8 @@ CUTOFF = 4.5
 HOTSPOTS_AF3 = (39, 98, 106)       # auth Tyr56 / Met115 / Tyr123 minus 17
 HOTSPOT_LABELS = {39: "Tyr56", 98: "Met115", 106: "Tyr123"}
 TARGET_LEN = 115
-OUT_TSV = "results/scores.tsv"
-OUT_TXT = "results/scores_summary.txt"
+OUT_TSV = "scores.tsv"            # written inside --out-dir
+OUT_TXT = "scores_summary.txt"
 
 
 # ---------- mmCIF ----------
@@ -246,19 +246,38 @@ def score_model(cif, summary_path, full_path):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--pred-dir", default="predictions")
+    ap.add_argument("--out-dir", default="results",
+                    help="where scores.tsv / scores_summary.txt go. Point this somewhere "
+                         "else when testing against a synthetic fixture, so a dry run can "
+                         "never be mistaken for real results.")
     args = ap.parse_args()
+    out_tsv = os.path.join(args.out_dir, OUT_TSV)
+    out_txt = os.path.join(args.out_dir, OUT_TXT)
 
+    # The AlphaFold Server unpacks each job as e.g. "fold_p5_dn01_pdl1". \b does NOT match
+    # between "_" and "d" -- underscore is a word character -- so a \b-anchored pattern finds
+    # nothing in the real download. Treat "_" as a separator explicitly.
+    ID_RE = re.compile(r"(?:^|[^A-Za-z0-9])(dn|ms)(\d{2})(?![0-9])", re.I)
     cands = {}
     for p in sorted(glob.glob(os.path.join(args.pred_dir, "*"))):
-        m = re.search(r"\b(dn|ms)(\d{2})\b", os.path.basename(p), re.I)
-        if m and os.path.isdir(p):
-            cands[f"{m.group(1).lower()}{m.group(2)}"] = p
+        if not os.path.isdir(p):
+            continue
+        m = ID_RE.search(os.path.basename(p))
+        if not m:
+            continue
+        cid = f"{m.group(1).lower()}{m.group(2)}"
+        if cid in cands:
+            print(f"ERROR: both {os.path.basename(cands[cid])} and {os.path.basename(p)} "
+                  f"claim candidate {cid}. Candidate IDs must stay unique -- fix the "
+                  f"unpacked folder names and rerun.")
+            return 1
+        cands[cid] = p
     if not cands:
         print(f"No candidate directories under {args.pred_dir}/ matching dnNN / msNN.")
         print("Unpack the AlphaFold Server download there, one folder per candidate.")
         return 1
 
-    os.makedirs("results", exist_ok=True)
+    os.makedirs(args.out_dir, exist_ok=True)
     rows, lines = [], []
     for cid in sorted(cands):
         models = find_models(cands[cid])
@@ -297,7 +316,7 @@ def main():
             "best_rank", "interface_pae", "binder_plddt", "ptm", "ranking_score",
             "has_clash", "on_target", "n_hotspots", "binder_chain", "binder_len",
             "hotspot_detail", "cif", "note"]
-    with open(OUT_TSV, "w") as fh:
+    with open(out_tsv, "w") as fh:
         fh.write("\t".join(cols) + "\n")
         for r in rows:
             fh.write("\t".join(
@@ -307,7 +326,7 @@ def main():
 
     ok = [r for r in rows if r.get("status") == "ok"]
     on = [r for r in ok if r.get("on_target")]
-    with open(OUT_TXT, "w") as fh:
+    with open(out_txt, "w") as fh:
         fh.write("Slide 9 order: on-target gate first, then rank survivors by ipTM,\n")
         fh.write("break close scores with interface PAE and binder pLDDT.\n")
         fh.write(f"Hotspot cutoff {CUTOFF} A heavy-atom; AF3 numbering "
@@ -325,7 +344,7 @@ def main():
         fh.write("\nFive per setting makes this descriptive, not powered. "
                  "These are predicted structures and model confidence, never affinity.\n")
 
-    print(f"\nwrote {OUT_TSV} and {OUT_TXT}")
+    print(f"\nwrote {out_tsv} and {out_txt}")
     print(f"{len(ok)} scored, {len(on)} on-target")
     return 0
 

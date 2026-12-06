@@ -11,6 +11,7 @@ Failed candidates stay on the axis with their IDs -- slide 7 commits to reportin
 
 Run under SLURM with the rfd4 venv (matplotlib lives there).
 """
+import argparse
 import csv
 import os
 import sys
@@ -19,7 +20,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 
-SCORES = "results/scores.tsv"
+SCORES = "results/scores.tsv"     # overridable with --scores / --outdir
 OUTDIR = "figures"
 HOTSPOTS = ["Tyr56", "Met115", "Tyr123"]
 C_DN, C_MS = "#4878a8", "#c07a3e"      # de novo, motif
@@ -134,6 +135,15 @@ def fig3(rows):
 
 
 def main():
+    global SCORES, OUTDIR
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--scores", default=SCORES)
+    ap.add_argument("--outdir", default=OUTDIR,
+                    help="where the PNGs go. Point --scores and --outdir elsewhere when "
+                         "testing against a synthetic fixture, so a dry run cannot be "
+                         "mistaken for real figures.")
+    a = ap.parse_args()
+    SCORES, OUTDIR = a.scores, a.outdir
     os.makedirs(OUTDIR, exist_ok=True)
     rows = load()
     print(f"{len(rows)} candidate(s) from {SCORES}")
