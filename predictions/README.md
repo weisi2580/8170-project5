@@ -53,13 +53,33 @@ sameness is the whole basis of the comparison, so please do not change any job s
 | dn01–dn05 | de novo | 65–80 aa |
 | ms01–ms05 | motif scaffolding | 66–78 aa |
 
+## The native reference run (already here)
+
+`predictions/fold_4zqk_native_pd1_pdl1_reference.zip` is an AlphaFold 3 run of the **native**
+4ZQK PD-1/PD-L1 complex. It is not a design and is never scored as one: it is the anchor that
+says what AF3 reports for a complex known to exist, and the ceiling to read candidate scores
+against. It is also a self-test of the hotspot numbering -- native PD-1 must contact
+Tyr56/Met115/Tyr123, and if it does not, the AF3-numbering conversion is wrong.
+
+Extract it outside the repo (it is 13 MB unpacked, and the zip is what we track), then pass it
+to the scorer:
+
+```bash
+REF=/project/wliu9/claude_scratch/af3_native_ref
+mkdir -p $REF && unzip -q predictions/fold_4zqk_native_pd1_pdl1_reference.zip -d $REF
+python3 -I scripts/score.py --reference $REF
+```
+
+Measured 2026-12-06 from the top-ranked model: **ipTM 0.87, interface PAE 5.35, PD-1 pLDDT
+88.75, 3/3 hotspots**.
+
 ## After the results are in
 
 Someone runs, on the cluster:
 
 ```bash
 source /project/wliu9/rfd4/venv/bin/activate
-python scripts/score.py      # -> results/scores.tsv, results/scores_summary.txt
+python scripts/score.py --reference $REF   # -> results/scores.tsv, results/scores_summary.txt
 python scripts/plots.py      # -> figures/fig1..3
 ```
 

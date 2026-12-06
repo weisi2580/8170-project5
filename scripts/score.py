@@ -246,6 +246,12 @@ def score_model(cif, summary_path, full_path):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--pred-dir", default="predictions")
+    ap.add_argument("--reference", default=None,
+                    help="directory holding the AF3 run of the NATIVE 4ZQK PD-1/PD-L1 "
+                         "complex. Scored as an anchor, never as a design: it is reported "
+                         "separately and left out of every de novo / motif statistic. It is "
+                         "also a self-test -- if native PD-1 does not contact "
+                         "Tyr56/Met115/Tyr123, the hotspot numbering is wrong.")
     ap.add_argument("--out-dir", default="results",
                     help="where scores.tsv / scores_summary.txt go. Point this somewhere "
                          "else when testing against a synthetic fixture, so a dry run can "
@@ -312,6 +318,34 @@ def main():
         print(f"      binder chain {top.get('binder_chain')} ({top.get('binder_len')} aa), "
               f"contacts {top.get('hotspot_detail')}")
 
+    ref = None
+    if args.reference:
+        models = find_models(args.reference)
+        if not models:
+            print(f"reference: no *model*.cif under {args.reference} -- skipped")
+        else:
+            scored = [dict(score_model(c, sj, fj), rank=rk)
+                      for rk, c, sj, fj in models]
+            ref = next((s for s in scored if s["rank"] == 0), scored[0])
+            ref["candidate"] = "native_4zqk"
+            ref["status"] = "reference"
+            ref["n_models"] = len(scored)
+            best = max(scored, key=lambda s: (s.get("iptm") or -1))
+            ref["best_iptm_of_models"] = best.get("iptm")
+            ref["best_rank"] = best["rank"]
+            ref["cif"] = os.path.basename(models[0][1])
+            rows.append(ref)
+            print()
+            print(f"REFERENCE native 4ZQK PD-1/PD-L1  ipTM {ref.get('iptm')}  "
+                  f"ifacePAE {ref.get('interface_pae')}  "
+                  f"PD-1 pLDDT {ref.get('binder_plddt')}  "
+                  f"[{ref.get('n_hotspots', 0)}/3: "
+                  f"{', '.join(ref.get('hotspots_reached') or []) or 'none'}]")
+            print(f"      contacts {ref.get('hotspot_detail')}")
+            if ref.get("n_hotspots", 0) < 3:
+                print("      WARNING: native PD-1 should contact all three hotspots. "
+                      "Fewer means the hotspot numbering or chain assignment is wrong.")
+
     cols = ["candidate", "status", "rank", "n_models", "iptm", "best_iptm_of_models",
             "best_rank", "interface_pae", "binder_plddt", "ptm", "ranking_score",
             "has_clash", "on_target", "n_hotspots", "binder_chain", "binder_len",
@@ -334,6 +368,15 @@ def main():
         for ln in lines:
             fh.write(ln + "\n")
         fh.write(f"\n{len(ok)} scored, {len(on)} on-target.\n")
+        if ref:
+            fh.write(f"\nANCHOR, not a design -- AlphaFold 3 on the native 4ZQK "
+                     f"PD-1/PD-L1 complex:\n")
+            fh.write(f"  ipTM {ref.get('iptm')}  interface PAE "
+                     f"{ref.get('interface_pae')}  PD-1 pLDDT "
+                     f"{ref.get('binder_plddt')}  "
+                     f"{ref.get('n_hotspots', 0)}/3 hotspots\n")
+            fh.write("  This is what AF3 says about a complex that is known to exist, so "
+                     "it is the ceiling to read candidate scores against.\n")
         for s in ("dn", "ms"):
             g = [r for r in on if r["candidate"].startswith(s)]
             if g:
