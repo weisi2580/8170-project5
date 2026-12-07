@@ -1,0 +1,96 @@
+>query
+STYVVNLYKLGSSNQTDKVAELCTTGGKPGEDSSVTLESGSTYLVGKISLGPKAQIFESQTFVASL
+>tr|A0A8K9X1B9|A0A8K9X1B9_ONCMY/13-61 [subseq from] Uncharacterized protein OS=Oncorhynchus mykiss OX=8022 PE=4 SV=1
+------------SNVTDSQTSI--GPGSNVTDSQTSIGPGSNVTDSQTSIGPGSNVTDSQTSI---
+>tr|A0A8K9X1B9|A0A8K9X1B9_ONCMY/28-75 [subseq from] Uncharacterized protein OS=Oncorhynchus mykiss OX=8022 PE=4 SV=1
+--------------VTDSQTSI--GPGSNVTDSQTSIGPGSNVTDSQTSIGPGSNVTDSQTSIA--
+>tr|A0A8K9X1B9|A0A8K9X1B9_ONCMY/63-101 [subseq from] Uncharacterized protein OS=Oncorhynchus mykiss OX=8022 PE=4 SV=1
+-------------------------PGSNVTDSQTSIAPGSNVTDSQTSIGPGSNVTDSQTSIA--
+>tr|A0A8K9X1B9|A0A8K9X1B9_ONCMY/117-162 [subseq from] Uncharacterized protein OS=Oncorhynchus mykiss OX=8022 PE=4 SV=1
+------------SNVTDS--QTSNSSGSNVTDSQTSIGPGSNVTDSQTSIGPGSNVTDSQ------
+>tr|A0A8K9X1B9|A0A8K9X1B9_ONCMY/159-191 [subseq from] Uncharacterized protein OS=Oncorhynchus mykiss OX=8022 PE=4 SV=1
+------------------------------TDSQTSIGPGSNVTDSQTSIGPRSNVTDSQTSI---
+>tr|A0A8K9X1B9|A0A8K9X1B9_ONCMY/196-243 [subseq from] Uncharacterized protein OS=Oncorhynchus mykiss OX=8022 PE=4 SV=1
+-------------NVTDSQTSI--GPGSNVTDSQTSIAPGSNVTDSQTSIGPRSNVTDSQTSI---
+>tr|A0A8K9X1B9|A0A8K9X1B9_ONCMY/246-282 [subseq from] Uncharacterized protein OS=Oncorhynchus mykiss OX=8022 PE=4 SV=1
+--------------------------GSNVTDSQTSKSSGSNVTDSQTSIGPRSNVTDSQTSI---
+>tr|A0A8K9X1B9|A0A8K9X1B9_ONCMY/286-334 [subseq from] Uncharacterized protein OS=Oncorhynchus mykiss OX=8022 PE=4 SV=1
+------------SNVTDSQTSI--APGSNVTDSQTSIAPGSNVTDSQTSIGPGSNVTDSQTSI---
+>tr|A0A8K9X1B9|A0A8K9X1B9_ONCMY/388-426 [subseq from] Uncharacterized protein OS=Oncorhynchus mykiss OX=8022 PE=4 SV=1
+-------------------------PGSNVTDSQTSNSSGSNVTDSQTSIGPGSNVTDSQTSIA--
+>tr|A0A8K9X1B9|A0A8K9X1B9_ONCMY/432-464 [subseq from] Uncharacterized protein OS=Oncorhynchus mykiss OX=8022 PE=4 SV=1
+------------------------------TDSQTSIGPGSNVTDSQTSIGPRSNVTDSQTSI---
+>tr|A0A8K9X1B9|A0A8K9X1B9_ONCMY/482-529 [subseq from] Uncharacterized protein OS=Oncorhynchus mykiss OX=8022 PE=4 SV=1
+-------------NVTDSQTSI--GPGSNVTDSQTSIGPGSNVTDSQTSIGPGSNVTDSQTSI---
+>tr|A0A8K9X1B9|A0A8K9X1B9_ONCMY/518-556 [subseq from] Uncharacterized protein OS=Oncorhynchus mykiss OX=8022 PE=4 SV=1
+-------------------------PGSNVTDSQTSIAPGSNVTDSQTSIGPGSNVTDSQTSIA--
+>tr|A0A8K9X1B9|A0A8K9X1B9_ONCMY/561-607 [subseq from] Uncharacterized protein OS=Oncorhynchus mykiss OX=8022 PE=4 SV=1
+--------------VTDSQTSI--GPGSNVTDSQTSNSSGSNVTDSQTSIGPGSNVTDSQTSI---
+>tr|A0A8K9X1B9|A0A8K9X1B9_ONCMY/614-646 [subseq from] Uncharacterized protein OS=Oncorhynchus mykiss OX=8022 PE=4 SV=1
+------------------------------TDSQTSIGPGSNVTDSQTSIGPRSNVTDSQTSI---
+>tr|A0A7M5UL36|A0A7M5UL36_9CNID/3-23 [subseq from] Uncharacterized protein OS=Clytia hemisphaerica OX=252671 PE=4 SV=1
+---------------------LTTHGGKPLEDQALTTQGGAQ------------------------
+>tr|A0A7M5UL36|A0A7M5UL36_9CNID/24-51 [subseq from] Uncharacterized protein OS=Clytia hemisphaerica OX=252671 PE=4 SV=1
+--------------HTDLTEmALTTHGGKPLEDQALTTQGGA-------------------------
+>tr|A0A7M5UL36|A0A7M5UL36_9CNID/91-122 [subseq from] Uncharacterized protein OS=Clytia hemisphaerica OX=252671 PE=4 SV=1
+----------GGAQQTDLTEMvLTTHGGVPLEDQALTTHGGK-------------------------
+>tr|A0A7M5UL36|A0A7M5UL36_9CNID/155-174 [subseq from] Uncharacterized protein OS=Clytia hemisphaerica OX=252671 PE=4 SV=1
+---------------------LTTHGGKPLEDQALTTHGGA-------------------------
+>tr|A0A7M5UL36|A0A7M5UL36_9CNID/196-215 [subseq from] Uncharacterized protein OS=Clytia hemisphaerica OX=252671 PE=4 SV=1
+--------------------ALTTHGGKPLEDQALTIHGG--------------------------
+>tr|A0A7M5UZZ3|A0A7M5UZZ3_9CNID/3-23 [subseq from] Uncharacterized protein OS=Clytia hemisphaerica OX=252671 PE=4 SV=1
+---------------------LTTHGGKPLEDQALTTQGGAQ------------------------
+>tr|A0A7M5UZZ3|A0A7M5UZZ3_9CNID/22-51 [subseq from] Uncharacterized protein OS=Clytia hemisphaerica OX=252671 PE=4 SV=1
+------------AQHTDLTEmALTTHGGKPLEDQALTTQGGA-------------------------
+>tr|A0A7M5UZZ3|A0A7M5UZZ3_9CNID/91-122 [subseq from] Uncharacterized protein OS=Clytia hemisphaerica OX=252671 PE=4 SV=1
+----------GGAQQTDLTEMvLTTHGGVPLEDQALTTHGGK-------------------------
+>tr|A0A7M5UZZ3|A0A7M5UZZ3_9CNID/185-203 [subseq from] Uncharacterized protein OS=Clytia hemisphaerica OX=252671 PE=4 SV=1
+----------------------TTHGGVPLEDQALTTHGGK-------------------------
+>tr|A0A7M5UZZ3|A0A7M5UZZ3_9CNID/279-294 [subseq from] Uncharacterized protein OS=Clytia hemisphaerica OX=252671 PE=4 SV=1
+-------------------------GGKPLEDQALTTHGGK-------------------------
+>tr|A0A7M5UQR0|A0A7M5UQR0_9CNID/3-23 [subseq from] Cnidarian restricted protein OS=Clytia hemisphaerica OX=252671 PE=4 SV=1
+---------------------LTTHGGKPLEDQALTTQGGAQ------------------------
+>tr|A0A7M5UQR0|A0A7M5UQR0_9CNID/31-51 [subseq from] Cnidarian restricted protein OS=Clytia hemisphaerica OX=252671 PE=4 SV=1
+--------------------ALTTHGGKPLEDQALTTQGGA-------------------------
+>tr|A0A7M5UQR0|A0A7M5UQR0_9CNID/50-80 [subseq from] Cnidarian restricted protein OS=Clytia hemisphaerica OX=252671 PE=4 SV=1
+-----------GAQRTDLTEmALTIHGGKPLEDQALTTHGGK-------------------------
+>tr|A0A7M5UQR0|A0A7M5UQR0_9CNID/91-122 [subseq from] Cnidarian restricted protein OS=Clytia hemisphaerica OX=252671 PE=4 SV=1
+----------GGAQQTDLTEMvLTTHGGVPLEDQALTTHGGK-------------------------
+>tr|A0A7M5UQR0|A0A7M5UQR0_9CNID/155-174 [subseq from] Cnidarian restricted protein OS=Clytia hemisphaerica OX=252671 PE=4 SV=1
+---------------------LTTHGGKPLEDQALTTHGGA-------------------------
+>tr|A0A7M5UQR0|A0A7M5UQR0_9CNID/172-203 [subseq from] Cnidarian restricted protein OS=Clytia hemisphaerica OX=252671 PE=4 SV=1
+----------GGAQQTDLTEmALTTHGGVPLEDQALTTHGGK-------------------------
+>tr|A0A7M5UQR0|A0A7M5UQR0_9CNID/210-229 [subseq from] Cnidarian restricted protein OS=Clytia hemisphaerica OX=252671 PE=4 SV=1
+---------------------LTTHGGKPLEDQALTTHGGK-------------------------
+>tr|A0A7M5TSA3|A0A7M5TSA3_9CNID/3-23 [subseq from] Cnidarian restricted protein OS=Clytia hemisphaerica OX=252671 PE=4 SV=1
+---------------------LTTHGGKPLEDQALTTQGGAQ------------------------
+>tr|A0A7M5TSA3|A0A7M5TSA3_9CNID/24-51 [subseq from] Cnidarian restricted protein OS=Clytia hemisphaerica OX=252671 PE=4 SV=1
+--------------HTDLTEmALTTHGGKPLEDQALTTQGGA-------------------------
+>tr|A0A7M5TSA3|A0A7M5TSA3_9CNID/91-122 [subseq from] Cnidarian restricted protein OS=Clytia hemisphaerica OX=252671 PE=4 SV=1
+----------GGAQQTDLTEMvLTTHGGVPLEDQALTTHGGK-------------------------
+>tr|A0A7M5TSA3|A0A7M5TSA3_9CNID/142-161 [subseq from] Cnidarian restricted protein OS=Clytia hemisphaerica OX=252671 PE=4 SV=1
+---------------------LTTHGGKPLEDQALTIHGGK-------------------------
+>tr|A0A7M5TSA3|A0A7M5TSA3_9CNID/193-208 [subseq from] Cnidarian restricted protein OS=Clytia hemisphaerica OX=252671 PE=4 SV=1
+--------------------ALTTHGGKPLEDQALT------------------------------
+>tr|A0A7M5UH82|A0A7M5UH82_9CNID/3-23 [subseq from] Cnidarian restricted protein OS=Clytia hemisphaerica OX=252671 PE=4 SV=1
+---------------------LTTHGGKPLEDQALTTQGGAQ------------------------
+>tr|A0A7M5UH82|A0A7M5UH82_9CNID/22-51 [subseq from] Cnidarian restricted protein OS=Clytia hemisphaerica OX=252671 PE=4 SV=1
+------------AQHTDLTEmALTTHGGKPLEDQALTTQGGA-------------------------
+>tr|A0A7M5UH82|A0A7M5UH82_9CNID/51-80 [subseq from] Cnidarian restricted protein OS=Clytia hemisphaerica OX=252671 PE=4 SV=1
+------------AQRTDLTEmALTIHGGKPLEDQALTTHGGK-------------------------
+>tr|A0A7M5UH82|A0A7M5UH82_9CNID/91-120 [subseq from] Cnidarian restricted protein OS=Clytia hemisphaerica OX=252671 PE=4 SV=1
+----------GGAQQTDLTEMvLTTHGGVPLEDQALTTHG---------------------------
+>tr|A0A7M5UH82|A0A7M5UH82_9CNID/116-135 [subseq from] Cnidarian restricted protein OS=Clytia hemisphaerica OX=252671 PE=4 SV=1
+---------------------LTTHGGKPLEDQALTIHGGK-------------------------
+>tr|A0A7M5UH82|A0A7M5UH82_9CNID/155-174 [subseq from] Cnidarian restricted protein OS=Clytia hemisphaerica OX=252671 PE=4 SV=1
+---------------------LTTHGGKPLEDQALTTHGGK-------------------------
+>tr|A0A7M5UH82|A0A7M5UH82_9CNID/168-187 [subseq from] Cnidarian restricted protein OS=Clytia hemisphaerica OX=252671 PE=4 SV=1
+---------------------LTTHGGKPLEDQALTTHGGK-------------------------
+>tr|A0A7M5TSB3|A0A7M5TSB3_9CNID/22-51 [subseq from] Cnidarian restricted protein OS=Clytia hemisphaerica OX=252671 PE=4 SV=1
+------------AQHTDLTEmALTTHGGKPLEDQALTTQGGA-------------------------
+>tr|A0A7M5WQ99|A0A7M5WQ99_9CNID/24-51 [subseq from] Cnidarian restricted protein OS=Clytia hemisphaerica OX=252671 PE=4 SV=1
+--------------HTDLTEmALTTHGGKPLEDQALTTQGGA-------------------------
+>tr|A0A7M5UTE1|A0A7M5UTE1_9CNID/3-23 [subseq from] Cnidarian restricted protein OS=Clytia hemisphaerica OX=252671 PE=4 SV=1
+---------------------LTTHGGKPLEDQALTTQGGAQ------------------------
+>tr|A0A7M5UTE1|A0A7M5UTE1_9CNID/24-51 [subseq from] Cnidarian restricted protein OS=Clytia hemisphaerica OX=252671 PE=4 SV=1
+--------------HTDLTEmALTTHGGKPLEDQALTTQGGA-------------------------

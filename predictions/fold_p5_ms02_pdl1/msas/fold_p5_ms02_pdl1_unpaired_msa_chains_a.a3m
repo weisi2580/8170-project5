@@ -1,0 +1,70 @@
+>query
+STYVVNLYKLGSSNQTDKVAELCTTGGKPGEDSSVTLESGSTYLVGKISLGPKAQIFESQTFVASL
+>UniRef90_A0A8K9X1B9/13-61 [subseq from] Uncharacterized protein n=1 Tax=Oncorhynchus mykiss TaxID=8022 RepID=A0A8K9X1B9_ONCMY
+------------SNVTDSQTSI--GPGSNVTDSQTSIGPGSNVTDSQTSIGPGSNVTDSQTSI---
+>UniRef90_A0A8K9X1B9/28-75 [subseq from] Uncharacterized protein n=1 Tax=Oncorhynchus mykiss TaxID=8022 RepID=A0A8K9X1B9_ONCMY
+--------------VTDSQTSI--GPGSNVTDSQTSIGPGSNVTDSQTSIGPGSNVTDSQTSIA--
+>UniRef90_A0A8K9X1B9/63-101 [subseq from] Uncharacterized protein n=1 Tax=Oncorhynchus mykiss TaxID=8022 RepID=A0A8K9X1B9_ONCMY
+-------------------------PGSNVTDSQTSIAPGSNVTDSQTSIGPGSNVTDSQTSIA--
+>UniRef90_A0A8K9X1B9/117-162 [subseq from] Uncharacterized protein n=1 Tax=Oncorhynchus mykiss TaxID=8022 RepID=A0A8K9X1B9_ONCMY
+------------SNVTDS--QTSNSSGSNVTDSQTSIGPGSNVTDSQTSIGPGSNVTDSQ------
+>UniRef90_A0A8K9X1B9/159-191 [subseq from] Uncharacterized protein n=1 Tax=Oncorhynchus mykiss TaxID=8022 RepID=A0A8K9X1B9_ONCMY
+------------------------------TDSQTSIGPGSNVTDSQTSIGPRSNVTDSQTSI---
+>UniRef90_A0A8K9X1B9/196-243 [subseq from] Uncharacterized protein n=1 Tax=Oncorhynchus mykiss TaxID=8022 RepID=A0A8K9X1B9_ONCMY
+-------------NVTDSQTSI--GPGSNVTDSQTSIAPGSNVTDSQTSIGPRSNVTDSQTSI---
+>UniRef90_A0A8K9X1B9/246-282 [subseq from] Uncharacterized protein n=1 Tax=Oncorhynchus mykiss TaxID=8022 RepID=A0A8K9X1B9_ONCMY
+--------------------------GSNVTDSQTSKSSGSNVTDSQTSIGPRSNVTDSQTSI---
+>UniRef90_A0A8K9X1B9/286-334 [subseq from] Uncharacterized protein n=1 Tax=Oncorhynchus mykiss TaxID=8022 RepID=A0A8K9X1B9_ONCMY
+------------SNVTDSQTSI--APGSNVTDSQTSIAPGSNVTDSQTSIGPGSNVTDSQTSI---
+>UniRef90_A0A8K9X1B9/388-426 [subseq from] Uncharacterized protein n=1 Tax=Oncorhynchus mykiss TaxID=8022 RepID=A0A8K9X1B9_ONCMY
+-------------------------PGSNVTDSQTSNSSGSNVTDSQTSIGPGSNVTDSQTSIA--
+>UniRef90_A0A8K9X1B9/482-529 [subseq from] Uncharacterized protein n=1 Tax=Oncorhynchus mykiss TaxID=8022 RepID=A0A8K9X1B9_ONCMY
+-------------NVTDSQTSI--GPGSNVTDSQTSIGPGSNVTDSQTSIGPGSNVTDSQTSI---
+>UniRef90_A0A8K9X1B9/561-607 [subseq from] Uncharacterized protein n=1 Tax=Oncorhynchus mykiss TaxID=8022 RepID=A0A8K9X1B9_ONCMY
+--------------VTDSQTSI--GPGSNVTDSQTSNSSGSNVTDSQTSIGPGSNVTDSQTSI---
+>UniRef90_A0A7M5UZZ3/3-23 [subseq from] Uncharacterized protein n=1 Tax=Clytia hemisphaerica TaxID=252671 RepID=A0A7M5UZZ3_9CNID
+---------------------LTTHGGKPLEDQALTTQGGAQ------------------------
+>UniRef90_A0A7M5UZZ3/22-51 [subseq from] Uncharacterized protein n=1 Tax=Clytia hemisphaerica TaxID=252671 RepID=A0A7M5UZZ3_9CNID
+------------AQHTDLTEmALTTHGGKPLEDQALTTQGGA-------------------------
+>UniRef90_A0A7M5UZZ3/91-122 [subseq from] Uncharacterized protein n=1 Tax=Clytia hemisphaerica TaxID=252671 RepID=A0A7M5UZZ3_9CNID
+----------GGAQQTDLTEMvLTTHGGVPLEDQALTTHGGK-------------------------
+>UniRef90_A0A7M5UZZ3/185-203 [subseq from] Uncharacterized protein n=1 Tax=Clytia hemisphaerica TaxID=252671 RepID=A0A7M5UZZ3_9CNID
+----------------------TTHGGVPLEDQALTTHGGK-------------------------
+>UniRef90_A0A7M5UZZ3/279-294 [subseq from] Uncharacterized protein n=1 Tax=Clytia hemisphaerica TaxID=252671 RepID=A0A7M5UZZ3_9CNID
+-------------------------GGKPLEDQALTTHGGK-------------------------
+>UniRef90_A0A7M5UQR0/31-51 [subseq from] Cnidarian restricted protein n=2 Tax=Clytia hemisphaerica TaxID=252671 RepID=A0A7M5UQR0_9CNID
+--------------------ALTTHGGKPLEDQALTTQGGA-------------------------
+>UniRef90_A0A7M5UQR0/50-80 [subseq from] Cnidarian restricted protein n=2 Tax=Clytia hemisphaerica TaxID=252671 RepID=A0A7M5UQR0_9CNID
+-----------GAQRTDLTEmALTIHGGKPLEDQALTTHGGK-------------------------
+>UniRef90_A0A7M5UQR0/155-174 [subseq from] Cnidarian restricted protein n=2 Tax=Clytia hemisphaerica TaxID=252671 RepID=A0A7M5UQR0_9CNID
+---------------------LTTHGGKPLEDQALTTHGGA-------------------------
+>UniRef90_A0A7M5UQR0/172-203 [subseq from] Cnidarian restricted protein n=2 Tax=Clytia hemisphaerica TaxID=252671 RepID=A0A7M5UQR0_9CNID
+----------GGAQQTDLTEmALTTHGGVPLEDQALTTHGGK-------------------------
+>UniRef90_A0A7M5UQR0/210-229 [subseq from] Cnidarian restricted protein n=2 Tax=Clytia hemisphaerica TaxID=252671 RepID=A0A7M5UQR0_9CNID
+---------------------LTTHGGKPLEDQALTTHGGK-------------------------
+>UniRef90_A0A7M5TSA3/24-51 [subseq from] Cnidarian restricted protein n=3 Tax=Clytia hemisphaerica TaxID=252671 RepID=A0A7M5TSA3_9CNID
+--------------HTDLTEmALTTHGGKPLEDQALTTQGGA-------------------------
+>UniRef90_A0A7M5TSA3/142-161 [subseq from] Cnidarian restricted protein n=3 Tax=Clytia hemisphaerica TaxID=252671 RepID=A0A7M5TSA3_9CNID
+---------------------LTTHGGKPLEDQALTIHGGK-------------------------
+>UniRef90_A0A7M5TSA3/193-208 [subseq from] Cnidarian restricted protein n=3 Tax=Clytia hemisphaerica TaxID=252671 RepID=A0A7M5TSA3_9CNID
+--------------------ALTTHGGKPLEDQALT------------------------------
+>UniRef90_UPI0032E938C3/53-86 [subseq from] Programmed cell death protein 1 n=3 Tax=Homo sapiens TaxID=9606 RepID=UPI0032E938C3
+-SFVLNWYRMSPSNQTDKLAAFPEDRSQPGQDSRF-------------------------------
+>UniRef90_UPI0032E938C3/109-128 [subseq from] Programmed cell death protein 1 n=3 Tax=Homo sapiens TaxID=9606 RepID=UPI0032E938C3
+---------------------------------------SGTYLCGAISLAPKAQIKES-------
+>SRR5579859_4668671/68-98 [subseq from] SRR5579859_4668671
+----------------------TTVGMRPGTSPAITAETGGTYEIAaQANTGD--------------
+>SRR5579859_4668671/156-185 [subseq from] SRR5579859_4668671
+----------------------TTVGMKPGTSPAITAETGGTYEIAaQANTG---------------
+>SRR5579859_4668671/948-977 [subseq from] SRR5579859_4668671
+----------------------TTVGMRPGTSPAITAETGGTYEIAaQANTG---------------
+>SRR3954468_2030936/179-219 [subseq from] SRR3954468_2030936
+--------------QSVTFTATVTAGGTPLTSGTVTFSEGATTLGGPVPLGPAGT-----------
+>SRR3954468_2030936/947-987 [subseq from] SRR3954468_2030936
+--------------QSVTFTATVTAGGTPVSDGSVTFSEGATTLGGPVPLGPAGT-----------
+>SRR3954468_2030936/1139-1179 [subseq from] SRR3954468_2030936
+--------------QSVTFTATVTAGGTPVSEGSVTFSEGGTTLGGPVPLGPAGT-----------
+>SRR3954463_4372233/200-245 [subseq from] SRR3954463_4372233
+---------LGRLNACPTTARFGGAGGFACEQASKSLETGTERVLGRLNACPTTA-----------
+>SRR5215470_9559808/143-168 [subseq from] SRR5215470_9559808
+-----------------------QTGGRSGADGSLVLGSNSTLVVGSAS-----------------

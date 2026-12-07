@@ -1,0 +1,24 @@
+>query
+DHSFSLTSTEVLNVYLVDTSPSGSNQTDKVMEFSSSGPESSVTLEPSTTYLLGKISLAPKAQITESEPFTTSP
+>UniRef90_UPI0003F05CD0/32-74 [subseq from] titin-like n=1 Tax=Saccoglossus kowalevskii TaxID=10224 RepID=UPI0003F05CD0
+------------GSVIVHYKPDGSNEWQNVTVASSDNSVDLINLKPNTTYTIQVA------------------
+>UniRef90_UPI0003F05CD0/796-838 [subseq from] titin-like n=1 Tax=Saccoglossus kowalevskii TaxID=10224 RepID=UPI0003F05CD0
+------------GSVIVHYKPDGSNEWQNVTVASSDNSVDLINLEPNTTYTIQVA------------------
+>UniRef90_UPI0003F05CD0/1560-1602 [subseq from] titin-like n=1 Tax=Saccoglossus kowalevskii TaxID=10224 RepID=UPI0003F05CD0
+------------GSVIVHYKPDGSNEWQNVTVASSVNSVDLINLKPNTTYTIQVA------------------
+>UniRef90_UPI0003F05CD0/1753-1793 [subseq from] titin-like n=1 Tax=Saccoglossus kowalevskii TaxID=10224 RepID=UPI0003F05CD0
+--------------VIVHYKPDGSNEWQNVTVASSDNSVDLINLEPNTTYTIQVA------------------
+>UniRef90_UPI0003F05CD0/1942-1984 [subseq from] titin-like n=1 Tax=Saccoglossus kowalevskii TaxID=10224 RepID=UPI0003F05CD0
+------------GSVIVHYKPDGSNEWQNVTVASSVNSIDLINLKPNTTYTIQVA------------------
+>UniRef90_UPI0003F05CD0/2324-2366 [subseq from] titin-like n=1 Tax=Saccoglossus kowalevskii TaxID=10224 RepID=UPI0003F05CD0
+------------GSVIVHYMPDGSNEWQNVTVASSDNSVDLINLNPNTTYTIQVA------------------
+>UniRef90_A0A8C7I300/160-197 [subseq from] Uncharacterized protein n=1 Tax=Oncorhynchus kisutch TaxID=8019 RepID=A0A8C7I300_ONCKI
+-----------------------------CIEPASCGIEGSVCIEPASCGIKGSVCIEPASCVIEFS------
+>UniRef90_A0A967SNN6/70-104 [subseq from] SUMF1/EgtB/PvdO family nonheme iron enzyme n=2 Tax=Fodinibius sp. TaxID=1872440 RepID=A0A967SNN6_9BACT
+---------QMRDVYLIKTEPNGAMQWEKTFDWQYDDWGSSVQQ-----------------------------
+>UniRef90_A0A967SNN6/271-301 [subseq from] SUMF1/EgtB/PvdO family nonheme iron enzyme n=2 Tax=Fodinibius sp. TaxID=1872440 RepID=A0A967SNN6_9BACT
+------------DVYLIKTEPNGSSQWEKT--FGGSGTECGYSVQ----------------------------
+>UniRef90_A0A967SNN6/323-349 [subseq from] SUMF1/EgtB/PvdO family nonheme iron enzyme n=2 Tax=Fodinibius sp. TaxID=1872440 RepID=A0A967SNN6_9BACT
+------------DVYLIKTAPNGSSQWEKT--FGGSGYEWG--------------------------------
+>SRR5580698_3623299/39-72 [subseq from] SRR5580698_3623299
+---------------WVGTSPNSSNA---FYYNTASGTGTSATLQPGTTYYA---------------------
