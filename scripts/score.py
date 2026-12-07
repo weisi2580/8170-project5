@@ -302,6 +302,12 @@ def main():
         top["n_models"] = len(scored)
         top["best_iptm_of_models"] = best.get("iptm")
         top["best_rank"] = best["rank"]
+        # the spread across the 5 returned models is this job's own noise estimate -- the
+        # only principled way to say whether a gap between two candidates is meaningful
+        ipts = [s.get("iptm") for s in sorted(scored, key=lambda s: s["rank"])]
+        top["iptm_models"] = ",".join("" if v is None else str(v) for v in ipts)
+        known = [v for v in ipts if v is not None]
+        top["iptm_spread"] = round(max(known) - min(known), 3) if known else None
         rows.append(top)
 
         ip = top.get("iptm")
@@ -347,7 +353,8 @@ def main():
                       "Fewer means the hotspot numbering or chain assignment is wrong.")
 
     cols = ["candidate", "status", "rank", "n_models", "iptm", "best_iptm_of_models",
-            "best_rank", "interface_pae", "binder_plddt", "ptm", "ranking_score",
+            "best_rank", "iptm_models", "iptm_spread",
+            "interface_pae", "binder_plddt", "ptm", "ranking_score",
             "has_clash", "on_target", "n_hotspots", "binder_chain", "binder_len",
             "hotspot_detail", "cif", "note"]
     with open(out_tsv, "w") as fh:

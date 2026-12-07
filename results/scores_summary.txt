@@ -1,0 +1,24 @@
+Slide 9 order: on-target gate first, then rank survivors by ipTM,
+break close scores with interface PAE and binder pLDDT.
+Hotspot cutoff 4.5 A heavy-atom; AF3 numbering (39, 98, 106) = auth Tyr56/Met115/Tyr123.
+
+dn01  ipTM 0.39 (best of 5: 0.4)  ifacePAE 12.95  binder pLDDT 82.43  ON-TARGET [3/3: Tyr56, Met115, Tyr123]
+dn02  ipTM 0.75  ifacePAE 5.93  binder pLDDT 91.52  ON-TARGET [3/3: Tyr56, Met115, Tyr123]
+dn03  ipTM 0.79  ifacePAE 4.99  binder pLDDT 91.05  ON-TARGET [3/3: Tyr56, Met115, Tyr123]
+dn04  ipTM 0.88  ifacePAE 3.39  binder pLDDT 94.73  ON-TARGET [3/3: Tyr56, Met115, Tyr123]
+dn05  ipTM 0.84  ifacePAE 4.11  binder pLDDT 91.88  ON-TARGET [3/3: Tyr56, Met115, Tyr123]
+ms01  ipTM 0.84  ifacePAE 6.02  binder pLDDT 84.68  ON-TARGET [3/3: Tyr56, Met115, Tyr123]
+ms02  ipTM 0.85  ifacePAE 5.74  binder pLDDT 85.92  ON-TARGET [3/3: Tyr56, Met115, Tyr123]
+ms03  ipTM 0.9  ifacePAE 3.96  binder pLDDT 92.17  ON-TARGET [3/3: Tyr56, Met115, Tyr123]
+ms04  ipTM 0.26  ifacePAE 19.25  binder pLDDT 44.31  ON-TARGET [3/3: Tyr56, Met115, Tyr123]
+ms05  ipTM 0.87  ifacePAE 5.29  binder pLDDT 87.08  ON-TARGET [3/3: Tyr56, Met115, Tyr123]
+
+10 scored, 10 on-target.
+
+ANCHOR, not a design -- AlphaFold 3 on the native 4ZQK PD-1/PD-L1 complex:
+  ipTM 0.87  interface PAE 5.35  PD-1 pLDDT 88.75  3/3 hotspots
+  This is what AF3 says about a complex that is known to exist, so it is the ceiling to read candidate scores against.
+dn: 5 on-target, ipTM mean 0.730, max 0.880
+ms: 5 on-target, ipTM mean 0.744, max 0.900
+
+Five per setting makes this descriptive, not powered. These are predicted structures and model confidence, never affinity.
