@@ -70,8 +70,34 @@ scripts/    prepare_target.py, ...
 
 ## Status
 
-- [x] Target prepared and interface recomputed from 4ZQK
-- [ ] Design runs — 5 de novo, 5 motif scaffolding
-- [ ] Sequence design for generated backbones
-- [ ] AlphaFold 3 evaluation, candidate + PD-L1
-- [ ] Scoring: ipTM / pTM / PAE, interface overlap vs. the target surface
+- [x] Target prepared and interface recomputed from 4ZQK (4.5 A, `config/interface.csv`)
+- [x] Design runs — 5 de novo, 5 motif scaffolding, 10/10 usable (`designs/candidate_map.tsv`)
+- [x] Motif retention verified — all 21 PD-1 contacts, Glu84 structurally
+      (`results/motif_verification.txt`, `results/motif_m3_structural.txt`)
+- [ ] **AlphaFold 3 evaluation, candidate + PD-L1** — blocked, see below
+- [ ] Scoring: ipTM / interface PAE / binder pLDDT, interface overlap vs. the target surface
+- [ ] Figures and the results deck
+
+There is no "sequence design" step. RFD4-Proteina emits sequence as well as structure, so the
+ProteinMPNN stage the plan anticipated was never needed and was never run.
+
+## → The one step that needs a human right now
+
+**AlphaFold 3 has no public API, so one person must upload by hand. Full instructions:
+[`predictions/README.md`](predictions/README.md). Read that file before touching the server.**
+
+The short version, because getting this wrong costs a whole round trip:
+
+* Upload **the file `predictions/af3_jobs.json` itself**. It already holds all ten jobs —
+  each a designed binder paired with PD-L1 — so it is one submission, not ten.
+* **Do not type or paste sequences into the web form, and do not build a job by hand.** The
+  binder sequences exist only in that file; re-entering anything by hand produces a job that
+  is not one of our candidates, and it cannot be scored.
+* Download all ten results, keep all five ranked models each, and commit them under
+  `predictions/`.
+
+Done means: ten folders whose names contain `dn01`…`dn05`, `ms01`…`ms05`.
+
+Already here, and **not** one of the ten: `predictions/fold_4zqk_native_pd1_pdl1_reference.zip`,
+an AF3 run of the *native* PD-1/PD-L1 complex. It is a positive control and an anchor
+(ipTM 0.87), never a design, and it is scored separately via `score.py --reference`.
