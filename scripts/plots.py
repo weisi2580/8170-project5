@@ -33,7 +33,14 @@ CUTOFF = 4.5
 C_DN, C_MS = "#4878a8", "#c07a3e"      # de novo, motif
 C_OFF = "#b0b0b0"
 C_REF = "#555555"
-FS = 11                                 # base font size; nothing smaller than this
+# Figures are authored at the exact size they occupy on the slide, so the scale factor is
+# 1 and nothing shrinks below the deck's 16 pt floor. Drawing a 10in figure into an 8.5in
+# box silently turns 16 pt into 13.6 pt, which is how figure text ends up too small to read.
+FS = 16
+SIZE_IPTM = (8.5, 4.5)       # slide 7 image box
+SIZE_METRICS = (12.1, 4.0)   # slide 8, full width
+SIZE_HOTSPOT = (12.1, 3.8)   # slide 6, full width: 11 tick labels at 16 pt
+                             # collide in anything narrower
 
 
 def load():
@@ -77,7 +84,7 @@ def color(r):
 
 
 def fig1(rows, ref):
-    fig, ax = plt.subplots(figsize=(10, 5))
+    fig, ax = plt.subplots(figsize=SIZE_IPTM)
     xs = list(range(len(rows)))
     vals = [r["iptm"] if r["iptm"] is not None else 0 for r in rows]
     ax.bar(xs, vals, color=[color(r) if r["on"] else C_OFF for r in rows],
@@ -88,23 +95,25 @@ def fig1(rows, ref):
     for i, r in enumerate(rows):
         if r["iptm"] is not None:
             ax.text(i, r["iptm"] + 0.025, f"{r['iptm']:.2f}", ha="center", fontsize=FS)
+    # named in the legend, not on the plot: at 16 pt an inline label lands on the bar
+    # value labels wherever it is put
     if ref and ref["iptm"] is not None:
         ax.axhline(ref["iptm"], color=C_REF, ls="--", lw=1.4, zorder=1)
-        # left side: the tall bars sit on the right, so a right-aligned label collides
-        ax.text(-0.35, ref["iptm"] + 0.022,
-                f"native 4ZQK complex  {ref['iptm']:.2f}", ha="left",
-                fontsize=FS, color=C_REF)
     ax.set_xticks(xs)
     ax.set_xticklabels([r["id"] for r in rows], fontsize=FS)
     ax.set_ylabel("ipTM", fontsize=FS + 1)
     ax.set_ylim(0, 1.05)
     ax.tick_params(labelsize=FS)
-    ax.set_title("ipTM per candidate - bar = top-ranked model, dashes = all 5 models",
-                 fontsize=FS + 2, loc="left")
+    ax.set_title("ipTM per candidate", fontsize=FS + 2, loc="left")
     handles = [plt.Rectangle((0, 0), 1, 1, color=C_DN),
-               plt.Rectangle((0, 0), 1, 1, color=C_MS)]
-    ax.legend(handles, ["de novo", "motif scaffolding"], fontsize=FS, frameon=False,
-              ncol=2, loc="upper left", bbox_to_anchor=(0, -0.10))
+               plt.Rectangle((0, 0), 1, 1, color=C_MS),
+               plt.Line2D([], [], ls="--", color=C_REF, lw=1.6),
+               plt.Line2D([], [], marker="_", ls="", color="#2b2b2b", ms=12, mew=1.8)]
+    ax.legend(handles, ["de novo", "motif scaffolding",
+                        f"native complex ({ref['iptm']:.2f})" if ref else "native",
+                        "each of the 5 models"],
+              fontsize=FS, frameon=False, ncol=2, loc="upper left",
+              bbox_to_anchor=(0, -0.09))
     ax.spines[["top", "right"]].set_visible(False)
     fig.tight_layout()
     p = f"{OUTDIR}/fig1_iptm.png"
@@ -122,7 +131,7 @@ def fig2(rows, ref):
     """
     order = sorted(rows, key=lambda r: (r["iptm"] is None, -(r["iptm"] or 0)))
     ys = list(range(len(order)))[::-1]
-    fig, axes = plt.subplots(1, 2, figsize=(11, 5.2), sharey=True)
+    fig, axes = plt.subplots(1, 2, figsize=SIZE_METRICS, sharey=True)
 
     for ax, key, label, refval, better in (
             (axes[0], "pae", "interface PAE", ref["pae"] if ref else None, "lower is better"),
@@ -135,16 +144,16 @@ def fig2(rows, ref):
             ax.plot([0 if key == "pae" else 40, v], [y, y], color="#dddddd", lw=2, zorder=1)
             ax.scatter(v, y, s=150, color=color(r), edgecolor="white", linewidth=1.3,
                        zorder=3)
-            ax.annotate(f"{v:.1f}", (v, y), textcoords="offset points", xytext=(11, -4),
+            ax.annotate(f"{v:.1f}", (v, y), textcoords="offset points", xytext=(14, -7),
                         fontsize=FS, color="#333333")
+        # the native value is a dashed line only; an inline "native" label collides with
+        # the value labels at 16 pt, so it is named in the legend instead
         if refval is not None:
             ax.axvline(refval, color=C_REF, ls="--", lw=1.4, zorder=2)
-            ax.text(refval, len(order) - 0.35, " native", color=C_REF, fontsize=FS,
-                    ha="left", va="top")
         ax.set_xlabel(f"{label}  ({better})", fontsize=FS + 1)
         ax.tick_params(labelsize=FS)
         ax.spines[["top", "right"]].set_visible(False)
-        ax.margins(x=0.16)
+        ax.margins(x=0.22)
 
     axes[0].set_yticks(ys)
     axes[0].set_yticklabels([r["id"] for r in order], fontsize=FS + 1)
@@ -152,9 +161,10 @@ def fig2(rows, ref):
     fig.suptitle("Secondary metrics, candidates ordered by ipTM (best at top)",
                  fontsize=FS + 2, x=0.01, ha="left")
     handles = [plt.Line2D([], [], marker="o", ls="", color=C_DN, ms=10),
-               plt.Line2D([], [], marker="o", ls="", color=C_MS, ms=10)]
-    fig.legend(handles, ["de novo", "motif scaffolding"], fontsize=FS, frameon=False,
-               ncol=2, loc="lower left", bbox_to_anchor=(0.01, -0.02))
+               plt.Line2D([], [], marker="o", ls="", color=C_MS, ms=10),
+               plt.Line2D([], [], ls="--", color=C_REF, lw=1.6)]
+    fig.legend(handles, ["de novo", "motif scaffolding", "native complex"], fontsize=FS,
+               frameon=False, ncol=3, loc="lower left", bbox_to_anchor=(0.01, -0.03))
     fig.tight_layout(rect=[0, 0.04, 1, 0.95])
     p = f"{OUTDIR}/fig2_metrics.png"
     fig.savefig(p, dpi=200, bbox_inches="tight")
@@ -164,7 +174,7 @@ def fig2(rows, ref):
 def fig3(rows, ref):
     """Min heavy-atom distance to each hotspot. A filled yes/no grid would be all-yes and
     say nothing; the distances show how each candidate sits against the 4.5 A cutoff."""
-    fig, ax = plt.subplots(figsize=(9.5, 5.2))
+    fig, ax = plt.subplots(figsize=SIZE_HOTSPOT)
     marks = ["o", "s", "^"]
     for k, h in enumerate(HOTSPOTS):
         for i, r in enumerate(rows):
@@ -173,8 +183,6 @@ def fig3(rows, ref):
                 ax.scatter(i, d[1], marker=marks[k], s=95, color=color(r),
                            alpha=0.85, edgecolor="white", linewidth=1.1, zorder=3)
     ax.axhline(CUTOFF, color="#c0392b", ls="--", lw=1.5, zorder=1)
-    ax.text(len(rows) - 0.4, CUTOFF + 0.08, f"{CUTOFF} A contact cutoff", ha="right",
-            fontsize=FS, color="#c0392b")
     if ref:
         for k, h in enumerate(HOTSPOTS):
             d = ref["dist"].get(h)
@@ -183,14 +191,14 @@ def fig3(rows, ref):
                            edgecolor="white", linewidth=1.1, zorder=3)
     ax.set_xticks(list(range(len(rows))) + [len(rows) + 0.4])
     ax.set_xticklabels([r["id"] for r in rows] + ["native"], fontsize=FS)
-    ax.set_ylabel("min heavy-atom distance (A)", fontsize=FS + 1)
+    ax.set_ylabel("min distance (\u00c5)", fontsize=FS + 1)
     ax.tick_params(labelsize=FS)
-    ax.set_title("Distance from each predicted binder to the three hotspot residues",
-                 fontsize=FS + 2, loc="left")
+    ax.set_title("Distance to the three hotspot residues", fontsize=FS + 2, loc="left")
     handles = [plt.Line2D([], [], marker=marks[k], ls="", color="#555", ms=9)
                for k in range(3)]
-    ax.legend(handles, HOTSPOTS, fontsize=FS, frameon=False, ncol=3,
-              loc="upper left", bbox_to_anchor=(0, -0.10))
+    handles.append(plt.Line2D([], [], ls="--", color="#c0392b", lw=1.6))
+    ax.legend(handles, HOTSPOTS + [f"{CUTOFF} \u00c5 cutoff"], fontsize=FS, frameon=False,
+              ncol=4, loc="upper left", bbox_to_anchor=(0, -0.09))
     ax.spines[["top", "right"]].set_visible(False)
     fig.tight_layout()
     p = f"{OUTDIR}/fig3_hotspots.png"
