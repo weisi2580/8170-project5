@@ -1,0 +1,832 @@
+>query
+SSSVVNWYKLSSNQTDKLIQWNSSSPETPVSSRFSTSNASTLNISSVTSADSGTYLVGTISLGPKAQIVEGSGTTLTV
+>UniRef90_UPI0020D1A133/1195-1232 [subseq from] hemicentin-1-like isoform X1 n=3 Tax=Epinephelus fuscoguttatus TaxID=293821 RepID=UPI0020D1A133
+---------------------------------------GRINSSSIFIDVQYAPKLPSVSVSPSAEIVEGSSVTLT-
+>UniRef90_A0AAW0NSI9/49-108 [subseq from] Ig-like domain-containing protein n=1 Tax=Mugilogobius chulae TaxID=88201 RepID=A0AAW0NSI9_9GOBI
+-----VWYKLDTGRKlQLLVSTNTRKSQkVLTHARCsvqSSESSSTLRVNNVTLEDAGTYYCGVM------------------
+>UniRef90_A0AAW0NSI9/171-238 [subseq from] Ig-like domain-containing protein n=1 Tax=Mugilogobius chulae TaxID=88201 RepID=A0AAW0NSI9_9GOBI
+----VTWKK--KNSASEIVSWNSGTKKINCESQVNTGEASCVhNLTmTVSSADDGTYLCVVFACGN---TLSGSGTK---
+>UniRef90_A0AAW0NSI9/273-339 [subseq from] Ig-like domain-containing protein n=1 Tax=Mugilogobius chulae TaxID=88201 RepID=A0AAW0NSI9_9GOBI
+-----VWYKLDSNRKlQQLASVNIREDRgiltNPRHSVQSSQTNSILSISNVTLEDAGTYFCGVIK---EKEVVF--------
+>UniRef90_A0AAW0NSI9/621-681 [subseq from] Ig-like domain-containing protein n=1 Tax=Mugilogobius chulae TaxID=88201 RepID=A0AAW0NSI9_9GOBI
+-----VWYKLDNSMKLHMVtSTNTKKGQNiYQDSRFSVQSSekdNTLSVTNVTLEDSGIYFCGVIN-----------------
+>UniRef90_A0AAW0NSI9/745-807 [subseq from] Ig-like domain-containing protein n=1 Tax=Mugilogobius chulae TaxID=88201 RepID=A0AAW0NSI9_9GOBI
+----------NSSASDIISQI-YGTKKIHCDSRANAGEASCVhNLTmTVSSADDGTYLCVVFACGNS---LSGSGTK---
+>UniRef90_UPI0021F4FE6A/526-601 [subseq from] sialoadhesin-like n=1 Tax=Dicentrarchus labrax TaxID=13489 RepID=UPI0021F4FE6A
+-----TWYKESKilhRGPEDIYYFTSISPEDSGEYHCKSENEyNQINSSSVSIDVQYAPRVPSVSVSPSGEIVEGSSVTLT-
+>UniRef90_A0AAD1W9U7/51-113 [subseq from] Ig kappa chain V-III region VG n=2 Tax=Pelobates cultripes TaxID=61616 RepID=A0AAD1W9U7_PELCU
+--SALAWYQQKPGQPPNLLIYYTSSKPTGIPARFSGSGSGtsyTLTISGVLAEDAADYYCQQVGL----------------
+>UniRef90_A0AAD1W9U7/162-216 [subseq from] Ig kappa chain V-III region VG n=2 Tax=Pelobates cultripes TaxID=61616 RepID=A0AAD1W9U7_PELCU
+----LAWYQQKPGQPPNLLIYRASSRPTGIPARFSGSGSGtsyTLTISGMLAEDAADYY----------------------
+>UniRef90_A0AAD1W9U7/335-390 [subseq from] Ig kappa chain V-III region VG n=2 Tax=Pelobates cultripes TaxID=61616 RepID=A0AAD1W9U7_PELCU
+--SALAWYQQKPGQPPNLLIYSASSRQPGIPARFSGSGSGtsfTLTISGMLAEDAADY-----------------------
+>UniRef90_A0AAD1W9U7/472-528 [subseq from] Ig kappa chain V-III region VG n=2 Tax=Pelobates cultripes TaxID=61616 RepID=A0AAD1W9U7_PELCU
+--SYLQWYQQKPGQPPKPLIYYASSRATGIPARFSGSGSGtsfTLTISGMLAEDAADYY----------------------
+>UniRef90_A0AAD1W9U7/597-655 [subseq from] Ig kappa chain V-III region VG n=2 Tax=Pelobates cultripes TaxID=61616 RepID=A0AAD1W9U7_PELCU
+-SSNLAWYQQKPGQPPNLLIYLASSRQPGIPARFSGSGSGtsyTLTISGMLAEDAADYYC---------------------
+>UniRef90_A0AAD1W9U7/702-759 [subseq from] Ig kappa chain V-III region VG n=2 Tax=Pelobates cultripes TaxID=61616 RepID=A0AAD1W9U7_PELCU
+--SALAWYQQKPGQPPNLLIYSASSRQPGIPARFSGSGSGtsyTLTISGMLAEDAADYYC---------------------
+>UniRef90_UPI0018E24486/75-124 [subseq from] uncharacterized protein LOC119772119 n=1 Tax=Cyprinodon tularosa TaxID=77115 RepID=UPI0018E24486
+-----------------------------ISSQNEQGNtCSVLIFARITYRDSGRYICKVSVEIPVLAKGEGNGTTITV
+>UniRef90_UPI0018E24486/183-242 [subseq from] uncharacterized protein LOC119772119 n=1 Tax=Cyprinodon tularosa TaxID=77115 RepID=UPI0018E24486
+------------------IKDETVITQFRVSQNESAQTCSVLTLAKITSRDSGRYVCRVSVEVPVLTEIKGNGTTITV
+>UniRef90_UPI0018E24486/299-360 [subseq from] uncharacterized protein LOC119772119 n=1 Tax=Cyprinodon tularosa TaxID=77115 RepID=UPI0018E24486
+----------------TLIKYENVVNQSTVSQSDQANTCSVLTFSKIKSRDSGRYVCKVSVEFPNLTEIEGNGTIITV
+>UniRef90_UPI0018E24486/425-478 [subseq from] uncharacterized protein LOC119772119 n=1 Tax=Cyprinodon tularosa TaxID=77115 RepID=UPI0018E24486
+------------------------INEPEVSQNERPHVCSVLILTNLTSRDSGRYIC-KVSVGlPILTEVEGNGTTITV
+>UniRef90_UPI0018E24486/547-586 [subseq from] uncharacterized protein LOC119772119 n=1 Tax=Cyprinodon tularosa TaxID=77115 RepID=UPI0018E24486
+--------------------------------------CSFLILTNFTSRDSGRYTCKVSVEVPILTEVEGNGTTITV
+>UniRef90_A0AAV1P3E6/253-299 [subseq from] Basement membrane-specific heparan sulfate proteoglycan core protein-like n=1 Tax=Scomber scombrus TaxID=13677 RepID=A0AAV1P3E6_SCOSC
+-------------------------------LQKETRNCSTLTISSITREDSDTYICKVSVEVPFFIEAKGNGTVITV
+>UniRef90_A0AAV1P3E6/362-410 [subseq from] Basement membrane-specific heparan sulfate proteoglycan core protein-like n=1 Tax=Scomber scombrus TaxID=13677 RepID=A0AAV1P3E6_SCOSC
+-----------------------------GSLQKETHNCSTLTISNITREDSDTYICKVSVEVPFFIEAKGNGTVITV
+>UniRef90_A0AAV1P3E6/483-531 [subseq from] Basement membrane-specific heparan sulfate proteoglycan core protein-like n=1 Tax=Scomber scombrus TaxID=13677 RepID=A0AAV1P3E6_SCOSC
+-----------------------------GSLQKETHNCSTLTISNITREDSDTYIC-KVSVEVQFFIeAKGNGTVITV
+>UniRef90_A0AA40HBS4/88-141 [subseq from] Ig-like domain-containing protein n=1 Tax=Cnephaeus nilssonii (Northern bat) (Eptesicus nilssonii) TaxID=3371016 RepID=A0AA40HBS4_CNENI
+----AYWYQQKPGQAPVLVIYDDSNRPSGIPDRFSGSNSgntATLTISGAQAQDEADY-----------------------
+>UniRef90_A0AA40HBS4/182-237 [subseq from] Ig-like domain-containing protein n=1 Tax=Cnephaeus nilssonii (Northern bat) (Eptesicus nilssonii) TaxID=3371016 RepID=A0AA40HBS4_CNENI
+--KFTQWYQQKPGQAPVLVIYGDSNRPSGIPDRFSGSNSgntATLTISGAQAQDDADY-----------------------
+>UniRef90_A0AA40HBS4/278-333 [subseq from] Ig-like domain-containing protein n=1 Tax=Cnephaeus nilssonii (Northern bat) (Eptesicus nilssonii) TaxID=3371016 RepID=A0AA40HBS4_CNENI
+--KSVQWYQQKPGQAPVLvIYWDSNRPS-GIPDRFSGSNSgntATLTISGAQAQDEADY-----------------------
+>UniRef90_A0AA40HBS4/477-530 [subseq from] Ig-like domain-containing protein n=1 Tax=Cnephaeus nilssonii (Northern bat) (Eptesicus nilssonii) TaxID=3371016 RepID=A0AA40HBS4_CNENI
+----ASWFQQKPGQAPKLIIYKYSERPSGIPDRFSGSNSGntvTLTISGARAEDEADY-----------------------
+>UniRef90_A0AA40HBS4/592-648 [subseq from] Ig-like domain-containing protein n=1 Tax=Cnephaeus nilssonii (Northern bat) (Eptesicus nilssonii) TaxID=3371016 RepID=A0AA40HBS4_CNENI
+-SKSVQWYQQKPGQAPVLVIYEDSNRPSGIPDRFSGSNSgntATLTISGAQAQDEADY-----------------------
+>UniRef90_UPI0011CFE985/2042-2102 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein n=1 Tax=Gopherus evgoodei TaxID=1825980 RepID=UPI0011CFE985
+---TVRLYCRAAGSPTATITWEKQGGSLPPQSRSERTDIATLVIPSITAADSGVYLcIGTSPAG---------------
+>UniRef90_UPI0011CFE985/2144-2197 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein n=1 Tax=Gopherus evgoodei TaxID=1825980 RepID=UPI0011CFE985
+-----------TGQAPATVTWYKRGGSLPARHQVQLSPAPNLRISQVSAADSGEYVC-RVSIGAKL------------
+>UniRef90_A0AA88IMS7/1579-1653 [subseq from] Ig-like domain-containing protein n=1 Tax=Channa striata TaxID=64152 RepID=A0AA88IMS7_CHASR
+-----TWYKKNQTEINKEPQLVFSSIQSSESGQYYCTVKNELGRR--TSEDvfiNVEYppKVPSVSLSPSAEIVEGSSVTLT-
+>UniRef90_A0A452GNE6/2252-2289 [subseq from] Uncharacterized protein n=1 Tax=Gopherus agassizii TaxID=38772 RepID=A0A452GNE6_9SAUR
+----------------------RSSPQCPMASAISPRqvSGSRLRIPQVSAADSGEYICH--------------------
+>UniRef90_UPI00287733FB/2052-2113 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein n=1 Tax=Alligator mississippiensis TaxID=8496 RepID=UPI00287733FB
+---TVRLYCRAAGSPTATISWEKQGGSLPPQSRSERTDIATLVIPSITVADSGVYLcVGTSAAGV--------------
+>UniRef90_UPI001551F61D/2208-2268 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein n=1 Tax=Trachemys scripta elegans TaxID=31138 RepID=UPI001551F61D
+---TVRLYCRAAGSPTATISWEKQGGSLPPQSRSERTDIATLVIPSITAADSGVYLcIGTSPAG---------------
+>UniRef90_UPI0018E891B0/1994-2054 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein isoform X1 n=10 Tax=Dermochelys coriacea TaxID=27794 RepID=UPI0018E891B0
+---TVRLYCRAAGSPTATITWEKQGGSLPPQSRSEHTDIATLVIPSITAADSGVYLcIGTSPAG---------------
+>UniRef90_A0AAW0NN61/85-156 [subseq from] Ig-like domain-containing protein n=1 Tax=Mugilogobius chulae TaxID=88201 RepID=A0AAW0NN61_9GOBI
+------WYKLGINKSLHLITStnNLFQQNSPVDPRYSVkssTSETSLTILHMTKEDVATYYCGIVN---SQDVLFGSGTVL--
+>UniRef90_A0AAW0NN61/390-461 [subseq from] Ig-like domain-containing protein n=1 Tax=Mugilogobius chulae TaxID=88201 RepID=A0AAW0NN61_9GOBI
+------WYKLGTNKNLHLIAsTNKVFQQNPTfDPRYSvksSASETTLTILHMTKEDVGTYYCGIVN--P-DDIFFGSGTVL--
+>UniRef90_A0AAW0NN61/610-681 [subseq from] Ig-like domain-containing protein n=1 Tax=Mugilogobius chulae TaxID=88201 RepID=A0AAW0NN61_9GOBI
+------WYKLGTNKNLYLIAstnilFQQNSPLDPHYSVKSSPSETTLTILQMTKDDVGTYYCGIVFLD---NVLFGSGTVL--
+>UniRef90_A0A4D9EHI7/33-88 [subseq from] Protein FAM107B n=1 Tax=Platysternon megacephalum TaxID=55544 RepID=A0A4D9EHI7_9SAUR
+---YLAWYQQKSGQAPKLLIYLASTRASGIPDRFSGSGSGtdyTFTISRVEADDAGDYY----------------------
+>UniRef90_A0A4D9EHI7/207-264 [subseq from] Protein FAM107B n=1 Tax=Platysternon megacephalum TaxID=55544 RepID=A0A4D9EHI7_9SAUR
+--DYLAWYQQKTGQAPKLLIYLASTHASGIPDRFSGSGSGtdfTLTISRVEAEDAGDYYC---------------------
+>UniRef90_A0A4D9EHI7/318-372 [subseq from] Protein FAM107B n=1 Tax=Platysternon megacephalum TaxID=55544 RepID=A0A4D9EHI7_9SAUR
+----LAWYQQKSGQAPKLLIYAGSSLQTGVPARFSGTGSGtdfTLTINRVEAEDAADYY----------------------
+>UniRef90_A0AAW0NQF2/49-109 [subseq from] Ig-like domain-containing protein n=1 Tax=Mugilogobius chulae TaxID=88201 RepID=A0AAW0NQF2_9GOBI
+-----VWYKLdTSNKLHMLTSINTKEGQNIYqERRFSVQSSekdNTLSVRNVTLEDTGIYFCGVIN-----------------
+>UniRef90_A0AAW0NQF2/337-399 [subseq from] Ig-like domain-containing protein n=1 Tax=Mugilogobius chulae TaxID=88201 RepID=A0AAW0NQF2_9GOBI
+--KTLVWYKLDSSRnLQRVASANTKNGEDiCFSDRCsvrSTESGSTLNVSKVYLKDAGTYYCGVM------------------
+>UniRef90_A0AAW0NQF2/697-758 [subseq from] Ig-like domain-containing protein n=1 Tax=Mugilogobius chulae TaxID=88201 RepID=A0AAW0NQF2_9GOBI
+---TLVWYKLDSSRKLQLIYSENTQDgyRFYQHVRFSVqssERGSTLSIFDVILEDAGTYFCGIM------------------
+>UniRef90_A0AAW0NQF2/823-887 [subseq from] Ig-like domain-containing protein n=1 Tax=Mugilogobius chulae TaxID=88201 RepID=A0AAW0NQF2_9GOBI
+------WKR--NNSALEIISWSNSINNINCESRSNSGEASCVhNLTmTVSSADEGTYLCVVTACGN---TLSGSGT----
+>UniRef90_UPI0021CBB6DD/51-107 [subseq from] uncharacterized protein LOC127047415 n=1 Tax=Gopherus flavomarginatus TaxID=286002 RepID=UPI0021CBB6DD
+--NNIAWYQQKPGQAPKLLIYYASSRLTGIPDRFSGSGSGtdfTFTISRVEADDAGDYY----------------------
+>UniRef90_UPI0021CBB6DD/208-270 [subseq from] uncharacterized protein LOC127047415 n=1 Tax=Gopherus flavomarginatus TaxID=286002 RepID=UPI0021CBB6DD
+-SNYLGWYQQKSGQAPKLLIYDSTNRVSGIPDRFSGSGSGtdfTFTISSVEADDAGDYYCQQSN-----------------
+>UniRef90_UPI0021CBB6DD/384-444 [subseq from] uncharacterized protein LOC127047415 n=1 Tax=Gopherus flavomarginatus TaxID=286002 RepID=UPI0021CBB6DD
+--SYINWYQQKPGQAPKLLIYYATNLQSGVPARFSGSGSGtdfTFTISSVEAEDAGDYYCQQG------------------
+>UniRef90_UPI002E2530FB/5257-5302 [subseq from] hemicentin-2-like n=1 Tax=Corticium candelabrum TaxID=121492 RepID=UPI002E2530FB
+--------------DDLYIQWYKDGQPVITGSRFSLTSSGELRVNQLQAADSGSYECRSL------------------
+>UniRef90_A0A4D9DP98/50-109 [subseq from] F0F1 ATP synthase subunit alpha n=1 Tax=Platysternon megacephalum TaxID=55544 RepID=A0A4D9DP98_9SAUR
+-SSWMSWYQQKSGQAPKLLIYSASTRPSGIPDRFSGSGSGtdfTFTISRVEVDDTGDYYCQ--------------------
+>UniRef90_A0A4D9DP98/150-204 [subseq from] F0F1 ATP synthase subunit alpha n=1 Tax=Platysternon megacephalum TaxID=55544 RepID=A0A4D9DP98_9SAUR
+----LAWYQQKSGQAPKLLIYRASTRVTGISDRFTGSGSGtdfTLTISNIQAEDAGDYY----------------------
+>UniRef90_A0A4D9DP98/269-324 [subseq from] F0F1 ATP synthase subunit alpha n=1 Tax=Platysternon megacephalum TaxID=55544 RepID=A0A4D9DP98_9SAUR
+---YLAWHQQKSGQAPKLLIYRASTLQSGVPARFSGSGSGtdyTLTIKRVEAEDAGDYY----------------------
+>UniRef90_UPI002AC8409A/52-106 [subseq from] uncharacterized protein LOC133373459 n=1 Tax=Rhineura floridana TaxID=261503 RepID=UPI002AC8409A
+---FVHWYQQRPNNAPQLVIYKDKERPAEISDRFSGNssgSTATLTIADVQQQDEADY-----------------------
+>UniRef90_UPI002AC8409A/161-216 [subseq from] uncharacterized protein LOC133373459 n=1 Tax=Rhineura floridana TaxID=261503 RepID=UPI002AC8409A
+---YVHWYQQRPNNAPQLVIYKDKERSAEISDRFSGNssgSTATLTITDVQQQDEADYY----------------------
+>UniRef90_UPI002AC8409A/251-307 [subseq from] uncharacterized protein LOC133373459 n=1 Tax=Rhineura floridana TaxID=261503 RepID=UPI002AC8409A
+-SKAVHWYQQKPDKAPVLTIYNNSNRPSGISDRFSGSNSgntATLSISSAQAEDEADY-----------------------
+>UniRef90_UPI002AC8409A/504-561 [subseq from] uncharacterized protein LOC133373459 n=1 Tax=Rhineura floridana TaxID=261503 RepID=UPI002AC8409A
+--KLVHWYQQKPDKAPVLTIYSDSNRPSGISDRFSGSNSgntATLSISSAQAEDEADYYC---------------------
+>UniRef90_UPI00352AE746/2069-2125 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein isoform X1 n=6 Tax=Emydura macquarii macquarii TaxID=1129001 RepID=UPI00352AE746
+---TVRLYCRAAGSPTATITWEKQGGSLPPQSRTERTDIATLVIPSITAADGGVYLcIGA-------------------
+>UniRef90_A0A974I212/33-91 [subseq from] Ig-like domain-containing protein (Fragment) n=1 Tax=Xenopus laevis TaxID=8355 RepID=A0A974I212_XENLA
+-SNYIAWYQLKSGQAPKLLIYAASTRHTGTPERISGSGSGtdfTLTISRMEAEDAADYYC---------------------
+>UniRef90_A0A974I212/127-168 [subseq from] Ig-like domain-containing protein (Fragment) n=1 Tax=Xenopus laevis TaxID=8355 RepID=A0A974I212_XENLA
+STSLLAWYQQKSGQAPKLLIYHASTRHTGTPERFSGSSYGQI------------------------------------
+>UniRef90_A0A974I212/271-326 [subseq from] Ig-like domain-containing protein (Fragment) n=1 Tax=Xenopus laevis TaxID=8355 RepID=A0A974I212_XENLA
+---AIAWYQQKSGQAPKLLIYDASTRHTGTPERISGSGSGtdfTLTISRMEAEDAADYY----------------------
+>UniRef90_UPI001E8EC37A/156-233 [subseq from] hemicentin-1-like n=1 Tax=Micropterus dolomieu TaxID=147949 RepID=UPI001E8EC37A
+---INTWYKKNQSQPQGLqgiYHFNSISPDDSGIYYCkSENQYGQLGSTSLSIDVHYAPKLPSVSVSPSAEIEEGSSVTLT-
+>UniRef90_UPI0018EC2F2E/199-219 [subseq from] LOW QUALITY PROTEIN: Fc receptor-like protein 5 n=1 Tax=Micropterus salmoides TaxID=27706 RepID=UPI0018EC2F2E
+--------------------------------------------------------LPSVSVSPSAEIVEGSSVTLT-
+>UniRef90_UPI000A3DF7D3/42-88 [subseq from] SH3 domain-containing protein n=2 Tax=Paeniclostridium sordellii TaxID=1505 RepID=UPI000A3DF7D3
+-----------------------IKPEDPVVKNTGVVNATTLNVRNGCGAN--HQKIGTLINGSKVEIVESQ------
+>UniRef90_UPI000A3DF7D3/194-240 [subseq from] SH3 domain-containing protein n=2 Tax=Paeniclostridium sordellii TaxID=1505 RepID=UPI000A3DF7D3
+-----------------------IKPEEPVVKNTGVVNATTLNVRNGCGANH--QKMGTLTNGSKVEIVESQ------
+>UniRef90_A0A1A6GEA6/67-132 [subseq from] Ig-like domain-containing protein (Fragment) n=1 Tax=Neotoma lepida TaxID=56216 RepID=A0A1A6GEA6_NEOLE
+--NSLSWYQQKPEEAPKCVIYAASSLDNRFPSRFSGSRSGTdfsLTISSVESEDTATYFCLQTYQSPP-------------
+>UniRef90_A0A1A6GEA6/215-283 [subseq from] Ig-like domain-containing protein (Fragment) n=1 Tax=Neotoma lepida TaxID=56216 RepID=A0A1A6GEA6_NEOLE
+--SNLNWLQQKPGKAPKRLIYAASNLDNGIPSRFSGSGSGTdysLTINSVESEDTAFYYCVQYAQYPPTVI----------
+>UniRef90_A0A1A6GEA6/343-384 [subseq from] Ig-like domain-containing protein (Fragment) n=1 Tax=Neotoma lepida TaxID=56216 RepID=A0A1A6GEA6_NEOLE
+---ALNWYQQNPGKSPKLLIYAASSLEDGVPSRFSGASVDTVMTQ---------------------------------
+>UniRef90_A0A1A6GEA6/520-576 [subseq from] Ig-like domain-containing protein (Fragment) n=1 Tax=Neotoma lepida TaxID=56216 RepID=A0A1A6GEA6_NEOLE
+---YLSWYQQKPEEAPKRVIYAASSLDNRFPSRFSGSGSGTdfsFTISSVESEDMATYFC---------------------
+>UniRef90_A0A8B7TF87/1925-1984 [subseq from] Basement membrane-specific heparan sulfate proteoglycan core protein n=4 Tax=Microchiroptera TaxID=30560 RepID=A0A8B7TF87_HIPAR
+--SIVRLYCRVAGVPSATITWKKEGGSLPPQARSERTDIATLLIPSITTADEGFYLCVATSP----------------
+>UniRef90_UPI0035270197/53-109 [subseq from] uncharacterized protein n=1 Tax=Thunnus thynnus TaxID=8237 RepID=UPI0035270197
+---NLGWYLQKPGEAPKLLIYYATNLQPGVSDRFSGSGSGtdfTLTISGVQAEDSGVYYC---------------------
+>UniRef90_UPI0035270197/152-208 [subseq from] uncharacterized protein n=1 Tax=Thunnus thynnus TaxID=8237 RepID=UPI0035270197
+---NLGWYLQKPGEAPKLLIYDATDLQPGVSDHFSGSGSGtdfTLTISGVQAEDSGVYYC---------------------
+>UniRef90_UPI0035270197/293-355 [subseq from] uncharacterized protein n=1 Tax=Thunnus thynnus TaxID=8237 RepID=UPI0035270197
+-----AWYQQKDGETPKLLIYHASSPKSEiqrdsgVPDRFTGSGSNsdfTLTISGVQAEDSGVYYCQS-------------------
+>UniRef90_UPI00351B44ED/1991-2053 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein n=1 Tax=Apteryx mantelli TaxID=2696672 RepID=UPI00351B44ED
+--SAVRLYCRVSGTPDATISWEKQGGALPPQSRSERTDIATLVIPSIAVADGGVYLcVGTSAAGT--------------
+>UniRef90_UPI0024E02430/51-109 [subseq from] uncharacterized protein LOC130414727 n=1 Tax=Triplophysa dalaica TaxID=1582913 RepID=UPI0024E02430
+-SNVLHWYLQKPGEAPKLLIYYINTLYTGVSSRFSGSGSNtdfTLSISGVQTEDSGDYYC---------------------
+>UniRef90_UPI0024E02430/222-280 [subseq from] uncharacterized protein LOC130414727 n=1 Tax=Triplophysa dalaica TaxID=1582913 RepID=UPI0024E02430
+-SNYLHWYLQKPGEAPKLLIYNTNSLQSGVSSRFSGSGSNtdfTLSISGVQTEDSGDYYC---------------------
+>UniRef90_A0A7J7X4S1/1971-2029 [subseq from] Basement membrane-specific heparan sulfate proteoglycan core protein n=1 Tax=Rhinolophus ferrumequinum TaxID=59479 RepID=A0A7J7X4S1_RHIFE
+--SIVRLYCRAAGVPSATITWKKEEGSLPPQARSERTDIATLLIPAITTADEGFYLCVATS-----------------
+>UniRef90_UPI003603D7C4/2063-2126 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein isoform X1 n=7 Tax=Struthio camelus TaxID=8801 RepID=UPI003603D7C4
+--STVRLYCRVSGSPDAIISWEKQGGALPPQSRSERTDIATLVIPSITAADGGVYLcVGTSTAGTA-------------
+>UniRef90_A0A9Y4NUV6/249-322 [subseq from] B-cell receptor CD22 n=1 Tax=Stegastes partitus TaxID=144197 RepID=A0A9Y4NUV6_9TELE
+-----TWYKENGNPLSKESQFYFSSIRPSESGEFYCTAENELgrNSKRITIDVKYAPRLPSVSVSPSAEIVEGSSVTLT-
+>UniRef90_A0A9Y4NUV6/564-583 [subseq from] B-cell receptor CD22 n=1 Tax=Stegastes partitus TaxID=144197 RepID=A0A9Y4NUV6_9TELE
+---------------------------------------------------------PSVSVSPSAEIVEGSSVTLT-
+>UniRef90_UPI0009420B7A/1711-1769 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein isoform X5 n=2 Tax=Rhinolophus sinicus TaxID=89399 RepID=UPI0009420B7A
+--SIVRLYCRAAGVPSATITWKKEGGSLPPQARSERTDIATLLIPAITTADEGFYLCVATS-----------------
+>UniRef90_A0A674KCR5/1053-1089 [subseq from] Heparan sulfate proteoglycan 2 n=1 Tax=Terrapene carolina triunguis TaxID=2587831 RepID=A0A674KCR5_9SAUR
+---------------------------LCLQSRSERTDIATLVIPSITAADSGVYLcIGTSPAG---------------
+>UniRef90_M7C8U2/29-84 [subseq from] Ig kappa chain V-III region VG n=1 Tax=Chelonia mydas TaxID=8469 RepID=M7C8U2_CHEMY
+---SIHWYQQKPGQAPKLLISYASTLQSGVPARFSGSGSGtdfTFTISSVEAEDAGDYY----------------------
+>UniRef90_M7C8U2/330-386 [subseq from] Ig kappa chain V-III region VG n=1 Tax=Chelonia mydas TaxID=8469 RepID=M7C8U2_CHEMY
+---NLGWYQQKSGQPPKLLIYDSTNRVSGIPARFSGSGSGtdfTLTISSVEAEDAGDYYC---------------------
+>UniRef90_UPI00296B1C36/695-730 [subseq from] intercellular adhesion molecule 5 n=1 Tax=Tachysurus vachellii TaxID=175792 RepID=UPI00296B1C36
+---TVNWYKGQPGQLVKSVQFNNTSSKTPVNRSTE------LSIS---------------------------------
+>UniRef90_A0AA88MFT3/430-462 [subseq from] Ig-like domain-containing protein n=1 Tax=Tachysurus vachellii TaxID=175792 RepID=A0AA88MFT3_TACVA
+-------------------------------------RQTILNLSKANSADAGEYLCtASNELGSKTRTV---------
+>UniRef90_A0AA88MFT3/503-538 [subseq from] Ig-like domain-containing protein n=1 Tax=Tachysurus vachellii TaxID=175792 RepID=A0AA88MFT3_TACVA
+---TVNWYKGQPGQLVKSVQFNNISSKTPVNRSTE------LSIS---------------------------------
+>UniRef90_UPI0018EB5BB1/196-231 [subseq from] B-cell receptor CD22-like n=1 Tax=Micropterus salmoides TaxID=27706 RepID=UPI0018EB5BB1
+-----------------------------------------INSTSVSIDVQYAPKLPSVSVSPSAEIVEGSSVTLT-
+>UniRef90_UPI0018EB5BB1/368-405 [subseq from] B-cell receptor CD22-like n=1 Tax=Micropterus salmoides TaxID=27706 RepID=UPI0018EB5BB1
+---------------------------------------GQINSTSLFVDVHYAPKLPSVSVSPSAEIVEGSSVTLT-
+>UniRef90_A0AAV1PWX1/366-395 [subseq from] B-cell receptor CD22 (Fragment) n=1 Tax=Scomber scombrus TaxID=13677 RepID=A0AAV1PWX1_SCOSC
+-----------------------------------------------IFSPSDAHSMPSVSVSPSGEIIEGSSVTLT-
+>UniRef90_A0AAV1PWX1/716-749 [subseq from] B-cell receptor CD22 (Fragment) n=1 Tax=Scomber scombrus TaxID=13677 RepID=A0AAV1PWX1_SCOSC
+---------------------------------------STLHLTVVKDAP----KLPSVSVRPSAEIVEGSSVTLT-
+>UniRef90_A0AAV1PWX1/821-839 [subseq from] B-cell receptor CD22 (Fragment) n=1 Tax=Scomber scombrus TaxID=13677 RepID=A0AAV1PWX1_SCOSC
+----------------------------------------------------------SVSVSPSAEIVEGSSVTLT-
+>UniRef90_UPI000E77D7D9/54-109 [subseq from] uncharacterized protein LOC112103119 n=2 Tax=Emydidae TaxID=8476 RepID=UPI000E77D7D9
+----IAWYQQKSGKAPKLLIYEASSRDTGVPTRFSGSGSGtdfTFTISRVEADDDGDYYC---------------------
+>UniRef90_UPI000E77D7D9/174-231 [subseq from] uncharacterized protein LOC112103119 n=2 Tax=Emydidae TaxID=8476 RepID=UPI000E77D7D9
+--SYLNWYQQKPGQAPKLLIYYASSLQSGVPARFSGSGSGtdfTLTISSVEADDAGDYYC---------------------
+>UniRef90_UPI00214E17E8/1221-1248 [subseq from] hemicentin-2-like n=1 Tax=Epinephelus moara TaxID=300413 RepID=UPI00214E17E8
+-------------------------------------------------KVTGALSVPSVSVSPSAEIVEGSSVTLT-
+>UniRef90_A0A8J7NYI9/67-122 [subseq from] KV401 protein (Fragment) n=1 Tax=Atractosteus spatula TaxID=7917 RepID=A0A8J7NYI9_ATRSP
+----LAWYQQKAGEAPKLLIYLATTRQSGIPERFSGSGSGtdfTLTITGVQAEDAADYYC---------------------
+>UniRef90_A0A8J7NYI9/205-260 [subseq from] KV401 protein (Fragment) n=1 Tax=Atractosteus spatula TaxID=7917 RepID=A0A8J7NYI9_ATRSP
+----LAWYQQKDGEAPKLLIYDASSRYTGIPERFSGSGSGtdfTLTITGVQPEDAGDYYC---------------------
+>UniRef90_A0A8J7NYI9/332-395 [subseq from] KV401 protein (Fragment) n=1 Tax=Atractosteus spatula TaxID=7917 RepID=A0A8J7NYI9_ATRSP
+---CLHWYQQKAGEAPKLLIYDASSRYTGIPERFSGSGSGtdfTLTITRVQAEDAADYYCQSFHSGP--------------
+>UniRef90_A0A1A6GZW1/50-107 [subseq from] Ig-like domain-containing protein (Fragment) n=1 Tax=Neotoma lepida TaxID=56216 RepID=A0A1A6GZW1_NEOLE
+-SSNLNWLQQKPGKAPKRLIYAASSLDNGVPSRFSGSGSGTdfsLTISSVESEDTAIYS----------------------
+>UniRef90_A0A1A6GZW1/143-189 [subseq from] Ig-like domain-containing protein (Fragment) n=1 Tax=Neotoma lepida TaxID=56216 RepID=A0A1A6GZW1_NEOLE
+----LIWYQQKPGKSPKLLIYAASSLEDGVPSRFSGSGSGTDFTLTISRAS---------------------------
+>UniRef90_A0A1A6GZW1/227-278 [subseq from] Ig-like domain-containing protein (Fragment) n=1 Tax=Neotoma lepida TaxID=56216 RepID=A0A1A6GZW1_NEOLE
+---YLNWYLQRQGQFTQLLIYQMSNLASGVPDRFSVSESGtdfTLKISRVETEDQ--------------------------
+>UniRef90_A0A1A6GZW1/408-471 [subseq from] Ig-like domain-containing protein (Fragment) n=1 Tax=Neotoma lepida TaxID=56216 RepID=A0A1A6GZW1_NEOLE
+---YLEWYLQKPGQSPQLLIYKVSNRFSGVPDRFSGSGSGtdfTLKISRVEPEDLGVYYCGQDSHYP--------------
+>UniRef90_A0A061IL05/63-138 [subseq from] Tyrosine-protein phosphatase non-receptor type substrate 1-like protein n=1 Tax=Cricetulus griseus TaxID=10029 RepID=A0A061IL05_CRIGR
+----VVWYKYAGRPWQIIYRFSGESfPRiTNVTDTSNRMNMdFSIHISNVVAADAGTYYCVKLCKGTVDEVFQsGQGTML--
+>UniRef90_A0A061IL05/299-370 [subseq from] Tyrosine-protein phosphatase non-receptor type substrate 1-like protein n=1 Tax=Cricetulus griseus TaxID=10029 RepID=A0A061IL05_CRIGR
+------WYRNAGQHRQLMYRFSGESfPRiTNVTDASNRKNMDfSIRISNVTPADAGTYYCVKIQNSAVDEVFKSGGGT---
+>UniRef90_A0A8N5F0S0/1480-1541 [subseq from] LOW QUALITY PROTEIN: basement membrane-specific heparan sulfate proteoglycan core protein n=1 Tax=Geospiza fortis TaxID=48883 RepID=A0A8N5F0S0_GEOFO
+----VRLYCRVSGTPTATITWEKQGGTLPPQSRAEHGDIATLVIPAVTAADGGIYLcVGTSAAGTA-------------
+>UniRef90_UPI00338F714F/1978-2024 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein isoform X13 n=1 Tax=Saccopteryx bilineata TaxID=59482 RepID=UPI00338F714F
+---------------GATISWRKEGGSLPPQARSERTDIATLLIPAITAADAGFYLCVATSP----------------
+>UniRef90_UPI00187BFDEE/1220-1283 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein-like isoform X1 n=1 Tax=Acanthopagrus latus TaxID=8177 RepID=UPI00187BFDEE
+--------------TEGIYHFSSISSEDRGNYSCKSENQYGEIMSSSVSVDvqYGPR-LPSVSVSPSAEIVEGSSVTLT-
+>UniRef90_UPI00188F37A9/1988-2036 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein isoform X1 n=3 Tax=Talpa occidentalis TaxID=50954 RepID=UPI00188F37A9
+-------------VPSATITWRKEGGSLPLQARSESNDIATLLIPAITAADAGFYLCVATSP----------------
+>UniRef90_UPI001C03B895/406-449 [subseq from] hemicentin-1-like isoform X1 n=2 Tax=Melanotaenia boesemani TaxID=1250792 RepID=UPI001C03B895
+----------------SLIMWTKQSSSTNLQSGISLLNdtgSATLVISNVTAEDSGQYVC---------------------
+>UniRef90_UPI001C03B895/682-726 [subseq from] hemicentin-1-like isoform X1 n=2 Tax=Melanotaenia boesemani TaxID=1250792 RepID=UPI001C03B895
+----------------SLIMWTKRSSSTNLQSGISLLNdtgSATLFMSNVTAEDSGQYVCT--------------------
+>UniRef90_UPI001C03B895/866-910 [subseq from] hemicentin-1-like isoform X1 n=2 Tax=Melanotaenia boesemani TaxID=1250792 RepID=UPI001C03B895
+----------------SLIMWTKQSSSTNLQSGISLLNdtgSATLFISNMTAEDSGQYVCT--------------------
+>UniRef90_UPI001C03B895/958-1002 [subseq from] hemicentin-1-like isoform X1 n=2 Tax=Melanotaenia boesemani TaxID=1250792 RepID=UPI001C03B895
+----------------SLIMWTKQSSSTNIQSGISLLNdtgSATLFISNVTAEDSGQYVCT--------------------
+>UniRef90_A0A8S4AY50/108-163 [subseq from] (Atlantic silverside) hypothetical protein (Fragment) n=1 Tax=Menidia menidia TaxID=238744 RepID=A0A8S4AY50_9TELE
+---YLSWYQQRDGEKPKLLIYYASSRASGIPSRFTGSGSNsdfTLTISGVQAEDAAVYY----------------------
+>UniRef90_A0A8S4AY50/208-262 [subseq from] (Atlantic silverside) hypothetical protein (Fragment) n=1 Tax=Menidia menidia TaxID=238744 RepID=A0A8S4AY50_9TELE
+----INWYLQKSGEAPKLLISDTTARQSGVPERFRAKAAQtdfTLTISGVEPEDAGVYY----------------------
+>UniRef90_A0A8S4AY50/285-340 [subseq from] (Atlantic silverside) hypothetical protein (Fragment) n=1 Tax=Menidia menidia TaxID=238744 RepID=A0A8S4AY50_9TELE
+----LHWYQQRDGEKPKLLIHSASHTVSGTPSRFTGSGSNsdfTLTISGVQAEDAAVYFC---------------------
+>UniRef90_L9LF18/54-112 [subseq from] Ig lambda chain V-II region MGC n=1 Tax=Tupaia chinensis TaxID=246437 RepID=L9LF18_TUPCH
+----VSWYQLHPGRTHKALIYDVNHRPSGIPDRFSGSKSgdtASLTISGLQAEDEAEYHCSSY------------------
+>UniRef90_L9LF18/365-421 [subseq from] Ig lambda chain V-II region MGC n=1 Tax=Tupaia chinensis TaxID=246437 RepID=L9LF18_TUPCH
+--SGISWYQQHPGSPPKLLIYAVSSRPSGIPTRFSGSksgNTASLTISELQEEDEALYF----------------------
+>UniRef90_L9LF18/463-520 [subseq from] Ig lambda chain V-II region MGC n=1 Tax=Tupaia chinensis TaxID=246437 RepID=L9LF18_TUPCH
+--NLVSWYQQHPGSLPKLLIYAVSSRPSGISTRFSGSksgNTASMTISELQDEDEADYFC---------------------
+>UniRef90_UPI0016594E06/2006-2057 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein isoform X8 n=8 Tax=Phocidae TaxID=9709 RepID=UPI0016594E06
+-------------VPSATITWRKEGGSLPPQARSERTDIATLLIPAITAADAGFYLcVATSSAGT--------------
+>UniRef90_UPI00210FF2FA/2066-2112 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein n=1 Tax=Suncus etruscus TaxID=109475 RepID=UPI00210FF2FA
+-------------VPSATITWRKEGGSLPPQARSERTDIATLLIPAITTSDSGFYLCVAT------------------
+>UniRef90_UPI00339BF4B4/2021-2067 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein isoform X7 n=3 Tax=Saccopteryx leptura TaxID=249018 RepID=UPI00339BF4B4
+---------------GATISWRKEGGSLPPQARSERTDIATLLIPAITTADAGFYLCVATSP----------------
+>UniRef90_A0A673TT18/1930-1977 [subseq from] Heparan sulfate proteoglycan 2 n=2 Tax=Suricata suricatta TaxID=37032 RepID=A0A673TT18_SURSU
+-------------VPSATITWRKEGGSLPPQARSERTDIATLVIPAITAADAGFYLCVASS-----------------
+>UniRef90_UPI0003F0E377/1983-2030 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein n=1 Tax=Elephantulus edwardii TaxID=28737 RepID=UPI0003F0E377
+-------------VPSATITWRKEGGSLPPQARSERTDIATLLIPAITTADAGFYLCVATS-----------------
+>UniRef90_A0A1A6HVC1/37-90 [subseq from] Ig-like domain-containing protein (Fragment) n=1 Tax=Neotoma lepida TaxID=56216 RepID=A0A1A6HVC1_NEOLE
+----LAWYQQKPEQAPKLLIYFASTRNTGVPDRFIGSGSGtdyTLTISSVQDEDLADY-----------------------
+>UniRef90_A0A1A6HVC1/222-276 [subseq from] Ig-like domain-containing protein (Fragment) n=1 Tax=Neotoma lepida TaxID=56216 RepID=A0A1A6HVC1_NEOLE
+----MHWYQQKPGQSPKLLIYRASNLESGVPARFSGSGSGtdfTLTIHPVEADDAATYY----------------------
+>UniRef90_A0A1A6HVC1/438-492 [subseq from] Ig-like domain-containing protein (Fragment) n=1 Tax=Neotoma lepida TaxID=56216 RepID=A0A1A6HVC1_NEOLE
+----LDWYQQKPGQSPKLLIYYASTRNTGVPDRFVGSGSEtdfTLTISSVQAEDLADYY----------------------
+>UniRef90_A0A8C3T706/1058-1110 [subseq from] Heparan sulfate proteoglycan 2 n=1 Tax=Chelydra serpentina TaxID=8475 RepID=A0A8C3T706_CHESE
+-----------AGSPTATITWEKQGGSLPPQSRSEHTDIATLVIPSIAAADSGVYLcIGTSPAG---------------
+>UniRef90_A0A8C5L5G0/1933-1977 [subseq from] Basement membrane-specific heparan sulfate proteoglycan core protein n=1 Tax=Jaculus jaculus TaxID=51337 RepID=A0A8C5L5G0_JACJA
+-----------------TITWMKEGGSLPPQARSESVNVATLVIPAITPADAGFYLCVATSP----------------
+>UniRef90_UPI000E1D5E37/521-583 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein n=1 Tax=Apteryx rowi TaxID=308060 RepID=UPI000E1D5E37
+--SAVRLYCRVSGAPDATISWEKQGGALPPQSRSERTDIAXLVIPSIAVADGGVYLcVGTSAAGT--------------
+>UniRef90_UPI000EAAA05D/112-173 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein-like n=1 Tax=Pseudonaja textilis TaxID=8673 RepID=UPI000EAAA05D
+---TVRLYCRAAGSPAATITWEKEGGSLPPQSHSERTDFSTLVIPSITAADGGVYLcVGSSPMGV--------------
+>UniRef90_A0A8C0JBH2/1942-1986 [subseq from] Heparan sulfate proteoglycan 2 n=1 Tax=Chelonoidis abingdonii TaxID=106734 RepID=A0A8C0JBH2_CHEAB
+-------------------QLSLTAPLLCLQSRSERTDVATLVIPSITAADSGVYLcIGTSPAG---------------
+>UniRef90_UPI0024BFE880/58-114 [subseq from] immunoglobulin lambda-1 light chain-like n=1 Tax=Danio aesculapii TaxID=1142201 RepID=UPI0024BFE880
+---CVSWYLQKPGEAPKLLIYWTSYRYSGTASRFSGSGSNvdfTLSISGVQTEDAGHYYC---------------------
+>UniRef90_UPI0024BFE880/169-223 [subseq from] immunoglobulin lambda-1 light chain-like n=1 Tax=Danio aesculapii TaxID=1142201 RepID=UPI0024BFE880
+----LHWYLQKPGEAPKLLIYQASSRQSGTASRFSGSGSNsdfTLSITGVQTEDAGHYY----------------------
+>UniRef90_UPI0024BFE880/291-348 [subseq from] immunoglobulin lambda-1 light chain-like n=1 Tax=Danio aesculapii TaxID=1142201 RepID=UPI0024BFE880
+---AVSWYLQKPGEAPKLLIYYTINRYSGTTSRFSGSESNsdfTLSISGVQTEDAGHYYCQ--------------------
+>UniRef90_A0A671TE90/163-201 [subseq from] Ig-like domain-containing protein n=2 Tax=Sparus aurata TaxID=8175 RepID=A0A671TE90_SPAAU
+--------------------------------------SSDVNDMSLFKSPPDAPRLPSVSVSPSAEIVEGSSVTLT-
+>UniRef90_A0A671TE90/260-287 [subseq from] Ig-like domain-containing protein n=2 Tax=Sparus aurata TaxID=8175 RepID=A0A671TE90_SPAAU
+-----------------------------------------------TVADAPKLL--SVSVSPSAEIVEGSSVTLT-
+>UniRef90_UPI0035BC1206/1691-1756 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein n=1 Tax=Nyctibius grandis TaxID=48427 RepID=UPI0035BC1206
+---TVRLYCRVSGSPTATITWEKQGGTLPPQSRAEDADIATLVIPAVTAADGGIYLcVGTSAAGTARAA----------
+>UniRef90_A0A6G1AIR3/1901-1948 [subseq from] Basement membrane-specific heparan sulfate proteoglycan core protein (Fragment) n=3 Tax=Hyaenidae TaxID=9676 RepID=A0A6G1AIR3_CROCR
+-------------VPSATITWRKEGGSLPPQARSERTDIATLLIPAITAADAGFYLCVASS-----------------
+>UniRef90_UPI001B348586/1968-2015 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein n=1 Tax=Ochotona curzoniae TaxID=130825 RepID=UPI001B348586
+-------------VPSATITWKKEGGSLPPQARSERTDIATLLIPAITAADAGFYLCVATS-----------------
+>UniRef90_UPI0014776CB5/163-204 [subseq from] sialoadhesin isoform X1 n=4 Tax=Esox lucius TaxID=8010 RepID=UPI0014776CB5
+-----------------------------------TEEGATLSISSATQTDSGTYRCSTTLASRPASTKHSNTHTLT-
+>UniRef90_UPI0032E938C3/53-129 [subseq from] Programmed cell death protein 1 n=3 Tax=Homo sapiens TaxID=9606 RepID=UPI0032E938C3
+-SFVLNWYRMSpSNQTDKLAAFPEDRSQPGQDSRFRVTqlpNGRDFHMSVVRArrNDSGTYLCGAISLAPKAQIKESL------
+>UniRef90_UPI00109F35CC/1986-2031 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein isoform X1 n=1 Tax=Grammomys surdaster TaxID=491861 RepID=UPI00109F35CC
+---------------SASITWRKEGGSLPPQARSENTDIPTLLIPAITTADAGFYLCVATS-----------------
+>UniRef90_A0A8C0JBQ8/1886-1930 [subseq from] Heparan sulfate proteoglycan 2 n=1 Tax=Chelonoidis abingdonii TaxID=106734 RepID=A0A8C0JBQ8_CHEAB
+-------------------QLGSSTGAPPPQSRSERTDVATLVIPSITAADSGVYLcIGTSPAG---------------
+>UniRef90_A0A8B6ZEG7/1990-2037 [subseq from] Basement membrane-specific heparan sulfate proteoglycan core protein n=1 Tax=Orycteropus afer afer TaxID=1230840 RepID=A0A8B6ZEG7_ORYAF
+-------------VPSATITWRKEGGSLPPQARSEHTDIATLLIPAITRADAGFYLCVATS-----------------
+>UniRef90_A0A8C8S4Q0/1878-1934 [subseq from] Heparan sulfate proteoglycan 2 n=1 Tax=Pelusios castaneus TaxID=367368 RepID=A0A8C8S4Q0_9SAUR
+---TVRLYCRAAGSPTATITWEKQGGSLPSQSRTERTDIATLVIPSITATDGGVYLcIGA-------------------
+>UniRef90_UPI00193FB3F3/112-176 [subseq from] immunoglobulin lambda-1 light chain-like n=1 Tax=Mauremys reevesii TaxID=260615 RepID=UPI00193FB3F3
+--TCLNWYQQKPGQAPKLLIYGASSLQSGVPARFSGSGSGtdfTFTISSVVADDAGDYYCQQCGSFP--------------
+>UniRef90_UPI00193FB3F3/237-293 [subseq from] immunoglobulin lambda-1 light chain-like n=1 Tax=Mauremys reevesii TaxID=260615 RepID=UPI00193FB3F3
+---AIAWYQQKSGQAPKLLIYGPSTRPSGIPDRFSGSGSGtdyTFTISRVEADDAGDYYC---------------------
+>UniRef90_UPI0007429762/144-195 [subseq from] uncharacterized protein LOC107104463 n=1 Tax=Cyprinodon variegatus TaxID=28743 RepID=UPI0007429762
+--------------------------EPEVSQNERPHVCSVLILTNLTSRDSGRYICKVSVELPILTEVEGNGTTITV
+>UniRef90_K7FMW3/29-86 [subseq from] Ig-like domain-containing protein n=1 Tax=Pelodiscus sinensis TaxID=13735 RepID=K7FMW3_PELSI
+-STYLHWYQQKSGQAPKLIIYNASNRPSGIPDRFSGSGSGtdfTLTINRVEAEDAGDYY----------------------
+>UniRef90_K7FMW3/156-212 [subseq from] Ig-like domain-containing protein n=1 Tax=Pelodiscus sinensis TaxID=13735 RepID=K7FMW3_PELSI
+--SYVAWYQQKSGQAPKLLIHSASTRPSGIPDRFSGSGSGtdfTLTITSFQADDAGSYY----------------------
+>UniRef90_A0AAW0H6F4/39-96 [subseq from] Ig-like domain-containing protein (Fragment) n=1 Tax=Myodes glareolus TaxID=447135 RepID=A0AAW0H6F4_MYOGA
+--NLIHWYQQKPGEPPKLLIYGASNLDTGVPARFSGSGSGtdfTLTINPVEAEDAATYYC---------------------
+>UniRef90_A0AAW0H6F4/130-186 [subseq from] Ig-like domain-containing protein (Fragment) n=1 Tax=Myodes glareolus TaxID=447135 RepID=A0AAW0H6F4_MYOGA
+--SYMHWYQQKPGQPPKLLIYYASNLETGVPARFSGSGSEtdfTLTINPVEADDAATYY----------------------
+>UniRef90_A0A8X7XCP7/16-70 [subseq from] KV112 protein (Fragment) n=1 Tax=Polypterus senegalus TaxID=55291 RepID=A0A8X7XCP7_POLSE
+----LYWYQQRAGETPKLLIYYASTLQSGISSRFSGSGSGldyTLTISNVQPEDAGHYY----------------------
+>UniRef90_A0A8X7XCP7/110-165 [subseq from] KV112 protein (Fragment) n=1 Tax=Polypterus senegalus TaxID=55291 RepID=A0A8X7XCP7_POLSE
+---YLAWYQQKSGEAPKLLIYLASTLQSGISSRFSGSGSGldyTLTISNVQPEDGGHYY----------------------
+>UniRef90_UPI002278061E/304-339 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein n=1 Tax=Carassius gibelio TaxID=101364 RepID=UPI002278061E
+-------------------EWYKGSVKLPSSDRY-TVNTDTLTIRAVTTSDEGQYT----------------------
+>UniRef90_UPI002278061E/1472-1517 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein n=1 Tax=Carassius gibelio TaxID=101364 RepID=UPI002278061E
+---------IESNHTDWRYEWNKDSVKLQSSQRY-TVNTDTLTIRAVTTSDEGQYT----------------------
+>UniRef90_UPI002FE2E0B7/1982-2034 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein isoform X3 n=1 Tax=Cavia porcellus TaxID=10141 RepID=UPI002FE2E0B7
+-----------TGVPTATITWRKEGGSLPPQARSERTDIATLVIPAITSADAGFYLcVATSPMG---------------
+>UniRef90_Q15116/62-138 [subseq from] Programmed cell death protein 1 n=62 Tax=Catarrhini TaxID=9526 RepID=PDCD1_HUMAN
+-SFVLNWYRMSpSNQTDKLAAFPEDRSQPGQDCRFRVTqlpNGRDFHMSVVRArrNDSGTYLCGAISLAPKAQIKESL------
+>UniRef90_A0A452QVN5/636-683 [subseq from] Heparan sulfate proteoglycan 2 n=3 Tax=Ursus americanus TaxID=9643 RepID=A0A452QVN5_URSAM
+-------------VPSATITWRKEGGSLPPQARSERTDIATLLIPAITAADAGFYLCVATS-----------------
+>UniRef90_A0A091DQL9/1974-2019 [subseq from] Basement membrane-specific heparan sulfate proteoglycan core protein n=2 Tax=Fukomys damarensis TaxID=885580 RepID=A0A091DQL9_FUKDA
+---------------TATITWRKEGGSLPPQARSERMDISTLVIPAITSADAGFYLCVATS-----------------
+>UniRef90_A0A8C2VF57/1949-1994 [subseq from] Basement membrane-specific heparan sulfate proteoglycan core protein n=1 Tax=Chinchilla lanigera TaxID=34839 RepID=A0A8C2VF57_CHILA
+---------------TATITWRKEGGSLPPQARSERTDISTLVIPATTSADTGYYLCVATS-----------------
+>UniRef90_A0AAV1HAT7/53-109 [subseq from] Tyrosine-protein phosphatase non-receptor type substrate 1-like n=1 Tax=Xyrichtys novacula TaxID=13765 RepID=A0AAV1HAT7_XYRNO
+--SHLHWYQQKDGETPKLLIYAASTRQSGISSRFSGSGSGssfTLTISGVQTEDAAVYY----------------------
+>UniRef90_A0AAV1HAT7/206-266 [subseq from] Tyrosine-protein phosphatase non-receptor type substrate 1-like n=1 Tax=Xyrichtys novacula TaxID=13765 RepID=A0AAV1HAT7_XYRNO
+-SNVVAWYLQKPGEAPKLLIYYATSHQSGVPDRFSGSQSGtdfTLTINGVQTEDAGVYHCGQ-------------------
+>UniRef90_A0A341D9E7/1993-2038 [subseq from] Basement membrane-specific heparan sulfate proteoglycan core protein n=1 Tax=Neophocaena asiaeorientalis asiaeorientalis TaxID=1706337 RepID=A0A341D9E7_NEOAA
+---------------SATITWRKEGGSLPPQARSERTDIATLLIPAITAADAGFYLCVATS-----------------
+>UniRef90_UPI0031FC5D21/56-111 [subseq from] immunoglobulin kappa light chain-like n=1 Tax=Emys orbicularis TaxID=82168 RepID=UPI0031FC5D21
+---LLAWYQQKPGQALKRLIYHATSPQSGVPARFSGSGSGtdyTLTISRVEAEDAGDYY----------------------
+>UniRef90_UPI0031FC5D21/166-225 [subseq from] immunoglobulin kappa light chain-like n=1 Tax=Emys orbicularis TaxID=82168 RepID=UPI0031FC5D21
+-SSILHWYQQKSGQAPKLLIYLASTRASGVPDRFSGSGSGtdfTFTISRVEAEDAGDYYCQ--------------------
+>UniRef90_UPI000CDA5004/68-134 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein-like n=2 Tax=Passeriformes TaxID=9126 RepID=UPI000CDA5004
+---TVRLYCRVSGSPTATITWEKQGGALPPQSRTEHGDIATLVIPAVTAADGGIYIcMGTSAAGTARATI---------
+>UniRef90_UPI0039F1EE77/58-127 [subseq from] cell adhesion molecule 2-like isoform X1 n=1 Tax=Trachinotus anak TaxID=443729 RepID=UPI0039F1EE77
+----INWWKETEIKTKRY----SFKNETQESQKNESSSCSTLTFSNITTKDSGRYICRVNVEIPVLTFGEGNGTVITV
+>UniRef90_UPI0039F1EE77/180-249 [subseq from] cell adhesion molecule 2-like isoform X1 n=1 Tax=Trachinotus anak TaxID=443729 RepID=UPI0039F1EE77
+----INWWKQTEIKTKR----YSFKNETWESQKNESSSCSTLTFSNITTKDSGRYICRVNVEIPVLTVGEGNGTVITV
+>UniRef90_A0A6P5PCW5/1983-2028 [subseq from] Basement membrane-specific heparan sulfate proteoglycan core protein n=1 Tax=Mus caroli TaxID=10089 RepID=A0A6P5PCW5_MUSCR
+---------------SASITWRKEGGSLPPQARSENTDIPTLLIPAITAADAGFYLCVATS-----------------
+>UniRef90_A0A7J8A6K4/1973-2020 [subseq from] Basement membrane-specific heparan sulfate proteoglycan core protein n=1 Tax=Pipistrellus kuhlii TaxID=59472 RepID=A0A7J8A6K4_PIPKU
+-------------VPSATITWRKEGGSLPPQARSEHTDIATLLIPAITAADAGFYLCVATS-----------------
+>UniRef90_B1B0C7/1983-2027 [subseq from] Basement membrane-specific heparan sulfate proteoglycan core protein n=5 Tax=Mus musculus TaxID=10090 RepID=B1B0C7_MOUSE
+---------------SASITWRKEGGSLPPQARSENTDIPTLLIPAITAADAGFYLCVAT------------------
+>UniRef90_UPI00265F16C2/2021-2071 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein isoform X1 n=6 Tax=Dasypus novemcinctus TaxID=9361 RepID=UPI00265F16C2
+----------AAGAPSATITWRKEGGSLPAQARSEHADIATLLIPAITTADAGFYLCVATS-----------------
+>UniRef90_UPI002A59D25C/331-383 [subseq from] intercellular adhesion molecule 5 isoform X1 n=6 Tax=Conger conger TaxID=82655 RepID=UPI002A59D25C
+------------NPTPE-LTWNTTAAENPhVSTRGRQSNA---TISRATSANAGVYTCyATNNLGTASK-----------
+>UniRef90_UPI002A59D25C/708-759 [subseq from] intercellular adhesion molecule 5 isoform X1 n=6 Tax=Conger conger TaxID=82655 RepID=UPI002A59D25C
+------------NPTPE-LTWNTTAAENPhVSTRGRQSNA-TISISRATSANASVYTCyATNNLGT--------------
+>UniRef90_UPI002A59D25C/1386-1438 [subseq from] intercellular adhesion molecule 5 isoform X1 n=6 Tax=Conger conger TaxID=82655 RepID=UPI002A59D25C
+-----------GNPTPEL-TWNTTAAENPhVSTRGRQSNA-TISISRATSANAGVYTCyATNNLGT--------------
+>UniRef90_A0A091CYC7/48-116 [subseq from] Ig lambda chain V-III region LOI n=1 Tax=Fukomys damarensis TaxID=885580 RepID=A0A091CYC7_FUKDA
+-SKSVHWYQQRPTLAPVLVMYNDKNRPSGIPDRFSGAnsgNTATLTITGALAEDEADYYCQVWDSGSMAS-----------
+>UniRef90_A0A091CYC7/148-200 [subseq from] Ig lambda chain V-III region LOI n=1 Tax=Fukomys damarensis TaxID=885580 RepID=A0A091CYC7_FUKDA
+-----YWYQQNPGQTPVLIIYEDSERPSGIPERFSGSSSgttATLTISGAQPEDEADY-----------------------
+>UniRef90_A0A091CYC7/347-402 [subseq from] Ig lambda chain V-III region LOI n=1 Tax=Fukomys damarensis TaxID=885580 RepID=A0A091CYC7_FUKDA
+--YTVNWYQLKPGQAPMLIIYYDDSKPSGIPNRFSGSNkvnTATLTISKVQFEDQADY-----------------------
+>UniRef90_A0A3Q0E2I6/1996-2046 [subseq from] Basement membrane-specific heparan sulfate proteoglycan core protein n=1 Tax=Carlito syrichta TaxID=1868482 RepID=A0A3Q0E2I6_CARSF
+-------------VPSATITWRKEGGSLPPQARSERTDIATLLIPAITTADTGFYVcVATSPVG---------------
+>UniRef90_UPI001E8DF0C1/484-505 [subseq from] B-cell receptor CD22-like n=1 Tax=Micropterus dolomieu TaxID=147949 RepID=UPI001E8DF0C1
+-------------------------------------------------------KLPSVSVSPSAEIVEGSSVTLT-
+>UniRef90_UPI0021E3EF84/48-110 [subseq from] immunoglobulin lambda-1 light chain n=1 Tax=Phodopus roborovskii TaxID=109678 RepID=UPI0021E3EF84
+---FVHWYQQKPGQSPKLLIYAGSNLESGVPARFSGSGSGtdfTLTIHPVEADDAATYYCQQSSTG---------------
+>UniRef90_UPI0021E3EF84/145-202 [subseq from] immunoglobulin lambda-1 light chain n=1 Tax=Phodopus roborovskii TaxID=109678 RepID=UPI0021E3EF84
+--NFINWYQQKPGQSPKLLIYAGSNLESGVPARFSGSGSGtdfTLTIHPVEADDAATYFC---------------------
+>UniRef90_UPI0035296BD7/50-107 [subseq from] uncharacterized protein n=1 Tax=Thunnus thynnus TaxID=8237 RepID=UPI0035296BD7
+--SSLHWYLQKSGEAPKLLIYYASTLLPGVSDRFSGSGSGtdfTLTISGVQAEDSGVYYC---------------------
+>UniRef90_UPI0035296BD7/153-211 [subseq from] uncharacterized protein n=1 Tax=Thunnus thynnus TaxID=8237 RepID=UPI0035296BD7
+STSYLSWYLQKPGEAPKLLIYAATSLQPGVSDRFSGSGSGtdfTLTISGVQAEDSGVYY----------------------
+>UniRef90_UPI00063F7EB0/1983-2040 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein n=2 Tax=Lemuriformes TaxID=376915 RepID=UPI00063F7EB0
+---TVRLYCRAAGVPSATITWRKEGGSLPPQARSERTDIATLLIPAITTADAGFYLCVATS-----------------
+>UniRef90_A0A8C3FD40/58-113 [subseq from] Ig-like domain-containing protein n=1 Tax=Chrysemys picta bellii TaxID=8478 RepID=A0A8C3FD40_CHRPI
+----LAWYQQKHRQAPKLLIYEASTRAAEIPDRFSGSGSGtdfTLTISKVEAEDAGDYYC---------------------
+>UniRef90_A0A8C3FD40/146-214 [subseq from] Ig-like domain-containing protein n=1 Tax=Chrysemys picta bellii TaxID=8478 RepID=A0A8C3FD40_CHRPI
+---FLAWYQQKSGQAPKLLIYAGSSLQSGVPDRFSGSGSGtdfTLTISKVEAEDAGDYYCQQSLSSPRTVIQ---------
+>UniRef90_UPI00045E1104/151-227 [subseq from] programmed cell death protein 1 isoform X1 n=2 Tax=Chlorocebus sabaeus TaxID=60711 RepID=UPI00045E1104
+-SFVLNWYRMSpSNQTDKLAAFPEDRSQPCQDCRFRVTqlpNGRDFHMSVVRArrNDSGTYLCGAISLAPKAQIKESL------
+>UniRef90_A0A6P7K5P6/73-126 [subseq from] Basement membrane-specific heparan sulfate proteoglycan core protein-like n=1 Tax=Parambassis ranga TaxID=210632 RepID=A0A6P7K5P6_9TELE
+----------------------SNQPQGLMTK--KENNCSTLTFVNITREDSGRYICKVSVEIPVLDGAEGNGTIITV
+>UniRef90_A0A6P7K5P6/180-249 [subseq from] Basement membrane-specific heparan sulfate proteoglycan core protein-like n=1 Tax=Parambassis ranga TaxID=210632 RepID=A0A6P7K5P6_9TELE
+-----KWLKNQTEIKDEIIG---TSNQTLGLMTKKENDCSTLTFVNITTEDSGRYICRVSVEIPVLAVADGNGTIITV
+>UniRef90_A0A6P7K5P6/332-372 [subseq from] Basement membrane-specific heparan sulfate proteoglycan core protein-like n=1 Tax=Parambassis ranga TaxID=210632 RepID=A0A6P7K5P6_9TELE
+-------------------------------------DCSTLTFAKIMREDSGRYICRVIVELPVLTVAEGNGTIITV
+>UniRef90_A0A6P7K5P6/425-495 [subseq from] Basement membrane-specific heparan sulfate proteoglycan core protein-like n=1 Tax=Parambassis ranga TaxID=210632 RepID=A0A6P7K5P6_9TELE
+----VKWLKNQTEIKNETID-TSNQPQAPMTKK--ENNCSTLTFVNIMREDSGRYICKVSVDIPVLDEADGNGTIITV
+>UniRef90_UPI0031FCEFEA/50-107 [subseq from] immunoglobulin kappa light chain-like n=1 Tax=Emys orbicularis TaxID=82168 RepID=UPI0031FCEFEA
+-SNYLGWYQQKPGQAPKLLISDSTNCVSGIPARFSGSGSGtdfTLTISSVEAEDAGDYY----------------------
+>UniRef90_UPI0031FCEFEA/162-219 [subseq from] immunoglobulin kappa light chain-like n=1 Tax=Emys orbicularis TaxID=82168 RepID=UPI0031FCEFEA
+--TYISWYQQKSGQSPKLLIYSASSRPSGIPARFSGSGSGtdfTLTISGVEADDAGDYYC---------------------
+>UniRef90_A0A096LTK1/32-88 [subseq from] Ig-like domain-containing protein n=1 Tax=Poecilia formosa TaxID=48698 RepID=A0A096LTK1_POEFO
+----LAWYQQKDGQTPKLLIYYASTKASGTPSRFTGSGSNsdfTLTISGVQAEDAGVYYCQ--------------------
+>UniRef90_A0A096LTK1/174-237 [subseq from] Ig-like domain-containing protein n=1 Tax=Poecilia formosa TaxID=48698 RepID=A0A096LTK1_POEFO
+---YMAWYQQKDGKFPKLLMVDGNRPADRIPSRFSGSGSSsdfTLTISGVRAEDAAVYLCHCVHIGN--------------
+>UniRef90_UPI00255C4914/2112-2159 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein isoform X1 n=4 Tax=Manis TaxID=9973 RepID=UPI00255C4914
+-------------VPSATISWRKEGGSLPPQARSERTDIATLLIPAITTADAGFYLCVATS-----------------
+>UniRef90_UPI003BB9248D/51-107 [subseq from] uncharacterized protein n=1 Tax=Vicugna pacos TaxID=30538 RepID=UPI003BB9248D
+--NELSWHQQKPGQTPKLLIYGASRLQTGVPSRFSGSGSGtsfTLTISGLEAEDAGTYY----------------------
+>UniRef90_UPI003BB9248D/193-246 [subseq from] uncharacterized protein n=1 Tax=Vicugna pacos TaxID=30538 RepID=UPI003BB9248D
+--TSLHWYQQKPNQPPKLLIQHASQTISGVPTRFSGSGSGtdfTLTISSLEAEDAA-------------------------
+>UniRef90_UPI0023A8954D/51-119 [subseq from] leucine-rich repeats and immunoglobulin-like domains protein 1 n=1 Tax=Malaclemys terrapin pileata TaxID=2991368 RepID=UPI0023A8954D
+--SYINWYQQKPGQAPKLLIYGASNLQSGVPARFSGSGSGtdfTFTINNVEAEDAGDYYCQQSSSLPLTVI----------
+>UniRef90_UPI0023A8954D/162-220 [subseq from] leucine-rich repeats and immunoglobulin-like domains protein 1 n=1 Tax=Malaclemys terrapin pileata TaxID=2991368 RepID=UPI0023A8954D
+-SNYIAWYQQKPGQAPKLLIYYASNRPTGIPDRFSGSGSGtdyTFTISRVEADDAGVYYC---------------------
+>UniRef90_UPI001EAFE9E8/1980-2029 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein isoform X11 n=1 Tax=Marmota monax TaxID=9995 RepID=UPI001EAFE9E8
+-------------VPSATITWRKEGGSLPPQARSERTDIATLLIPAITAADAGFYLCVATSPA---------------
+>UniRef90_A0A6P6F1D4/1984-2033 [subseq from] Basement membrane-specific heparan sulfate proteoglycan core protein n=15 Tax=Hystricomorpha TaxID=33550 RepID=A0A6P6F1D4_OCTDE
+---------------TATITWRKEGGSLPPQARSEHTDISTLIIPATTPADSGFYLcVATSPLGT--------------
+>UniRef90_A0A5F7ZCX7/60-136 [subseq from] Programmed cell death protein 1 n=1 Tax=Macaca mulatta TaxID=9544 RepID=A0A5F7ZCX7_MACMU
+-SFVLNWYRMSpSNQTDKLAAFPEDRSQPGRDCRFRVTqlpNGRDFHMSVVRArrNDSGTYLCGAISLAPKAQIKESL------
+>UniRef90_A0A6P3F2Q8/63-140 [subseq from] Programmed cell death protein 1 n=1 Tax=Octodon degus TaxID=10160 RepID=A0A6P3F2Q8_OCTDE
+---VLNWYRLSpSNQTDKLAAFPRDSTLDPRFqvAQLPDGHSFQMSVLSVQRNDSGIYLCGAISLRPKAEIKESCRAELTV
+>UniRef90_UPI000E775F74/50-115 [subseq from] uncharacterized protein LOC112103116 n=1 Tax=Terrapene carolina triunguis TaxID=2587831 RepID=UPI000E775F74
+-STCLNWYQQKPGQAPKLLIYGASSLQSGVPARFSGSGSGtdfTFTISSVEADDAGDYYCQQCNSLP--------------
+>UniRef90_UPI000E775F74/174-239 [subseq from] uncharacterized protein LOC112103116 n=1 Tax=Terrapene carolina triunguis TaxID=2587831 RepID=UPI000E775F74
+-SSNMAWYQQKSGQAPKLLIRSASTRPSGVPDRFSGSGSGtdfTFTISRVEADDAGDYYCQQYNSFP--------------
+>UniRef90_UPI00222F09A6/1979-2027 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein isoform X5 n=1 Tax=Oryctolagus cuniculus TaxID=9986 RepID=UPI00222F09A6
+-------------VPSATITWRKEGGSLPPQARSERTDIATLLIPAITAADAGFYLCVATSP----------------
+>UniRef90_UPI003A9297FC/1996-2058 [subseq from] LOW QUALITY PROTEIN: basement membrane-specific heparan sulfate proteoglycan core protein n=1 Tax=Heliangelus exortis TaxID=472823 RepID=UPI003A9297FC
+---TVRLYCRVSGSPPATLTWEKQGGTLPAQARTEDGDIATLLLPSVTAADAGIYLcVGTSATGTA-------------
+>UniRef90_A0A7J8K9I9/1982-2028 [subseq from] Basement membrane-specific heparan sulfate proteoglycan core protein n=18 Tax=Pteropodinae TaxID=77225 RepID=A0A7J8K9I9_ROUAE
+-------------VPSATISWRKEGGSLPQQARSEHTDIATLLIPAITAADAGFYLCVAT------------------
+>UniRef90_A0A7R5KRS2/1717-1783 [subseq from] Basement membrane-specific heparan sulfate proteoglycan core protein n=1 Tax=Pipra filicauda TaxID=649802 RepID=A0A7R5KRS2_9PASS
+---TVRLYCRVSGSPTATITWEKQGGTLPPQSRAEHGDIATLVIPAVTAADGGVYLcVGTSAAGTARAAI---------
+>UniRef90_L5JS85/1893-1939 [subseq from] Basement membrane-specific heparan sulfate proteoglycan core protein n=1 Tax=Pteropus alecto TaxID=9402 RepID=L5JS85_PTEAL
+-------------VPSATITWRKEGGSLPQQARSEHTDIATLLIPAITAADAGFYLCVAT------------------
+>UniRef90_A0A174U982/413-470 [subseq from] Mannosyl-glycoprotein endo-beta-N-acetylglucosamidase domain-containing protein n=30 Tax=Clostridium TaxID=1485 RepID=A0A174U982_9CLOT
+-----------SKPEDKPVQKPEEKPE--VTTKTGTVNASALNVRSGASTS--SSVIGSLNRGAKVEIVSTSG-----
+>UniRef90_A0A174U982/487-553 [subseq from] Mannosyl-glycoprotein endo-beta-N-acetylglucosamidase domain-containing protein n=30 Tax=Clostridium TaxID=1485 RepID=A0A174U982_9CLOT
+-----DYIKINSSNTSKPESKPEQKPDTKpeATTKTGTVNASSLNVRSGAST--KNSVIGSLNRGAKVEIVSTS------
+>UniRef90_A0A174U982/572-633 [subseq from] Mannosyl-glycoprotein endo-beta-N-acetylglucosamidase domain-containing protein n=30 Tax=Clostridium TaxID=1485 RepID=A0A174U982_9CLOT
+------YIKVNSSNTSKPENKPDTKPQ--ATTKTGSVNASSLNVRSGAST--KNSVIGSLSRGVKVEIVSTS------
+>UniRef90_A0A174U982/659-707 [subseq from] Mannosyl-glycoprotein endo-beta-N-acetylglucosamidase domain-containing protein n=30 Tax=Clostridium TaxID=1485 RepID=A0A174U982_9CLOT
+---------------------STSNNNSSVSERIGKVNASALNVRSNPSIRN--SVIGTLSRGSKVTIVSTS------
+>UniRef90_UPI00083BC7B7/2107-2155 [subseq from] LOW QUALITY PROTEIN: basement membrane-specific heparan sulfate proteoglycan core protein n=1 Tax=Rhinopithecus bieti TaxID=61621 RepID=UPI00083BC7B7
+-------------VPSATITWRKEGGSLPPQARSERTDIATLLIPAITTADAGFYLCVATSP----------------
+>UniRef90_A0A452I7S9/29-86 [subseq from] Ig-like domain-containing protein n=1 Tax=Gopherus agassizii TaxID=38772 RepID=A0A452I7S9_9SAUR
+---AIAWYQQKSGQAPKLFVYGPSTRPSGIPDRFSgTGNGNTdysLTIRSVEADDNGDYYY---------------------
+>UniRef90_A0A452I7S9/121-194 [subseq from] Ig-like domain-containing protein n=1 Tax=Gopherus agassizii TaxID=38772 RepID=A0A452I7S9_9SAUR
+--SSVHWYQQKPGQAPKLLIYGASNLQSGVPARFSGSGSGtdfTFTISSVEAEDAGDYFCQQSSSWPLTVIQTNTK-----
+>UniRef90_A0A5F8A9Z8/1980-2026 [subseq from] Basement membrane-specific heparan sulfate proteoglycan core protein n=6 Tax=Cercopithecidae TaxID=9527 RepID=A0A5F8A9Z8_MACMU
+--------------PSTTITWRKEGGSLPPQARSERTDIATLLIPAITTADAGFYLCVATS-----------------
+>UniRef90_UPI001C4C3D7D/51-108 [subseq from] immunoglobulin lambda-1 light chain-like n=1 Tax=Thunnus maccoyii TaxID=8240 RepID=UPI001C4C3D7D
+-SNMLNWYLQKSGEAPKLLIYEATNLQPGVSDRFSGSGFGtdfTLTISGVQAEDSGVYY----------------------
+>UniRef90_UPI001C4C3D7D/180-237 [subseq from] immunoglobulin lambda-1 light chain-like n=1 Tax=Thunnus maccoyii TaxID=8240 RepID=UPI001C4C3D7D
+-SNRLAWYQQRDGETPKLLIYDATTRASGIPDRFSGSGSNsdfTLTISGVQAEDAAVYY----------------------
+>UniRef90_A0A7J8F8I6/1980-2027 [subseq from] Basement membrane-specific heparan sulfate proteoglycan core protein n=3 Tax=Molossus molossus TaxID=27622 RepID=A0A7J8F8I6_MOLMO
+-------------VPSATITWRKEGGSLPPQARSEHTDIATLLIPAITTADAGFYLCVATS-----------------
+>UniRef90_UPI001E699EC3/2004-2054 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein isoform X6 n=1 Tax=Meles meles TaxID=9662 RepID=UPI001E699EC3
+-------------VPSATITWKKEGGSLPPQARSERTDIATLLIPAITAADAGFYLcVATSPVG---------------
+>UniRef90_A0A7J7F0X1/64-144 [subseq from] Programmed cell death protein 1 n=3 Tax=Rhinocerotidae TaxID=9803 RepID=A0A7J7F0X1_DICBM
+---VLNWYRMSpSNQTDKLAAFPEDSSQPGQNRRFRVTrlpNGRDFHMSVVAArrNDSGIYLCGAISLPPKAQINESPRAELTV
+>UniRef90_UPI002443F816/711-759 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein isoform X2 n=3 Tax=Moschus berezovskii TaxID=68408 RepID=UPI002443F816
+-------------VPSATISWRKEGGSLPPQARAERTDIATLLIPAITAADAGFYLCVATSP----------------
+>UniRef90_UPI00167FDD79/203-254 [subseq from] carcinoembryonic antigen-related cell adhesion molecule 3-like isoform X1 n=1 Tax=Onychomys torridus TaxID=38674 RepID=UPI00167FDD79
+-----------------LIFTNSSMLGPAHSGRETMYNNGSLLLQNVTSKDAGLYTLRTVTTDLKAEVL---------
+>UniRef90_UPI00167FDD79/421-483 [subseq from] carcinoembryonic antigen-related cell adhesion molecule 3-like isoform X1 n=1 Tax=Onychomys torridus TaxID=38674 RepID=UPI00167FDD79
+-----SWYKgVSSFQMFKMVEYNramnSITPGLAHSRRAMVCTNGSLLLQDVTEEDAGFYTLQTLNRK---------------
+>UniRef90_A0A4D9EHG6/35-90 [subseq from] Pulmonary surfactant-associated protein D-like n=1 Tax=Platysternon megacephalum TaxID=55544 RepID=A0A4D9EHG6_9SAUR
+----LAWYQQKHRQAPKLLIYRASTRASGIPDRFSGSGSGtdfTLTISRVEADDAGDYYC---------------------
+>UniRef90_A0A4D9EHG6/182-237 [subseq from] Pulmonary surfactant-associated protein D-like n=1 Tax=Platysternon megacephalum TaxID=55544 RepID=A0A4D9EHG6_9SAUR
+----LAWYQQKSGQTPKLLIYAGSSLQSGIPDRFSGSGSGtdfTLTINKVEAEDAGDYYC---------------------
+>UniRef90_A0A671TFX0/449-469 [subseq from] B-cell receptor CD22 n=1 Tax=Sparus aurata TaxID=8175 RepID=A0A671TFX0_SPAAU
+--------------------------------------------------------VPSVSVSPSAEIVEGSSVTLT-
+>UniRef90_UPI000C7F207D/1986-2033 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein n=1 Tax=Otolemur garnettii TaxID=30611 RepID=UPI000C7F207D
+-------------VPSATITWRKEGGSLPPQARSERTNIATLLIPAITTADAGFYLCVATS-----------------
+>UniRef90_A0A3Q0GIL5/2045-2106 [subseq from] Basement membrane-specific heparan sulfate proteoglycan core protein n=3 Tax=Crocodylia TaxID=1294634 RepID=A0A3Q0GIL5_ALLSI
+---TVRLYCRAAGSPTATISWEKQGGSLPPQSRSERTDIATLVIPSITVTDGGVYLcVGTSAAGV--------------
+>UniRef90_UPI000E778A8D/51-108 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein-like n=1 Tax=Terrapene carolina triunguis TaxID=2587831 RepID=UPI000E778A8D
+-SDYISWYQQKPGQAPKLLIYWGSTLASGVPARFSGSGSGtdyTLTISSVEADDAGDYY----------------------
+>UniRef90_UPI000E778A8D/165-236 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein-like n=1 Tax=Terrapene carolina triunguis TaxID=2587831 RepID=UPI000E778A8D
+-SSWMAWYQQKSGQAPKLLIYAATSRYTGVPDRFSGSGSGtdfTFTISRVEADDAGDYYCQQYNSDPLTQVKD--------
+>UniRef90_A0A340XH16/1997-2042 [subseq from] Basement membrane-specific heparan sulfate proteoglycan core protein n=1 Tax=Lipotes vexillifer TaxID=118797 RepID=A0A340XH16_LIPVE
+---------------SATITWRKEGGSLPPQARSERTDIATLFIPAITAADAGFYLCVATS-----------------
+>UniRef90_A0A6J1W405/263-323 [subseq from] Basement membrane-specific heparan sulfate proteoglycan core protein-like n=1 Tax=Notechis scutatus TaxID=8663 RepID=A0A6J1W405_9SAUR
+---TVRLYCRAAGSPAATITWEKEGGSLPPQSHSERTDIATLVIPSITAADGGVYLcVGSSPMG---------------
+>UniRef90_UPI0015AA29DE/51-116 [subseq from] immunoglobulin lambda-1 light chain-like n=1 Tax=Anguilla anguilla TaxID=7936 RepID=UPI0015AA29DE
+-SNYLHWYQQKPGQAPKLLVYYATSRQSGIPDRFSGSGSGtqfTLKITGVQAEDAGDYYCQQSSSSP--------------
+>UniRef90_UPI0015AA29DE/187-243 [subseq from] immunoglobulin lambda-1 light chain-like n=1 Tax=Anguilla anguilla TaxID=7936 RepID=UPI0015AA29DE
+---FLHWYQQKPGQAPKLLIYRATSLQSGIPDRFSGSGSGtqfTLKITGVQAEDAGDYYC---------------------
+>UniRef90_UPI0021E1FE3F/322-372 [subseq from] carcinoembryonic antigen-related cell adhesion molecule 3-like n=1 Tax=Acomys russatus TaxID=60746 RepID=UPI0021E1FE3F
+-----------------VIATNS-SVDGPAhSSRETVYSNGSLMIHNVTWKDSGFYTLRTLSTDPKAQV----------
+>UniRef90_UPI0034D38A6B/2113-2158 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein isoform X2 n=1 Tax=Kogia breviceps TaxID=27615 RepID=UPI0034D38A6B
+---------------SATITWRKEGGSLPPQARSERTDIATLLIPAVTTADAGFYLCVATS-----------------
+>UniRef90_A0A7J7ZWZ3/1995-2042 [subseq from] Basement membrane-specific heparan sulfate proteoglycan core protein n=14 Tax=Vespertilionidae TaxID=9431 RepID=A0A7J7ZWZ3_MYOMY
+-------------VPSATITWRKEGGSLPTQARSEHTDIATLLIPAITTADAGFYLCVATS-----------------
+>UniRef90_UPI00230490BB/2096-2156 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein isoform X14 n=1 Tax=Hemicordylus capensis TaxID=884348 RepID=UPI00230490BB
+---MVRLYCRASGSPAATITWEKQGGSLPPQSRTERTDFATLVIPSITAADGGVYLcVGSSAAG---------------
+>UniRef90_UPI0039962206/53-108 [subseq from] uncharacterized protein n=1 Tax=Chaetodon trifascialis TaxID=109706 RepID=UPI0039962206
+--SYLSWYQQKDGETHLLIY-VASSRASGIPDRFTGSGSNtdfTLIISGVQTEDSGVYY----------------------
+>UniRef90_UPI0039962206/151-207 [subseq from] uncharacterized protein n=1 Tax=Chaetodon trifascialis TaxID=109706 RepID=UPI0039962206
+--DYLHWYLQKPGEAPKLLIYQASTRQSGVSSRFSGSGSGtdfTLTISGVQAEDSGVYY----------------------
+>UniRef90_A0A9B0U2F2/150-204 [subseq from] Uncharacterized protein LOC102831956 n=1 Tax=Chrysochloris asiatica TaxID=185453 RepID=A0A9B0U2F2_CHRAS
+---YAHWYQQKSGQAPVLVIYKDSERPSGIPDRFSGSSegtTATLTISSTQADDEADY-----------------------
+>UniRef90_A0A9B0U2F2/248-312 [subseq from] Uncharacterized protein LOC102831956 n=1 Tax=Chrysochloris asiatica TaxID=185453 RepID=A0A9B0U2F2_CHRAS
+-----YWYQQKPGQAPVCVIYKDSERPSGIPDRFSGSSSgttATLTISNTQADDEADYYL-SVTLGQTATI----------
+>UniRef90_A0A9B0U2F2/323-377 [subseq from] Uncharacterized protein LOC102831956 n=1 Tax=Chrysochloris asiatica TaxID=185453 RepID=A0A9B0U2F2_CHRAS
+---YIHWYQQKPGQAPVLVIYEDSERPSGIPDRFSGSSSgttATLTISNTQAEDEADY-----------------------
+>UniRef90_UPI001CF99035/66-108 [subseq from] neuronal growth regulator 1-like n=1 Tax=Protopterus annectens TaxID=7888 RepID=UPI001CF99035
+--------------PSPIISWKKLGSDHQDNWNISTSNGqSVLSIPNITSRESGTYV----------------------
+>UniRef90_UPI001CF99035/158-200 [subseq from] neuronal growth regulator 1-like n=1 Tax=Protopterus annectens TaxID=7888 RepID=UPI001CF99035
+--------------PSPIISWKKLGSDHQDNWNISTSNGqSVLSILNITSRERGTYI----------------------
+>UniRef90_UPI001CF99035/251-292 [subseq from] neuronal growth regulator 1-like n=1 Tax=Protopterus annectens TaxID=7888 RepID=UPI001CF99035
+---------------SPIISWKKLGSDHQENWNISSSNGqSVLSILNITSRESGTYI----------------------
+>UniRef90_UPI001CF99035/343-384 [subseq from] neuronal growth regulator 1-like n=1 Tax=Protopterus annectens TaxID=7888 RepID=UPI001CF99035
+---------------SPVISWRKLGSDHQDNWNISTANGqSVLSIPNITSRESGTYI----------------------
+>UniRef90_UPI00201861DA/61-141 [subseq from] programmed cell death protein 1 isoform X1 n=2 Tax=Perognathus longimembris pacificus TaxID=214514 RepID=UPI00201861DA
+---VLNWYRLDpNNQTMKLAAFLNGHSQPGPDPRFQVSQLPSrqdfrMSILAVRRNDSGVYLCGAISLPPKAHIKESPGAELTV
+>UniRef90_UPI003119357E/2011-2074 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein isoform X1 n=4 Tax=Phalacrocorax carbo TaxID=9209 RepID=UPI003119357E
+---TVRLYCRVSGSPTATITWEKQGGTLPPQSRAEHGDIATLVIPTVTAADGGIYLcVGTSAAGTAR------------
+>UniRef90_UPI003529F294/51-108 [subseq from] uncharacterized protein n=1 Tax=Emydura macquarii macquarii TaxID=1129001 RepID=UPI003529F294
+--NNLDWYQQKPGQAPKLLIYGSTNRYTGTPERFSGSGSGtdfTLTISSVEVEDAGDYYC---------------------
+>UniRef90_UPI003529F294/168-225 [subseq from] uncharacterized protein n=1 Tax=Emydura macquarii macquarii TaxID=1129001 RepID=UPI003529F294
+---YTHWYQQKSGQSPKLLIYDASSRPSGVADQFSGSGSGtdfTLTISRVEADDVGDYYCQ--------------------
+>UniRef90_A0A8D0DZB6/1919-1980 [subseq from] Basement membrane-specific heparan sulfate proteoglycan core protein n=1 Tax=Salvator merianae TaxID=96440 RepID=A0A8D0DZB6_SALMN
+---TVRLYCRAAGSPAATITWEKQGGSLPPQSRTERTDIATLVIPSITVADGGVYhCVGSSAAGT--------------
+>UniRef90_UPI001C4B2364/52-108 [subseq from] signal-regulatory protein beta-2-like n=1 Tax=Thunnus maccoyii TaxID=8240 RepID=UPI001C4B2364
+--SYLHWYLQKPGEATKLLIYDATNLQPGVSDRFSGSGYGtdfTLTISGVQAEDSGVYY----------------------
+>UniRef90_UPI001C4B2364/174-228 [subseq from] signal-regulatory protein beta-2-like n=1 Tax=Thunnus maccoyii TaxID=8240 RepID=UPI001C4B2364
+----LAWYQQRDEETPKLLIYRATSRASGIPDRFSGSGSNsdfTLTISGVQAEDAGVYY----------------------
+>UniRef90_UPI00274092AF/2011-2066 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein-like isoform X9 n=1 Tax=Acipenser ruthenus TaxID=7906 RepID=UPI00274092AF
+---------------SPALTWKKLDGELPQQARTERTDIGTLVIPSAKASDAGVYLcVGTNSIGSSEGRIE--------
+>UniRef90_UPI002877B85D/60-117 [subseq from] signal-regulatory protein beta-1-like n=1 Tax=Alligator mississippiensis TaxID=8496 RepID=UPI002877B85D
+---LLAWYQQKPGQAPKLLIYLGSTRQSGVPARFSGSGSGtdfTLTISSVEAEDAGDYYCQ--------------------
+>UniRef90_UPI002877B85D/179-233 [subseq from] signal-regulatory protein beta-1-like n=1 Tax=Alligator mississippiensis TaxID=8496 RepID=UPI002877B85D
+----LAWYHHKPGQPPRLLIYDAETQETGVAARFSgqeTEHGFSLIISEVEADDDGVYY----------------------
+>UniRef90_A0A2K6KAU9/1945-1995 [subseq from] Basement membrane-specific heparan sulfate proteoglycan core protein n=1 Tax=Rhinopithecus bieti TaxID=61621 RepID=A0A2K6KAU9_RHIBE
+-------------VPSATITWRKEGGSLPPQARSERTDIATLLIPAITTADAGFYLcVATSPAG---------------
+>UniRef90_A0A8S4AM62/50-106 [subseq from] (Atlantic silverside) hypothetical protein n=1 Tax=Menidia menidia TaxID=238744 RepID=A0A8S4AM62_9TELE
+--AVLSWYLQKPGQPPKLMILGASRLFSGTPSRFRGSRSGshyTLTISGVQAEDAGDYY----------------------
+>UniRef90_A0A8S4AM62/181-236 [subseq from] (Atlantic silverside) hypothetical protein n=1 Tax=Menidia menidia TaxID=238744 RepID=A0A8S4AM62_9TELE
+--SEVNWYQQKSGQAPKLVIKRGQNPTDEFSPRFSGKGDgvnAEMTIRGVQAEDAAVY-----------------------
+>UniRef90_A0A8S4AM62/282-343 [subseq from] (Atlantic silverside) hypothetical protein n=1 Tax=Menidia menidia TaxID=238744 RepID=A0A8S4AM62_9TELE
+----LSWYLQKPGQPPKLLFYKISTRESA-PSHFSSSGSEpefTLEIRGVKADDAGVYYCLGVHGGP--------------
+>UniRef90_UPI00025EFB10/31-107 [subseq from] Programmed cell death protein 1 n=1 Tax=Homo sapiens TaxID=9606 RepID=UPI00025EFB10
+-SFVLNWYRMSpSNQTDKLAAFPEDRSQPGQDCRFRVTqlpNGRDFHMSVVRArrNDSGTYLCGAISLAPKLQIKESL------
+>UniRef90_A0A8B8WQL6/1983-2028 [subseq from] Basement membrane-specific heparan sulfate proteoglycan core protein n=19 Tax=Laurasiatheria TaxID=314145 RepID=A0A8B8WQL6_BALMU
+---------------SATITWRKEGGSLPPQARAERTDIATLLIPAITTADAGFYLCVATS-----------------
+>UniRef90_UPI001B80C427/2016-2079 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein isoform X1 n=3 Tax=Passeriformes TaxID=9126 RepID=UPI001B80C427
+----VRLYCRVSGTPTATITWEKQGSTLPPQSRAEHGDIATLVIPAVTAADGGIYLcVGTSAAGTARA-----------
+>UniRef90_M7BWW9/198-275 [subseq from] Ig kappa chain V-III region CLL n=1 Tax=Chelonia mydas TaxID=8469 RepID=M7BWW9_CHEMY
+--SYLNWYQQKPGQAPKLLIYGASTRQSGVPARFSGSGSGtdfTFTISSVEADDAGDYYCqkGPPSEVPAQFSGGGSGTN---
+>UniRef90_M7BWW9/349-416 [subseq from] Ig kappa chain V-III region CLL n=1 Tax=Chelonia mydas TaxID=8469 RepID=M7BWW9_CHEMY
+-SSYMAWYQQKSGQAPKLLIRSASTRPSGIPDRFSGSGSGtdfTFTISRVEADDAGDYYCQQYNSWPLT------------
+>UniRef90_UPI0031FD2468/58-115 [subseq from] uncharacterized protein LOC135879696 n=1 Tax=Emys orbicularis TaxID=82168 RepID=UPI0031FD2468
+----MAWYQQKSGQAPKLLIHSASTRLSGVPDRFSGSGSGtdyTFTISRVEAEDAGDYYCQK-------------------
+>UniRef90_UPI0031FD2468/187-252 [subseq from] uncharacterized protein LOC135879696 n=1 Tax=Emys orbicularis TaxID=82168 RepID=UPI0031FD2468
+---SVHWYQQKPGQAPKLLIYGASSLQSGVPARFSGSGSGtdfTFTISSVEAEDAGDYYCHQTSSWPLT------------
+>UniRef90_UPI001F081B4E/203-250 [subseq from] LOW QUALITY PROTEIN: uncharacterized protein LOC124470411 n=1 Tax=Hypomesus transpacificus TaxID=137520 RepID=UPI001F081B4E
+-----------------------KRPETPSPTRSCVYS---LSKNNLNSSDSGTYYCAVATCG---EILFGNGTILD-
+>UniRef90_UPI001F081B4E/596-643 [subseq from] LOW QUALITY PROTEIN: uncharacterized protein LOC124470411 n=1 Tax=Hypomesus transpacificus TaxID=137520 RepID=UPI001F081B4E
+-----------------------KRPETPSPTRSCVYSLSKNN---LSSSDSGTYYCAVATCG---EILLGNGTRLD-
+>UniRef90_A0A286Y0D6/63-140 [subseq from] Programmed cell death 1 n=1 Tax=Cavia porcellus TaxID=10141 RepID=A0A286Y0D6_CAVPO
+---VLNWYRLSpSNQTDKLAAFPRDSSLDPRFqvAPLPDGRSFQMSVLSVQRNDSGVYLCGAISLLPKAEIRESCRAELTV
+>UniRef90_A0A6J3JQ45/2029-2074 [subseq from] Basement membrane-specific heparan sulfate proteoglycan core protein n=3 Tax=Boreoeutheria TaxID=1437010 RepID=A0A6J3JQ45_SAPAP
+---------------SVTITWRKEGGSLPPQARSEHTDIPTLLIPAITTADAGFYLCVATS-----------------
+>UniRef90_A0A8C5V1M3/1957-2014 [subseq from] Basement membrane-specific heparan sulfate proteoglycan core protein n=2 Tax=Microcebus murinus TaxID=30608 RepID=A0A8C5V1M3_MICMU
+---TVRLYCRAAGVPSATITWRKEGGSLPPQARSERTDIATLLIPAITAADAGFYLCVASS-----------------
+>UniRef90_UPI002E2618DF/1928-1990 [subseq from] LOW QUALITY PROTEIN: basement membrane-specific heparan sulfate proteoglycan core protein n=1 Tax=Rhea pennata TaxID=8795 RepID=UPI002E2618DF
+--STVRLYCRVSGSPDATISWERQEGALPPQSRSERTDIAALVIPSIAAADGGVYLcVGTSAAGT--------------
+>UniRef90_A0A8C2YJ73/63-135 [subseq from] Programmed cell death 1 n=1 Tax=Chinchilla lanigera TaxID=34839 RepID=A0A8C2YJ73_CHILA
+---VLNWYRLSpSNQTDKMAAFPRDSSLDPRfqVAQLPDGRSFQMSVLSVQQNDSGIYLCGAISLRPKAEIKESCR-----
+>UniRef90_A0A8X7XCH6/32-76 [subseq from] KVD39 protein (Fragment) n=1 Tax=Polypterus senegalus TaxID=55291 RepID=A0A8X7XCH6_POLSE
+---YLSWYQQRAGEAPKLLMYYASSLQSGISSRFSGSGSGLDYTLSIR------------------------------
+>UniRef90_A0A8X7XCH6/114-170 [subseq from] KVD39 protein (Fragment) n=1 Tax=Polypterus senegalus TaxID=55291 RepID=A0A8X7XCH6_POLSE
+--ELLSWYQQKAGEAPKLLIYWASTLQSGISSRFSGSGSGldyTLTISNVQPEDAGHYY----------------------
+>UniRef90_A0AAX6QZY0/1986-2031 [subseq from] Basement membrane-specific heparan sulfate proteoglycan core protein n=2 Tax=Heterocephalus glaber TaxID=10181 RepID=A0AAX6QZY0_HETGA
+---------------TATITWRKEGGSLPPQARSEHTDIATLLIPAITSADAGFYLCMATS-----------------
+>UniRef90_A0A1A6HPB6/115-174 [subseq from] Ig-like domain-containing protein (Fragment) n=1 Tax=Neotoma lepida TaxID=56216 RepID=A0A1A6HPB6_NEOLE
+-SDAMQWYQQKPGQPPKLLIXYASNLESGMPARFSGSGSEtdfTLTINPVEADDIATYYCQ--------------------
+>UniRef90_A0A1A6HPB6/308-364 [subseq from] Ig-like domain-containing protein (Fragment) n=1 Tax=Neotoma lepida TaxID=56216 RepID=A0A1A6HPB6_NEOLE
+--SSIAWYQQKPGQAPKLLIYSASTRYSGVPDRFIGSGSGtdfTLTISSVQAEDMADYY----------------------
+>UniRef90_A0A8C7EWN0/1890-1935 [subseq from] Basement membrane-specific heparan sulfate proteoglycan core protein n=1 Tax=Neovison vison TaxID=452646 RepID=A0A8C7EWN0_NEOVI
+---------------GATITWRKEGGNLPPQARSERTDIATLLIPAITAADAGFYLCVATS-----------------
+>UniRef90_UPI001BECFAA1/52-109 [subseq from] immunoglobulin lambda-1 light chain-like n=1 Tax=Chelmon rostratus TaxID=109905 RepID=UPI001BECFAA1
+---NLHWYLQKPGEAPKLLIYYATSRQSGVPGRFSGSGSRtdfTLTISGVQAEDSGVYYCQ--------------------
+>UniRef90_UPI001BECFAA1/199-256 [subseq from] immunoglobulin lambda-1 light chain-like n=1 Tax=Chelmon rostratus TaxID=109905 RepID=UPI001BECFAA1
+-SNYLHWYLQKPGEAPKLLIYYATSRQSGVPGRFSGSGSGtdfTLTISGVQAEDSGVYY----------------------
+>UniRef90_UPI003467EE54/190-245 [subseq from] 123-316 scDb n=1 Tax=Homo sapiens TaxID=9606 RepID=UPI003467EE54
+----LAWYQQRPGKAPKLLIYAAGNLETGVPSRFSGSGSGtdfTLTISDLQAEDFATYYC---------------------
+>UniRef90_UPI003467EE54/458-515 [subseq from] 123-316 scDb n=1 Tax=Homo sapiens TaxID=9606 RepID=UPI003467EE54
+-SNYLNWYQQKPGKAPKLLIYDASNLETGVPSRFSGSGSGadfTFTIGSLQPEDSATYY----------------------
+>UniRef90_A0A4W6E0N8/58-114 [subseq from] Ig-like domain-containing protein n=1 Tax=Lates calcarifer TaxID=8187 RepID=A0A4W6E0N8_LATCA
+----MFWYQQKSGQTPKLLIRHVSTPVSGTPARFSGSGSGsdfTLTISGVQAEDAAVYYCQ--------------------
+>UniRef90_A0A4W6E0N8/124-180 [subseq from] Ig-like domain-containing protein n=1 Tax=Lates calcarifer TaxID=8187 RepID=A0A4W6E0N8_LATCA
+--SRVHWYLQKSGETPKLVMRNGKNPTDEFSSRFTGRGdgvNTALTISGVQTEDATVYY----------------------
+>UniRef90_A0A8B8UAE5/1981-2028 [subseq from] Basement membrane-specific heparan sulfate proteoglycan core protein n=1 Tax=Camelus ferus TaxID=419612 RepID=A0A8B8UAE5_CAMFR
+-------------VPSATITWRKEGGSLPPQARSERTDIATLLIPAITPADAGFYLCVATS-----------------
+>UniRef90_F6U6N6/64-144 [subseq from] Programmed cell death protein 1 n=1 Tax=Equus caballus TaxID=9796 RepID=F6U6N6_HORSE
+---VLNWYRMSpSNQTDKLAAFPEDSSQPGRSGRFRVTrlpNGRDFHMSvlAARRNDSGIYLCGAISLPPKTQINESPRAELTV
+>UniRef90_A0A315WC84/194-252 [subseq from] Ig-like domain-containing protein (Fragment) n=1 Tax=Gambusia affinis TaxID=33528 RepID=A0A315WC84_GAMAF
+--TYLAWYQRKDGQTLKLLIYTTSTKASGTPSRFTGSGSNsdfTLTISGVQAEDAAVYYCQ--------------------
+>UniRef90_A0A6P5DQN1/1445-1493 [subseq from] Basement membrane-specific heparan sulfate proteoglycan core protein n=1 Tax=Bos indicus TaxID=9915 RepID=A0A6P5DQN1_BOSIN
+-------------VPSATITWRKEGGSLPPQARAERTDIATLLIPAITAADAGFYLCVATSP----------------
+>UniRef90_UPI0011C39686/182-245 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein n=1 Tax=Calypte anna TaxID=9244 RepID=UPI0011C39686
+--STVRLYCRGSGSPPATLTWEKQGGTLPAQARTEDGDIATLLLPAVTADDAGIYFcVGTSATGTA-------------
+>UniRef90_UPI002FD7AED7/2109-2158 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein isoform X1 n=2 Tax=Candoia aspera TaxID=51853 RepID=UPI002FD7AED7
+--------------PAATITWEKQGGSLPPQSHSERTDIATLVIPSITAADGGVYLcVGSSLMG---------------
+>UniRef90_UPI00167FA387/102-139 [subseq from] signal-regulatory protein beta-2-like n=1 Tax=Onychomys torridus TaxID=38674 RepID=UPI00167FA387
+----------------------------------------SICISNITPADSGTYYCVKINrADPDKELQSGGGTKLY-
+>UniRef90_UPI00167FA387/204-255 [subseq from] signal-regulatory protein beta-2-like n=1 Tax=Onychomys torridus TaxID=38674 RepID=UPI00167FA387
+-----------------------------VTSVVDTSKRNnldfSIRINNVTPADSGTYYCVKINRADtDKELRSGGGTVL--
+>UniRef90_UPI00167FA387/336-373 [subseq from] signal-regulatory protein beta-2-like n=1 Tax=Onychomys torridus TaxID=38674 RepID=UPI00167FA387
+---------------------------------------FSIRISNVTPADSGTYYCVKINRADtDKELRSGGGTVL--
+>UniRef90_UPI0023A90D9C/54-110 [subseq from] immunoglobulin kappa light chain-like n=1 Tax=Malaclemys terrapin pileata TaxID=2991368 RepID=UPI0023A90D9C
+--NYLAWYQQKSGQAPKLLIYGATTLQSGVPAQFSGSGSGtdfTLTISRVEAEDAGDYY----------------------
+>UniRef90_UPI0023A90D9C/166-227 [subseq from] immunoglobulin kappa light chain-like n=1 Tax=Malaclemys terrapin pileata TaxID=2991368 RepID=UPI0023A90D9C
+-SNHVAWYQQKAGQAPKLLIYAAFTRYTGVPARFSGSSAVsgtdyTLTISSVEAEDAGDYYCQ--------------------
+>UniRef90_M7BKR4/77-135 [subseq from] Ig kappa chain V-III region VG n=1 Tax=Chelonia mydas TaxID=8469 RepID=M7BKR4_CHEMY
+-SNYLGWYQQKPGQVPKLLIYDSTNRYSGTPARFSGSGSGtdfTLTISSVEVEDAGNYYC---------------------
+>UniRef90_M7BKR4/258-318 [subseq from] Ig kappa chain V-III region VG n=1 Tax=Chelonia mydas TaxID=8469 RepID=M7BKR4_CHEMY
+SSSYVSWYQQKPGQAPKLLIYRGSTLASGVPGRFSGSGSGtvyTLTISSVEADDAADYYCL--------------------
+>UniRef90_UPI00146DCE38/68-132 [subseq from] tyrosine-protein phosphatase non-receptor type substrate 1-like n=1 Tax=Trematomus bernacchii TaxID=40690 RepID=UPI00146DCE38
+----LAWYQQRDGGTPKLLVYVATTRASGISDRFTGSGSNsdfTLTISGVQTDDAAVYYCQSFHY-PNSQ-----------
+>UniRef90_UPI00146DCE38/193-251 [subseq from] tyrosine-protein phosphatase non-receptor type substrate 1-like n=1 Tax=Trematomus bernacchii TaxID=40690 RepID=UPI00146DCE38
+--TYLNWYLQKPGEAPKLLVYRSTSLQSGVSNRFSGSGSGtvfTLSVTGVQAEDAGDYYCQ--------------------
+>UniRef90_A0A851UPJ5/1499-1562 [subseq from] PGBM protein (Fragment) n=1 Tax=Elachura formosa TaxID=1463973 RepID=A0A851UPJ5_9PASS
+----VRLYCRVSGSPTATITWERQGGTLPPQSRTEQGDIATLVIPAVTAADSGVYyCVGTSAAGTARA-----------
+>UniRef90_A0AA88IGA9/281-311 [subseq from] Ig-like domain-containing protein n=1 Tax=Channa striata TaxID=64152 RepID=A0AA88IGA9_CHASR
+--------------------------------------------CSIALADP--PKVPSVSVSPSAEIVEGSSVTLT-
+>UniRef90_UPI0010FB7A96/1937-1997 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein n=1 Tax=Protobothrops mucrosquamatus TaxID=103944 RepID=UPI0010FB7A96
+---TVRLYCRAAGSPAATITWEKEGGSLPPQSHSERTDISTLVIPSITAADGGVYLcVGSSPMG---------------
+>UniRef90_UPI0030D4F033/2004-2052 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein isoform X1 n=17 Tax=Elephantidae TaxID=9780 RepID=UPI0030D4F033
+-------------VPSATITWRKEGGSLPPQARSERTDFATLLIPAITTADAGFYLCVATSP----------------
+>UniRef90_A0AAD1WD03/28-83 [subseq from] Ig kappa chain V-III region VG n=1 Tax=Pelobates cultripes TaxID=61616 RepID=A0AAD1WD03_PELCU
+--SYLAWYQQKPGQPPKPLIYLASSRQPGIPARFSGSGSGtsyTLTISGMLAEDEADY-----------------------
+>UniRef90_A0AAD1WD03/291-347 [subseq from] Ig kappa chain V-III region VG n=1 Tax=Pelobates cultripes TaxID=61616 RepID=A0AAD1WD03_PELCU
+--SALAWYQQKPGQPPKLLIYAATYRQPGISDRFSGSGSGtsyTLTIRAVLAEDEADYY----------------------
+>UniRef90_A0A3P8PNC7/589-665 [subseq from] B-cell receptor CD22 n=2 Tax=Pseudocrenilabrinae TaxID=318546 RepID=A0A3P8PNC7_ASTCA
+-----TWYKT-NNQTPliKEPQLIFSSIQSSDSGEYHCTAENKLGVSSPTYniSINVTYApkLPSVSVSPSAEIVEGSSVTLT-
+>UniRef90_UPI000E77C697/51-125 [subseq from] LOW QUALITY PROTEIN: immunoglobulin superfamily member 3-like n=1 Tax=Terrapene carolina triunguis TaxID=2587831 RepID=UPI000E77C697
+-XSYMAWYQQKSGQAPKLLIYSASSRPSGIPDRFSGSGSGtdfTFTISRFEADDAGDYYCQQHGSSPLTQHIKMSS-----
+>UniRef90_UPI000E77C697/172-230 [subseq from] LOW QUALITY PROTEIN: immunoglobulin superfamily member 3-like n=1 Tax=Terrapene carolina triunguis TaxID=2587831 RepID=UPI000E77C697
+-SSWMAWYQQKSGQAPKLLIYSASSRPSGIPDRFSGSGSGtdfTFAISRFEADDAGDYYC---------------------
+>UniRef90_UPI0018648F81/50-111 [subseq from] receptor-type tyrosine-protein phosphatase H n=1 Tax=Colossoma macropomum TaxID=42526 RepID=UPI0018648F81
+-SSVANVTVTYRNETALTLEWNKVNNNSDYSYRLTDHNAININISGLEGGSVVTHTVSSLFPG---------------
+>UniRef90_UPI0018648F81/139-202 [subseq from] receptor-type tyrosine-protein phosphatase H n=1 Tax=Colossoma macropomum TaxID=42526 RepID=UPI0018648F81
+-SSVANVTVMYRNETALTLEWNKVNNNSDYSYRLTDHNAININISGLEGGSVVTHIVSPLFPGTK-------------
+>UniRef90_UPI0018648F81/228-291 [subseq from] receptor-type tyrosine-protein phosphatase H n=1 Tax=Colossoma macropomum TaxID=42526 RepID=UPI0018648F81
+-SSVANVTVTYRNETALTLEWNKVNNYSDYSYRLTDHNAININISGLEGGSVVTHTVSPLFPGTK-------------
+>UniRef90_UPI0018648F81/317-378 [subseq from] receptor-type tyrosine-protein phosphatase H n=1 Tax=Colossoma macropomum TaxID=42526 RepID=UPI0018648F81
+-SSVANVTVTYRNETALTLEWNKVNNNSDYSYRLTDHNAINININGLEGGSVVTHTVSSLFPG---------------
+>UniRef90_UPI0018648F81/414-467 [subseq from] receptor-type tyrosine-protein phosphatase H n=1 Tax=Colossoma macropomum TaxID=42526 RepID=UPI0018648F81
+---------TYRNETALTLEWNKVNNNSDYSYRLTDHNAINININGLEGGSVVTHTVSSLFPG---------------
+>UniRef90_A0A4D9EF67/121-177 [subseq from] 6-phosphofructo-2-kinase/fructose-2, 6-bisphosphatase 3 n=1 Tax=Platysternon megacephalum TaxID=55544 RepID=A0A4D9EF67_9SAUR
+---LLAWYQQKSGQAPKLLIYYASTLQSGVPARFSGSGSGtdfTLTISRVEAEDAGDYYC---------------------
+>UniRef90_UPI0038310364/2101-2155 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein isoform X13 n=1 Tax=Dendropsophus ebraccatus TaxID=150705 RepID=UPI0038310364
+----------------PTISWRKQNGILPPQAREERTDIATLVIPSITAADGGTYLcIGTNSAGSSQQQIE--------
+>UniRef90_UPI001114206E/52-108 [subseq from] T-cell surface glycoprotein CD8 alpha chain-like n=1 Tax=Echeneis naucrates TaxID=173247 RepID=UPI001114206E
+--NDIHWYLQKPGETPKLLIYNANSRQSGVPERFSGSYSNtdfTLTISGVQTEDAGVYY----------------------
+>UniRef90_UPI001114206E/202-258 [subseq from] T-cell surface glycoprotein CD8 alpha chain-like n=1 Tax=Echeneis naucrates TaxID=173247 RepID=UPI001114206E
+--HILAWYQQRDGEKPKLLIYDASTRASGIPERFTGSGSNsdfTLTISGVQTEDAAVYY----------------------
+>UniRef90_M7CJY2/165-239 [subseq from] Tyrosine-protein phosphatase non-receptor type substrate 1 n=1 Tax=Chelonia mydas TaxID=8469 RepID=M7CJY2_CHEMY
+----VVWYKEQQSGSLQWIYQSSqfATPNGKYSSKVDvTANKFSLNINNVQRNDSGVYYCGLSVASVYVQPNFGNGTRL--
+>UniRef90_UPI00352B29D0/55-112 [subseq from] uncharacterized protein n=1 Tax=Emydura macquarii macquarii TaxID=1129001 RepID=UPI00352B29D0
+--NYLAWYQQKSGQAPKLLVYYASTVQSGVPARFSGSGSGtdfTLKISRVEPEDAGDYYS---------------------
+>UniRef90_UPI00352B29D0/172-226 [subseq from] uncharacterized protein n=1 Tax=Emydura macquarii macquarii TaxID=1129001 RepID=UPI00352B29D0
+---YFAWYQQKMGQTPKLLIYNASTHASGTPDRFSGSGSGTdyaFTISRVEAEDAADY-----------------------
+>UniRef90_UPI001445BFE3/84-145 [subseq from] B-cell receptor CD22-like n=1 Tax=Epinephelus lanceolatus TaxID=310571 RepID=UPI001445BFE3
+----------------GIYHFTSISSEDSGSYNCKSENQyGQINSSPILIDVQYAPKLPSVSVSPSAEIVEGSSVTLT-
+>UniRef90_A0AAX6S4I4/111-183 [subseq from] Programmed cell death protein 1 isoform X4 n=2 Tax=Heterocephalus glaber TaxID=10181 RepID=A0AAX6S4I4_HETGA
+---VLNWYRLSpSNQTDKLAAFPRESNLDPRFqvAQLPDGQSFQMSVLSVQRNDSGIYLCGAISLRPKAEIRESCR-----
+>UniRef90_A0AAN7MMB6/535-599 [subseq from] Basement membrane-specific heparan sulfate proteoglycan core protein n=1 Tax=Mycteria americana TaxID=33587 RepID=A0AAN7MMB6_MYCAM
+----VRLYCRVSGSPAATITWEKQGGTLPPQSRTEHADIATLVIPAVTAADGGVYLcVGTSAAGTARAA----------
+>UniRef90_G1SUF0/64-144 [subseq from] Programmed cell death 1 n=2 Tax=Leporidae TaxID=9979 RepID=G1SUF0_RABIT
+---VLNWYRLSpSNQRDKLAAFPEDRSRQPQDSRFRITrlpDGSSFHMSGigVRRNDSGIYLCGAISLYPLMQIKESPQVELTV
+>UniRef90_UPI0007F91BFF/81-123 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein isoform X1 n=2 Tax=Kryptolebias marmoratus TaxID=37003 RepID=UPI0007F91BFF
+-------------GSDWLITWQNNGTNVQSPDLSASGDGSVLTIASATTADSGNYV----------------------
+>UniRef90_UPI001FB4F90A/1979-2031 [subseq from] LOW QUALITY PROTEIN: basement membrane-specific heparan sulfate proteoglycan core protein n=1 Tax=Sciurus carolinensis TaxID=30640 RepID=UPI001FB4F90A
+----------AAGAPSATITWRKEGGSLPPQARSERTDIATLLIPAITPADAGFYLCVATSPA---------------
+>UniRef90_A0A7M4G0T5/1956-2017 [subseq from] Basement membrane-specific heparan sulfate proteoglycan core protein n=1 Tax=Crocodylus porosus TaxID=8502 RepID=A0A7M4G0T5_CROPO
+---TVRLYCRAAGSPAATISWEKQGGSLPPQSRSERTDIATLVIPSITVADGGVYLcVGTSAAGV--------------
+>UniRef90_A0A8C4LN48/64-144 [subseq from] Programmed cell death protein 1 n=11 Tax=Equus TaxID=9789 RepID=A0A8C4LN48_EQUAS
+---VLNWYRMSpSNQTDKLAAFPEDSSQPGRGGRFRVTrlpNGRDFHMSvlAARRNDSGIYLCGAISLPPKTQINESPRAELTV
+>UniRef90_A0A4W6E1U7/92-114 [subseq from] Ig-like domain-containing protein n=1 Tax=Lates calcarifer TaxID=8187 RepID=A0A4W6E1U7_LATCA
+------------------------------------SRKFTVNITSLTQEDSGSYLCGV-------------------
+>UniRef90_A0A8B7VQK4/1984-2028 [subseq from] Basement membrane-specific heparan sulfate proteoglycan core protein n=1 Tax=Castor canadensis TaxID=51338 RepID=A0A8B7VQK4_CASCN
+----------------ASITWRKEGGSLPPQARSERTDIATLLIPAITPADAGFYLCVATS-----------------
+>UniRef90_UPI00076238A1/1980-2030 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein n=1 Tax=Marmota marmota marmota TaxID=9994 RepID=UPI00076238A1
+-------------VPSATITWRKEGGSLPPQARSERTDIATLLIPAITAADAGFYLCVATSPAG--------------
+>UniRef90_A0A8B9X6A5/103-143 [subseq from] Ig-like domain-containing protein n=4 Tax=Bos mutus grunniens TaxID=30521 RepID=A0A8B9X6A5_BOSMU
+---------------------------------------YSIRISNITRADSGVYFCVKFQKGERGDVefKSGPGTHLTV
+>UniRef90_A0A9W2WKG6/1984-2029 [subseq from] Basement membrane-specific heparan sulfate proteoglycan core protein n=1 Tax=Physeter macrocephalus TaxID=9755 RepID=A0A9W2WKG6_PHYMC
+---------------SATITWRKEGGSLPPQARSEHTDIATLLIPAVTTADAGFYLCVATS-----------------
+>UniRef90_UPI0011C198D5/388-411 [subseq from] B-cell receptor CD22-like n=1 Tax=Sparus aurata TaxID=8175 RepID=UPI0011C198D5
+-----------------------------------------------------APKLPSVSVSPSAEIVEGSSVTLT-
+>UniRef90_UPI002F2B6A5C/2090-2147 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein isoform X8 n=1 Tax=Anolis carolinensis TaxID=28377 RepID=UPI002F2B6A5C
+---TVRLYCRAAGSPAATITWEKQGGSLPPQSRAERTDIATLVIPSITVADGGVYLcVGSS------------------
+>UniRef90_UPI0024794FAD/1927-1991 [subseq from] LOW QUALITY PROTEIN: basement membrane-specific heparan sulfate proteoglycan core protein n=1 Tax=Falco peregrinus TaxID=8954 RepID=UPI0024794FAD
+---TVRLYCRVSGSPTATITWEKQGGTLPPQSRAEHADIATLVIPAVTAADGGIYLcVGTSTAGTARA-----------
+>UniRef90_UPI003B97AA8E/1984-2030 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein isoform X10 n=1 Tax=Vulpes vulpes TaxID=9627 RepID=UPI003B97AA8E
+--------------PSTTITWRKEGGSLPPQARSEHAEIATLLIPAITAADAGFYLCVATS-----------------
+>UniRef90_A0A3L8RXT3/1918-1982 [subseq from] Basement membrane-specific heparan sulfate proteoglycan core protein n=8 Tax=Passeriformes TaxID=9126 RepID=A0A3L8RXT3_CHLGU
+---TVRLYCRVSGSPTATITWEKQGGTLPPQSRAEHGDIATLIIPAVTAADGGIYLcVGTSAAGTARA-----------
+>UniRef90_A0A4W2DA54/1984-2031 [subseq from] Basement membrane-specific heparan sulfate proteoglycan core protein n=1 Tax=Bos indicus x Bos taurus TaxID=30522 RepID=A0A4W2DA54_BOBOX
+-------------VPSATITWRKEGGSLPPQARAERTDIATLLIPAITAADAGFYLCVATS-----------------
+>UniRef90_A0A9J7XH62/59-114 [subseq from] Immunoglobulin light 3 variable 1 n=1 Tax=Cyprinus carpio carpio TaxID=630221 RepID=A0A9J7XH62_CYPCA
+----LHWYLQKPGEAPKLLIYYASSRQSGTPSRFSGSGSNsdfTLTISGVQTEDAGHYYC---------------------
+>UniRef90_A0A9J7XH62/170-225 [subseq from] Immunoglobulin light 3 variable 1 n=1 Tax=Cyprinus carpio carpio TaxID=630221 RepID=A0A9J7XH62_CYPCA
+----LSWYLQKSGEAPKLLIYGTSSHQSGTPSRFSGSRSSgrdfTLTINGVQTEDAGHYY----------------------
+>UniRef90_A0A6P6PBB5/5-50 [subseq from] Peroxidasin-like protein isoform X2 n=1 Tax=Carassius auratus TaxID=7957 RepID=A0A6P6PBB5_CARAU
+----------ESDHRDWRYEWNKDSVKLQSSQRYT-VDRNTLTIEGSESSDEGQYTC---------------------
+>UniRef90_A0A6P6PBB5/192-237 [subseq from] Peroxidasin-like protein isoform X2 n=1 Tax=Carassius auratus TaxID=7957 RepID=A0A6P6PBB5_CARAU
+---------IESNHTDWRYEWNKDSVKLQSSDRY-TVNTDTLTIRAVTTSDEGQYT----------------------
+>UniRef90_A0A091CT50/63-140 [subseq from] Programmed cell death protein 1 n=1 Tax=Fukomys damarensis TaxID=885580 RepID=A0A091CT50_FUKDA
+---VLNWYRLSpSNQTDKLAAFPRESNLDPRfqVAQLPDGHSFQMSVHSVQRNDSGIYLCGAISLQPMAEIRESCRAELTV
+>UniRef90_A0A8I3MGU2/1758-1804 [subseq from] Basement membrane-specific heparan sulfate proteoglycan core protein n=52 Tax=Boreoeutheria TaxID=1437010 RepID=A0A8I3MGU2_CANLF
+--------------PSTTITWRKEGGSLPPQARSERAEIATLLIPAITAADAGFYLCVATS-----------------
+>UniRef90_A0A2C9JQ94/310-355 [subseq from] Ig-like domain-containing protein n=1 Tax=Biomphalaria glabrata TaxID=6526 RepID=A0A2C9JQ94_BIOGL
+-----------------SIRWYKDNkTILAIDPRITLLNSGTLQISDVKLNDTGTYLCKAISE----------------
+>UniRef90_UPI0023A7FA5E/50-107 [subseq from] uncharacterized protein LOC128837968 n=1 Tax=Malaclemys terrapin pileata TaxID=2991368 RepID=UPI0023A7FA5E
+-SNYLGWYQQKPGQAPKLLIYDSTNRVSGIPARFSGSGSGtdfTLTISSVEAEDAGDYY----------------------
+>UniRef90_UPI0023A7FA5E/208-265 [subseq from] uncharacterized protein LOC128837968 n=1 Tax=Malaclemys terrapin pileata TaxID=2991368 RepID=UPI0023A7FA5E
+-SSYLAWYQQKSGQAPKLLIYYATTRPSGIPDRFTGSGSGtdfTLTISRVEAEDTGDYY----------------------
+>UniRef90_A0AAE0UZ96/58-115 [subseq from] Ig-like domain-containing protein n=1 Tax=Hemibagrus guttatus TaxID=175788 RepID=A0AAE0UZ96_9TELE
+----MAWYQQKPGETPKLLIYGANTRESGIPARFSGSGSGsdfTLTISGVQTEDVGDYYCQS-------------------
+>UniRef90_A0AAE0UZ96/187-241 [subseq from] Ig-like domain-containing protein n=1 Tax=Hemibagrus guttatus TaxID=175788 RepID=A0AAE0UZ96_9TELE
+----MAWYQQKPGETPKLLIYGANTRESGIPARFSGSGSGsdfTLTISGVQTEDVGDYY----------------------
+>UniRef90_A0A1S3WUM9/55-110 [subseq from] Uncharacterized protein LOC103126597 n=1 Tax=Erinaceus europaeus TaxID=9365 RepID=A0A1S3WUM9_ERIEU
+----LAWYQQKPGKAPKLLIYEASKLQTGVPSRFSGSGYGtdfTLTINNIEAEDVATYYC---------------------
+>UniRef90_A0A1S3WUM9/193-248 [subseq from] Uncharacterized protein LOC103126597 n=1 Tax=Erinaceus europaeus TaxID=9365 RepID=A0A1S3WUM9_ERIEU
+----VAWYQQKPGKAPKLLIYEASSLQTGVPSRFSGSGYGtdfTLTINNLEAEDSATYYC---------------------
+>UniRef90_UPI0011E9CAD8/299-319 [subseq from] B-cell receptor CD22-like n=1 Tax=Archocentrus centrarchus TaxID=63155 RepID=UPI0011E9CAD8
+--------------------------------------------------------VATVSVSPSAEIVEGSSVTLT-
+>UniRef90_UPI0039B8646D/2011-2060 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein isoform X22 n=1 Tax=Oncorhynchus clarkii lewisi TaxID=490388 RepID=UPI0039B8646D
+------------------LTWKKQGGQLPPQTRMERTDIGTLLIPNIKSSDSGTYLcVGTNSIGSSEA-----------
+>UniRef90_UPI00064324DE/56-112 [subseq from] uncharacterized protein LOC101619694 n=1 Tax=Condylura cristata TaxID=143302 RepID=UPI00064324DE
+---FLNWYLQKPGQSPRLLIYAASNRATGVPDRFSGSGSGtdfTLKISSLEPEDAATYYC---------------------
+>UniRef90_UPI00064324DE/228-284 [subseq from] uncharacterized protein LOC101619694 n=1 Tax=Condylura cristata TaxID=143302 RepID=UPI00064324DE
+--KYIAWYQQIPGQAPKLLIYDTSNLQPGVPSRFSGSGSGtdfTLTISSLEPEDVATYY----------------------
+>UniRef90_UPI000A312520/196-249 [subseq from] uncharacterized protein LOC110336891 n=1 Tax=Mus pahari TaxID=10093 RepID=UPI000A312520
+--------------ARQIIAKNSSVPGPAHSGRETMYSNGSLLLQNVTCNDTGFYTLRTLSRHRKMEL----------
+>UniRef90_UPI000A312520/677-729 [subseq from] uncharacterized protein LOC110336891 n=1 Tax=Mus pahari TaxID=10093 RepID=UPI000A312520
+---------------RHIIAKNSSVPGPAHSGRETVYSNGSLLLQNVTRNDTGFYTLRTLSRHRKMEL----------
+>UniRef90_UPI0018B07B29/50-108 [subseq from] LOW QUALITY PROTEIN: uncharacterized protein LOC119622370 n=1 Tax=Chlorocebus sabaeus TaxID=60711 RepID=UPI0018B07B29
+-SSSLAWYQQKPGQAPRLLIYGASSRATGIPDRFSGSGSGtefTLTISSLEPEDFAVYYC---------------------
+>UniRef90_UPI0018B07B29/255-312 [subseq from] LOW QUALITY PROTEIN: uncharacterized protein LOC119622370 n=1 Tax=Chlorocebus sabaeus TaxID=60711 RepID=UPI0018B07B29
+--SYLAWYQQKPGQASKLLIYGASSRATGIPDRFSGSGSRtvfTLTISSLEPEDVGVYYC---------------------
+>UniRef90_UPI0024C0FF89/1986-2050 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein isoform X1 n=2 Tax=Oenanthe melanoleuca TaxID=2939378 RepID=UPI0024C0FF89
+---TVRLYCRVSGSPTATITWEKQGGTLPPQSRAEHGDIATLVIPAVTAADGGIYLcVGTSTAGTARA-----------
+>UniRef90_UPI00234D2F99/2162-2220 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein isoform X11 n=1 Tax=Nycticebus coucang TaxID=9470 RepID=UPI00234D2F99
+---TVKLYCRAAGVPSATITWRKEGGSLPPQARSEHTNIPTLLIPAITTADAGFYLCVATSP----------------
+>UniRef90_UPI0012B67D95/49-125 [subseq from] Programmed cell death protein 1 n=3 Tax=Homo sapiens TaxID=9606 RepID=UPI0012B67D95
+-SFVLNWYRMSpSGQPDKLAAFPEDRSQPGQDSRFRVTqlpNGRDFHMSVVRArrDDSGTYLCGAISLAPKVQIKESL------
+>UniRef90_A0A2K6U601/62-139 [subseq from] Programmed cell death protein 1 n=7 Tax=Platyrrhini TaxID=9479 RepID=A0A2K6U601_SAIBB
+-SFVLNWYRMSpSNQTDKLAAFPEDRSQPGHDRRFRVTqlpNGRDFRMSviGARRDDSGTYLCGAISLAPTAQIKESPR-----
+>UniRef90_A0AAJ8B5B1/714-787 [subseq from] Basement membrane-specific heparan sulfate proteoglycan core protein n=1 Tax=Lates calcarifer TaxID=8187 RepID=A0AAJ8B5B1_LATCA
+------WYKENQTLPgkQERIHFNPISSEDkGIYHCRSENQYGQLNSSSVFIDVQYPPKLPSVSVSPSGQIVEGSSVTLT-
+>UniRef90_A0A2I4AL89/62-119 [subseq from] LOW QUALITY PROTEIN: uncharacterized protein LOC106512135 n=1 Tax=Austrofundulus limnaeus TaxID=52670 RepID=A0A2I4AL89_AUSLI
+---CISWYHQKSGEAPKALIYGMSHRFSGVSSRFSGSGAGngldfTLTISGVEAEDSGVYY----------------------
+>UniRef90_A0A2I4AL89/215-272 [subseq from] LOW QUALITY PROTEIN: uncharacterized protein LOC106512135 n=1 Tax=Austrofundulus limnaeus TaxID=52670 RepID=A0A2I4AL89_AUSLI
+---YLSWYLQKSGEAPKALIYRTSDIFSGVSSRFSGSGAGngldfTLTISGVEAEDSGVYY----------------------
+>UniRef90_A0A8X7XCX3/31-69 [subseq from] KVD39 protein (Fragment) n=1 Tax=Polypterus senegalus TaxID=55291 RepID=A0A8X7XCX3_POLSE
+-TNLLSWYQQRTGEAPKLLIYYASTLQSGISSRFSGSGSG--------------------------------------
+>UniRef90_A0A8X7XCX3/114-171 [subseq from] KVD39 protein (Fragment) n=1 Tax=Polypterus senegalus TaxID=55291 RepID=A0A8X7XCX3_POLSE
+-NTYLDWYQQKAGEAPKLLIYLASTLQSGISSRFSGSGSGldyTLTISNVQPEDGGHYY----------------------
+>UniRef90_UPI002304FD10/67-87 [subseq from] B-cell receptor CD22-like n=1 Tax=Scomber japonicus TaxID=13676 RepID=UPI002304FD10
+--------------------------------------------------------LPSVSLSPSAEIVEGSSVTLT-
+>UniRef90_UPI0032B2B0BA/27-84 [subseq from] immunoglobulin superfamily member 3-like n=1 Tax=Chrysemys picta bellii TaxID=8478 RepID=UPI0032B2B0BA
+-SSYMSWYQQKSGQAPKLLIYGASTRVSGVPDRFSGRGSDtdfTFTISRVEADDAGDYY----------------------
+>UniRef90_UPI0032B2B0BA/159-214 [subseq from] immunoglobulin superfamily member 3-like n=1 Tax=Chrysemys picta bellii TaxID=8478 RepID=UPI0032B2B0BA
+----LAWYQQKSGQAPKLLIYHASTRATGIPDRFTGSGSGtdfTLTISNVQAEDVGDYYC---------------------
+>UniRef90_UPI0032B84687/2050-2113 [subseq from] basement membrane-specific heparan sulfate proteoglycan core protein isoform X1 n=6 Tax=Psittacidae TaxID=9224 RepID=UPI0032B84687
+---TVRLYCRVSGSPTATITWEKQGGTLPPQSRTEHGDIATLVIPTVTAADGGIYLcVGTSAAGTAR------------
+>UniRef90_UPI0004D0A88B/28-83 [subseq from] uncharacterized protein LOC103610395 n=1 Tax=Galeopterus variegatus TaxID=482537 RepID=UPI0004D0A88B
+---SLAWYQQKPWQAPKLLIYGASTRATSIPAHFSRSGVGtdfTLKISRVEDEDFGVHY----------------------
+>UniRef90_UPI0004D0A88B/238-294 [subseq from] uncharacterized protein LOC103610395 n=1 Tax=Galeopterus variegatus TaxID=482537 RepID=UPI0004D0A88B
+----LAWYQQKPGKAPKLLIYDASSLESGVLSRFSGSGSGtdfTLTISSLESDDFGTYYCQ--------------------
+>UniRef90_UPI0028777621/61-118 [subseq from] immunoglobulin kappa light chain-like n=1 Tax=Alligator mississippiensis TaxID=8496 RepID=UPI0028777621
+----LAWYQQKPGQAPKLLIYGGSTQQSGVPARFSGSGSGtdfTLTISGVEAEDAGDYYCHQ-------------------
+>UniRef90_UPI0028777621/172-228 [subseq from] immunoglobulin kappa light chain-like n=1 Tax=Alligator mississippiensis TaxID=8496 RepID=UPI0028777621
+----LAWYQQKPGQAPKLLIYGASTRQSGVPAWFSGSVSGtdfTLTISGVAAEDAGDYYCQ--------------------
+>UniRef90_A0A8C6D9P1/1984-2031 [subseq from] Basement membrane-specific heparan sulfate proteoglycan core protein n=1 Tax=Moschus moschiferus TaxID=68415 RepID=A0A8C6D9P1_MOSMO
+-------------VPSATISWRKEGGSLPPQARAERTDIATLLIPAITAADAGFYLCVATS-----------------
+>SRR6187549_3085752/86-131 [subseq from] SRR6187549_3085752
+-------------------QWKKGGTDIPG------ATTNTYSIASVSAADAATYTVVVTGVAPCAPVTSA-------
+>SRR6187549_3085752/441-476 [subseq from] SRR6187549_3085752
+--------------------------------NISGATTSTYSIPNVTTADAGTYTVVVSGAAPCPSV----------
+>SRR3990167_6348829/43-81 [subseq from] SRR3990167_6348829
+-------FGISSNSFVKLLEIFSQSPETPPYETFFSSSCFVYSKSP--------------------------------
+>SRR3990167_6348829/115-152 [subseq from] SRR3990167_6348829
+-------FGISSNSFVKLLEIFSQSPETPPYETFFSSSCFVYSKS---------------------------------
+>SRR3990167_6348829/763-800 [subseq from] SRR3990167_6348829
+-------FGISSNSFVKLLEICSQSPETPPYETFFSSSCFVYSKS---------------------------------
+>SRR3990167_6348829/835-875 [subseq from] SRR3990167_6348829
+-------FGMSSNSFVKLLEIFSQSPETPPYETFFSSSCFVYSKSPAT------------------------------
+>SRR3990167_6348829/979-1018 [subseq from] SRR3990167_6348829
+-------FGISSNSFVKLLEIFSQSPETPPYETFFSSSCFVYSKSPA-------------------------------
+>A0A1L8HSE7_XENLA/202-240 [subseq from] A0A1L8HSE7_XENLA
+--SYIAWYQQKSGQAPKLLIYRASTRHTGTPERISGSSYGQ-------------------------------------
+>SRR4030067_1108140/2-59 [subseq from] SRR4030067_1108140
+-ASVSNTRKLGSLQVTKTVDWNGVTPDETETFEICISGPSFATPDCKTADYDGTVLTWT-------------------
+>SRR4030067_1108140/754-819 [subseq from] SRR4030067_1108140
+-ASVSNTRKLGSLQVTKTVDWNGVTPDETETFEICISGPSFATPDCKTADYDGTVLTWT-GLIPGAYT----------
+>SRR5438093_9120425/46-84 [subseq from] SRR5438093_9120425
+------------------------------------GNGGTLNCAP--SADAVAGNGGTLNCAPSADAVAGNGGTLT-
+>SRR5438093_9120425/237-276 [subseq from] SRR5438093_9120425
+-----------------------------------AGNGGTLNCAP--SADAVAGNGGTLNCAPSADAVAGNGGTLT-
+>L9LF18_TUPCH/269-323 [subseq from] L9LF18_TUPCH
+----ISWYQQHPGSPPKLLIYAVSSRPSGIPTRFSGSksgNTASMTISELQDEDEADYF----------------------
+>L9LF18_TUPCH/563-621 [subseq from] L9LF18_TUPCH
+---DVSWYQQHPETRPKLLIYGVNTRPSGIPDRFSGSksgNTAFLTVSDIRPEDEGDYYCAS-------------------
+>W4YDQ9_STRPU/149-189 [subseq from] W4YDQ9_STRPU
+-----------------VIQWRKDSTSLPDDRKFLILASGTLRIIRVSQEDAGNYECI--------------------
+>W4YDQ9_STRPU/235-279 [subseq from] W4YDQ9_STRPU
+-----------SGDPEPLITWTKDGVQITESAKFSISEAGHLAIHDVGVDDDGRYE----------------------
+>G7NVT2_MACFA/2171-2215 [subseq from] G7NVT2_MACFA
+----------------ATITWRKEGGSLPPQARPGRTDIATLLIPAITTADAGFYLCVATS-----------------
+>A0A1A6HPB6_NEOLE/216-270 [subseq from] A0A1A6HPB6_NEOLE
+----MHWYQQKPGQSSKLFISLASNLSSGVPARFSGSVSGtdfTLTIHPMEADDAATYY----------------------
+>M7CJY2_CHEMY/52-123 [subseq from] M7CJY2_CHEMY
+----VVWYKEQSGSFQWIYRSSEfASSDGKYSSEVNTeANTFSLIIRNVQRDDSGVYYCGLVSFM-YLQPNFGNGTR---
+>M7CJY2_CHEMY/318-391 [subseq from] M7CJY2_CHEMY
+----VLWYKEQQNGSLHGIHQSSeFEPSNgKYSSKVNiTANTFSLLISNVQRDDSGVYYCGL-STSMYLQPNFGNGTRL--
+>M7CJY2_CHEMY/461-534 [subseq from] M7CJY2_CHEMY
+----VRWYKEQQNGSLHGIHQSSQSESLDgkyLSNVNITANTFSLLISNVQRDDSGVYYCGL-SASVYLQPNFGNGTRL--
+>L5KSQ0_PTEAL/67-147 [subseq from] L5KSQ0_PTEAL
+---VLNWYRLSpRNQTDKLAAFPEDGSQPRSNRRFHVTrlpNGRDfqMSVLAAQRNDSGTYLCGAISLLPRTQISESPRAELTV
+>SRR5947207_338259/164-185 [subseq from] SRR5947207_338259
+---------------------------HPI-SHFSTSHQSLLNIPSVTSQ----------------------------
+>SRR5947207_338259/404-427 [subseq from] SRR5947207_338259
+-------------------------SQHPI-SHFSTSHQSLLNIPSVTSK----------------------------
+>SRR5947207_338259/439-471 [subseq from] SRR5947207_338259
+----------------SLFNISSVTSHHPI-SHFSTSHQSLLNIPSVTSQ----------------------------
+>SRR5215831_7043277/72-114 [subseq from] SRR5215831_7043277
+------------------YQWQFQGVDLVDGGRISGATTSSLNISGMVPADSGSYRVRIVS-----------------
+>SRR5215831_7043277/160-201 [subseq from] SRR5215831_7043277
+----------------QTLQWLKNGQPLMNAGRISGATTDTLRIASVIASDSGSYSVQ--------------------
+>MGYP000359422372/22-97 [subseq from] FL=0
+-SFVLNWYRMSpSNQTDKLAAFPEDRSQPGQDCRFRVTqlpNGRDFHMSVVRArrNDSGTYLCGAISLAPKAQIKES-------
+>MGYP000187149842/1259-1303 [subseq from] FL=1
+---------------------------APVSngGRFSGANTPNLTITGAFAADAGCYYVRVGIDGPEGPAID--------
+>MGYP000187149842/1380-1423 [subseq from] FL=1
+--------------------------TVPNSGRFSGANTPNLTITGALAADAGCYYVSVGIDGPEGPAID--------
+>MGYP000187149842/1504-1543 [subseq from] FL=1
+------------------------------SGRFSGANTPSLTISNAMAIDAGCYYVSVGIDGPEGPAID--------
